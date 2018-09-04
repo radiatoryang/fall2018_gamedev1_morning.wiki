@@ -18,7 +18,8 @@ Class Slack: https://fall2018intermediate1.slack.com
 HOMEWORK GOES BELOW HERE
 ***
  # WEEK 1 HOMEWORK, due Sept 11
-### PREP: download and install Maya 2018 [free student edition](https://www.autodesk.com/education/free-software/maya) and JetBrains Rider [free student version](jetbrains.com/shop/eform/students) before Tuesday
+### PREP: download and install Maya 2018 [free student edition](https://www.autodesk.com/education/free-software/maya) and JetBrains Rider [free student version](jetbrains.com/shop/eform/students) before Tuesday... 
+     - MAKE SURE YOU INSTALL RIDER WITH GIT SUPPORT AND UNITY SUPPORT!
 - make sure you do this ASAP because it takes time for JetBrains to process your free educational license
 ### HANDOUT: complete "intro to code: variables"
 - we will go over this next week in-class, but it is NOT for a grade... it is to review code + gauge your comfort level with code
