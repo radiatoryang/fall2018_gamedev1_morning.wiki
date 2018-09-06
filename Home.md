@@ -41,3 +41,4 @@ HOMEWORK GOES BELOW HERE
 paste links to your WebGL player on itch.io below here!
 ***
  - (just write your name, and paste the itch URL... e.g.) Robert: https://radiatoryang.itch.io/shapeshit
+ - Matt: [https://rhetoricalflamingo.itch.io/itm-game-dev-nyc-location-scene](https://rhetoricalflamingo.itch.io/itm-game-dev-nyc-location-scene)
