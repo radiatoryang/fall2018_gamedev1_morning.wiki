@@ -39,3 +39,4 @@ paste links to your WebGL player on itch.io below here!
  - Matt: [https://rhetoricalflamingo.itch.io/itm-game-dev-nyc-location-scene](https://rhetoricalflamingo.itch.io/itm-game-dev-nyc-location-scene)
 - Maddy: https://msutton22.itch.io/nyc-building-recreate
 - Ren: https://kreetin7.itch.io/building-recreate
+- Sam: https://samyoed.itch.io/gamedev-location-recreation
