@@ -48,3 +48,4 @@ paste links to your WebGL player on itch.io below here!
 - Michael: https://mjc886.itch.io/static-new-york 
 - Brendy:  https://thegroove.itch.io/my-place
 - Sean : https://sparkwon.itch.io/int-dev-nyc-scene
+- Cindy: https://cinlin.itch.io/lafayette-hall-room
