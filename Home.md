@@ -39,7 +39,6 @@ paste links to your WebGL player on itch.io below here!
  - Matt: [https://rhetoricalflamingo.itch.io/itm-game-dev-nyc-location-scene](https://rhetoricalflamingo.itch.io/itm-game-dev-nyc-location-scene)
 - Maddy: https://msutton22.itch.io/nyc-building-recreate
 - Ren: https://kreetin7.itch.io/building-recreate
--Brendy:  https://thegroove.itch.io/my-place
 - Sam: https://samyoed.itch.io/gamedev-location-recreation
 - Samina: https://saminatrachier.itch.io/landmark-recreate-wsp
 - Ryan: https://saladprodigy.itch.io/week1-homework
@@ -47,3 +46,4 @@ paste links to your WebGL player on itch.io below here!
 - Isiah: https://zayzizzurp.itch.io/gamedev-nyc-recreation
 - Mary: https://whotookmycake.itch.io/subway-2d
 - Michael: https://mjc886.itch.io/static-new-york 
+-Brendy:  https://thegroove.itch.io/my-place
