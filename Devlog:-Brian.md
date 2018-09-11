@@ -1,8 +1,3 @@
-**in works**
+For me, I think the best roles were the level designer, UI designer, and community manager. They sounded to make the most sense to me as they were thoughtful in the aspect of players interacting with the game. They seemed to like my type of thinking and perspective when it comes to game development. As for the worst roles, the CEO and Monetization Designer were the worst. What they said were only regarding the business side of the game but didn’t really think about the “success” of the game – will people like it enough to pay for it. I think such a perspective is important, but it could also potentially ruin the game. I think the game must be “good” before thinking about making money. 
 
-1. Which industry role(s) sound the best and/or worst to you?
-The best roles are the level designer, UI designer and community manager.
-The worst roles are CEO and Monetization Designer.
-
-2. Which role(s) was surprising, boring, easy, hard, cheap, expensive, or ____?
-CEO and Moneitization Designers were being really cheap. PR and Customer Support roles sounded as I expected - they seem to be quite stressful jobs as they are the ones who take the bullets from the audience. 
+PR and Customer Support sounded most stressful jobs for me. All the other roles were mostly working within the teams – even the business side. Even when communicating with players and potential players, they could listen but didn’t necessarily have to make decisions solely based on those feedbacks. The PR and Customer Support, however, have their jobs to communicate with players mostly, and that could mean they are the ones taking bullets for the developers. 
