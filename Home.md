@@ -49,3 +49,5 @@ paste links to your WebGL player on itch.io below here!
 - Brendy:  https://thegroove.itch.io/my-place
 - Sean : https://sparkwon.itch.io/int-dev-nyc-scene
 - Cindy: https://cinlin.itch.io/lafayette-hall-room
+- Brian
+https://bk1917.itch.io/intermediate-gamedev-1
