@@ -45,6 +45,7 @@ paste links to your WebGL player on itch.io below here!
 - Kevin: https://kevin-ray.itch.io/primitives-exercise
 - Isiah: https://zayzizzurp.itch.io/gamedev-nyc-recreation
 - Mary: https://whotookmycake.itch.io/subway-2d
+- Jackson: https://jcela.itch.io/mimi-chengs
 - Michael: https://mjc886.itch.io/static-new-york 
 - Brendy:  https://thegroove.itch.io/my-place
 - Sean : https://sparkwon.itch.io/int-dev-nyc-scene
