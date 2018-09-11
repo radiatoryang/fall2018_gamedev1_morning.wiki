@@ -44,3 +44,4 @@ paste links to your WebGL player on itch.io below here!
 - Ryan: https://saladprodigy.itch.io/week1-homework
 - Kevin: https://kevin-ray.itch.io/primitives-exercise
 - Isiah: https://zayzizzurp.itch.io/gamedev-nyc-recreation
+- Mary: https://whotookmycake.itch.io/subway-2d
