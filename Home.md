@@ -42,3 +42,4 @@ paste links to your WebGL player on itch.io below here!
 - Sam: https://samyoed.itch.io/gamedev-location-recreation
 - Samina: https://saminatrachier.itch.io/landmark-recreate-wsp
 - Ryan: https://saladprodigy.itch.io/week1-homework
+- Kevin: https://kevin-ray.itch.io/primitives-exercise
