@@ -1,9 +1,9 @@
-#### 1. prototype the 3D world in the Unity editor
+## 1. prototype the 3D world in the Unity editor
 - add a big floor plane
 - roughly place landmarks / obstacles / game objects
 - (for now just use 3D cubes as placeholders for all this, just think about the space / organization)
 
-#### 2. prototype a capsule player controller
+## 2. prototype a capsule player controller
 make a player object that we can control with WASD and/or Arrow Keys.... you choose the complexity:
 
 **OPTION A: if you don't need collision in your game,** you can reuse the simple CubeMove.cs controller we made in class
@@ -29,7 +29,7 @@ make a player object that we can control with WASD and/or Arrow Keys.... you cho
 
       // apply gravity
       call cc.Move( downwards )
-#### 3. write a hint script
+## 3. write a hint script
 hint system that measures the player distance or position, and offers appropriate on-screen text clues, for example:
 
      if ( Vector3.Distance(player.position, palmTree.position) > 10f ) { 
@@ -37,7 +37,7 @@ hint system that measures the player distance or position, and offers appropriat
      } else if ( player.position.z < -30f ) { 
              uiText.text = "you went too far south!"; 
      }
-#### 4. write a treasure script
+## 4. write a treasure script
 lets us press [SPACE] near the treasure to win, with text that says "press [SPACE] to pick up treasure"... and then text changes to "you win!" after we pick up the treasure
 
 if you need to review how to use Text UI in Unity, [here's a video tutorial](https://www.youtube.com/watch?v=wlY5sRewfVQ) (or, you can parent a 3D Text Mesh to your camera, and that's kind of the same thing)
