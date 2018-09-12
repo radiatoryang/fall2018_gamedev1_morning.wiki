@@ -1,5 +1,7 @@
-#### 1. prototype the world in the Unity editor
-add a big floor plane; roughly place landmarks / obstacles / game objects, for now just use cubes as placeholders for all this
+#### 1. prototype the 3D world in the Unity editor
+- add a big floor plane
+- roughly place landmarks / obstacles / game objects
+- (for now just use 3D cubes as placeholders for all this, just think about the space / organization)
 
 #### 2. prototype a capsule player controller
 make a player object that we can control with WASD and/or Arrow Keys.... you choose the complexity:
@@ -23,7 +25,7 @@ make a player object that we can control with WASD and/or Arrow Keys.... you cho
 	if player holds A, rotate this transform to the left
 	if player holds D, rotate this transform to the right
 
-	// TODO: I wouldn't bother with jumping, but if you have to, look on the CharacterController.Move() manual page for more on that
+	// TODO: I wouldn't bother with jumping, but if you have to, look on the CharacterController.Move() Unity manual page for more on that
 
       // apply gravity
       call cc.Move( downwards )
