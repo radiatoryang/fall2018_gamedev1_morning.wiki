@@ -46,7 +46,7 @@ paste links to your WebGL player on itch.io below here!
 - Isiah: https://zayzizzurp.itch.io/gamedev-nyc-recreation
 - Mary: https://whotookmycake.itch.io/subway-2d
 - Jackson: https://jcela.itch.io/mimi-chengs
-- Michael: https://mjc886.itch.io/static-new-york 
+- Michael: https://mjc886.itch.io/new-york-location
 - Brendy:  https://thegroove.itch.io/my-place
 - Sean : https://sparkwon.itch.io/int-dev-nyc-scene
 - Cindy: https://cinlin.itch.io/lafayette-hall-room
