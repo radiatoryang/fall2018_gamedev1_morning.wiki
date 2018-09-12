@@ -12,6 +12,38 @@ Class Slack: https://fall2018intermediate1.slack.com
  ***
 HOMEWORK GOES BELOW HERE
 ***
+# WEEK 2 HOMEWORK, due Sept 18
+
+## devlog: watch [“3D Graphics: Crash Course CS #27”](https://youtube.com/watch?v=TEAtmCYYKZA)
+write 100+ words total, answering the following:
+- Why do we rely on triangles instead of quads (squares) in 3D graphics?
+- What’s the difference between Painter’s Algorithm vs Z-Buffer?
+- Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+- Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+## complete the vector math handout and we'll go over it in class on Tuesday
+
+## develop: a small 2-3 minute "treasure hunt" game prototype
+- **follow the instructions here:** https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/LAB:-Treasure-Hunt
+- Code basic keyboard movement, with text clues appearing when near landmarks (have at least 4 clues)
+- Prototype functionality with gray cubes / sphere before art-passing in Maya
+- Spend 1-2+ hours making stuff in Maya, even if you feel like you’re bad at it:
+     - Model a [“Basic Boat”](https://youtube.com/watch?v=4XknV_B9bno) in Maya (if you can make something better without a tutorial, then do that)
+     - Model at least 4 more objects in Maya: 3 landmarks and 1 treasure object
+- camera perspective can be 2.5D "top down" / or a "third person" mode, up to you?
+     - if you know how, you can write camera code... OR you can just parent the camera to your player object, that's easier
+- examples from previous semesters: 
+[Mid-Life Crisis](https://mguimaraes42.itch.io/treasure-hunt?secret=dN2RrBArpjNjIxgNv2qdaI6gUA) | [Martian Treasure Hunt](https://katesmith.itch.io/martian-treasure-hunt)
+
+***
+paste links to your WebGL player on itch.io below here!
+***
+
+    
+     
+     
+     
+***
  # WEEK 1 HOMEWORK, due Sept 11
 ### PREP: download and install Maya 2018 [free student edition](https://www.autodesk.com/education/free-software/maya) and JetBrains Rider [free student version](jetbrains.com/shop/eform/students) before Tuesday... 
      - MAKE SURE YOU INSTALL RIDER WITH GIT SUPPORT AND UNITY SUPPORT!
