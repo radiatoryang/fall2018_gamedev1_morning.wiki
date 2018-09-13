@@ -1,3 +1,4 @@
+**_Week 1_**
 * **Which industry role(s) sound the best and/or worst to you?**
 
 After reading through "The Door Problem," the roles of concept artist, animator, and character artist sound the most appealing to me. The creation of assets to dictate the visual design of a game always seemed like the most fun part of game design to me - the roles of concept artist and character artist afford me that opportunity. It's amazing to be able to go from sketches to a polished, finished product that's satisfying to look at, and good animation is a keystone of modern games. The roles of core engine programmer, tools programmer, and release engineer all seem kind of terrible. While they're all incredibly important in the making of a game - the tools programmer and core engine programmer especially for large, triple A games - I wouldn't know where to start with the process. 
