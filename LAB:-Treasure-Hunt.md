@@ -30,8 +30,7 @@ __OPTION B: if you need collision detection,__ you will have to use [CharacterCo
     declare a public variable of type CharacterController called "cc"
 
     UPDATE:
-	// TODO: make sure to multiply directions and values with speed values
-	// TODO: make sure to make each value FRAMERATE-INDEPENDENT by multiplying with Time.deltaTime
+	// TODO: make sure to multiply directions and values with speed values?
 
 	if player holds W, call cc.Move( this transform's forward direction )
 	if player holds S, call cc.Move( this transform's negative forward direction )
