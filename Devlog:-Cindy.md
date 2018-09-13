@@ -1,3 +1,4 @@
+**_Week 2_**
 * **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
 Triangles are the smallest, most minimal shape possible using points - 2 points just make a line. Triangles are also unambiguously a flat plane without dimension, whereas other shapes with more points may not be completely flat. 
 
