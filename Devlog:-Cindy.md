@@ -1,3 +1,15 @@
+* **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
+Triangles are the smallest, most minimal shape possible using points - 2 points just make a line. Triangles are also unambiguously a flat plane without dimension, whereas other shapes with more points may not be completely flat. 
+
+* **What’s the difference between Painter’s Algorithm vs Z-Buffer?**
+Painter's Algorithm does polygon rendering via sorting the polygons based on their distance from the camera, and renders from the background to the foreground, similar to how painters work. Z-Buffer instead checks the polygon values against a list of values in its matrix, and renders polygons based on which values are lowest. 
+
+* **Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?**
+It's a table. If it were in a video game, its surface normal would be (0f, 1f, 0f), because the light is shining down directly onto it from the overhead lights.
+
+* **Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
+Z-Buffer is sort of unintuitive, but it does seem like a much faster way to render stuff. The side effect of Z-Fighting is unfortunate though.
+
 **_Week 1_**
 * **Which industry role(s) sound the best and/or worst to you?**
 
