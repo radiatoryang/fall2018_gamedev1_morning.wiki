@@ -1,3 +1,23 @@
+Devlog Week 2
+- Why do we rely on triangles instead of quads (squares) in 3D graphics?
+
+Triangles are just more simple than squares. While triangles are three points in space, a plane can always be drawn through it while the same cannot be said for a square which is four points in space. 
+
+- What’s the difference between Painter’s Algorithm vs Z-Buffer?
+
+The painter's algorithm is the idea that you start placing polygons in a scene from the back and work your way forward, while Z-Buffering doesn't work with ordering, but rather the distances of each polygon using a z buffer matrix. While both ideas come up with the same result, the painter's algorithm tends to be the more simple of the two. Z Buffer also gets a bit tricky if two polygons have the same distance. 
+
+- Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+
+
+
+- Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+I liked the section in the video about Back-Face Culling. Basically, this is the idea that polygons are two sided, but only one side needs to be rendered as the player should only ever see the one side. However, if there's ever a glitch in the game, players can sometimes see the other side of these polygons, or the back-side, revealing what seems like unfinished worlds. This really made me understand better why these glitches happen while before, I never really thought about what I was seeing when I glitched in a game.  
+
+
+
+Devlog Week 1
 - Which industry role(s) sound the best and/or worst to you?
 
 I think the roles that sound the most interesting are creative director, gameplay programmer, and level designer. These seem like the best roles for me, because I enjoy looking at the overarching importance of things. I like creating functionality like with gameplay programmers. I like figuring out layouts of everything like with level design and I like looking at games as a big picture like creative directors. However, the roles that seem the worst to me are the art director and animator as I am not one to enjoy making decisions about how things look in a game. 
