@@ -9,11 +9,12 @@ The painter's algorithm is the idea that you start placing polygons in a scene f
 
 - Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
 
-
+There is a carpet next to me. It's surface normal Vector 3 would be (0,0,0) because it is laying flat on the ground.
 
 - Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
 I liked the section in the video about Back-Face Culling. Basically, this is the idea that polygons are two sided, but only one side needs to be rendered as the player should only ever see the one side. However, if there's ever a glitch in the game, players can sometimes see the other side of these polygons, or the back-side, revealing what seems like unfinished worlds. This really made me understand better why these glitches happen while before, I never really thought about what I was seeing when I glitched in a game.  
+
 
 
 
