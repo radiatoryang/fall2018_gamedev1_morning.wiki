@@ -1,3 +1,12 @@
+wk2.
+
+Why do we rely on triangles instead of quads (squares) in 3D graphics?
+What’s the difference between Painter’s Algorithm vs Z-Buffer?
+Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+
+
 wk1. The Door Problem
 - Which industry role(s) sound the best and/or worst to you?
 The best sounds like the Creative Director or Concept Artist. I'd love to get paid to ok some doors. I also do like drawing scenes and creative work.
