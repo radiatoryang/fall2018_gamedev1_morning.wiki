@@ -39,6 +39,7 @@ write 100+ words total, answering the following:
 paste links to your WebGL player on itch.io below here!
 ***
 - Maddy: https://msutton22.itch.io/snowman-treasure-hunt
+- Matt: [https://rhetoricalflamingo.itch.io/itdgamedev-week3-dadhunt](https://rhetoricalflamingo.itch.io/itdgamedev-week3-dadhunt)
     
      
      
