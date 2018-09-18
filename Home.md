@@ -50,6 +50,7 @@ paste links to your WebGL player on itch.io below here!
 - Cindy: https://cinlin.itch.io/robot-cat-finds-entertainment
 - Mary: https://whotookmycake.itch.io/moby
 - Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-treasure-hunt
+- Sean: https://sparkwon.itch.io/bumbos-odyssey
      
   
      
