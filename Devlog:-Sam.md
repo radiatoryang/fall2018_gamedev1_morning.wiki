@@ -5,3 +5,11 @@ I believe that having the role of a concept artist sounds the most enjoyable for
 The worst role from this list seems to be the project manager just because I can already imagine how stressful the job would be. Just thinking about how the project manager needs to make sure everyone is on task and making sure that deadlines are met just sounds awful.
 
 One role that surprised me would have to be the core engine programmer. I didn't think that there were people who were dedicated to working on the engine and optimizing it, I just assumed that people would just be working on that on the side while doing their jobs.
+
+Devlog 02: 3D graphics
+
+From the video, I was able to gather that triangles are used mainly for the sake of simplicity. Three points will always define a plane as opposed to four or more points and two or less. Also, the difference between Painter's Algorithm and Z-Buffer was pretty interesting. Painter's Algorithm works by coloring all the polygons in order of the polygons farthest away to the closest. Z-Buffer doesn't need to order all the polygons in the 3D mesh as it works on a priority system with the higher priority polygons being colored on top of the polygons below.
+
+Looking at a physical surface (wall) near me, its surface normal in vector 3 would be (1, 0, 0) or (0, 0, 1) because the direction that is perpendicular to the wall would be a horizontal line.
+
+One thing I found interesting was the explanation of how Z-Fighting causes the glitches in the walls that we see all the time. And the whole thing made so much sense because of how you can mainly see the flickering when the objects are moving on the screen.
