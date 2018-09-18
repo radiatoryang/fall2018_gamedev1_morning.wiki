@@ -1,4 +1,14 @@
 chips
+Delog 02:
+
+Triangles are used for simplicity, 3 points always create a plane to map on a 3D object, there is no guarantee that a shape with 4 or more points will be able to do such, so three is the perfect minimum to create these shapes
+
+Both are methods for handling occlusion. The Painters Algorithm arranges all the polygons from farthest to nearest and then render them in that order. The name sake is from painters need to draw backgrounds before main subject. Z-Buffering is faster because it doesn’t need to sort polygons like The Painters algorithm does. Z-Buffering doesn’t only test for line intersection but also checks to see if certain pixels will even be visible in the final scene. 
+
+The surface nearest me is a flat table, to which the surface normal would be 0, 1, 0, because the table is facing the sky and that is related to the y coordinate. 
+
+I totally got lost at the finite details of how Z-Buffering works. The matrix of values initialized to infinity, and how 20 beats infinity and that sorta thing. Like i understand the outcome, but I don’t think I fully wrapped my head around how it actually works. 
+
 
 Devlog 01:
 I actually really appreciate the way this article was structured just because of the sheer simplicity it brought to explaining the various roles on a team. I'll start with the roles which sound the best, or most enjoyable to me personally. Music has a big presence in my life so when I read that the Composer created a theme for the door, I both chuckled and thought that being a composer sounds like a pretty cool job. Systems Designer as well as Level Designer sound like incredible positions. When I create games, I begin by constructing an idea of how the map/space would look in real life, and then I start to think about what systems would make the game interesting to other players. I also like the idea of a community manager because community is the entire reason I am studying game design, plus I think I would do well in that position. Network and Core Engine Programmers sound wildly difficult, I couldn't imagine being smart enough to handle tasks on that level. Monetization Designer I guess is the role I would say I dislike the most just because of the sentence provided: "We could charge the player $.99 to open the door now, or wait 24 hours for it to open automatically" Just the thought sorta makes my blood boil in a way, but I understand the importance and need for such a position.
