@@ -1,10 +1,16 @@
 wk2.
 
 Why do we rely on triangles instead of quads (squares) in 3D graphics?
-What’s the difference between Painter’s Algorithm vs Z-Buffer?
-Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
-Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+Triangles are the simplest 2D shapes, which means it has the minimum amount of points that a computer needs to define a plane. The plane is also unambiguously 2D, making it easier to define.
 
+What’s the difference between Painter’s Algorithm vs Z-Buffer?
+The painter's algorithm renders polygons by first sorting them in highest to lowest distance to the screen. The polygons are then rendered in that order, allowing the closer polygons to overlap the further ones. Z-Buffer works by comparing the distance of each pixel against a stored value, the default being infinity. The value that signifies a smaller distance to the screen will be the pixel that is rendered. 
+
+Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+The closest surface to me is my cotton comforter. Its normal would be all over the place because it is very wrinkled and I'm moving my legs around. But the overall average would be perpendicular to the ground because it is mostly flat on top of my bed. The source of light is also coming from above.
+
+Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+Z fighting really opened my eyes to a lot of the issues I've been encountering while 3D modeling and playing games. When I first began using Blender, I didn't know that polygons shouldn't overlap each other. As a result, most of my models had weird black patches, or just wouldn't render. I found the answer online, but didn't realize that it was called Z Fighting and was the result of both polygons being rendered at the same time. I thought the computer would just be so confused that it didn't bother rendering at all. I think 
 
 
 wk1. The Door Problem
