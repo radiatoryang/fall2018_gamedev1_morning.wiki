@@ -48,6 +48,7 @@ paste links to your WebGL player on itch.io below here!
 - Sam: https://samyoed.itch.io/i-lost-my-car
 - Kevin: https://kevin-ray.itch.io/treasure-hunt-exercise
 - Cindy: https://cinlin.itch.io/robot-cat-finds-entertainment
+- Charlie: https://chazzmcfreely.itch.io/the-quest-for-the-next-wave
 - Mary: https://whotookmycake.itch.io/moby
 - Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-treasure-hunt
 - Sean: https://sparkwon.itch.io/bumbos-odyssey
