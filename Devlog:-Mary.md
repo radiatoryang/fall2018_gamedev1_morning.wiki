@@ -10,7 +10,7 @@ The painter's algorithm renders polygons by first sorting them in highest to low
 
 Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
 
-The closest surface to me is my cotton comforter. Its normal would be all over the place because it is very wrinkled and I'm moving my legs around. But the general normal would be perpendicular to the ground because it is mostly flat on top of my bed. The source of light is also coming from above.
+The closest surface to me is my cotton comforter. Its normal would be all over the place because it is very wrinkled and I'm moving my legs around. But the general normal would be perpendicular to the ground because it is mostly flat on top of my bed. the vector3 would be 0, 1, 0
 
 Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
