@@ -46,7 +46,7 @@ paste links to your WebGL player on itch.io below here!
 - Ren: https://kreetin7.itch.io/maze-hunt
 - Jackson : https://jcela.itch.io/burger-hunt
 - Sam: https://samyoed.itch.io/i-lost-my-car
-    
+- Kevin: https://kevin-ray.itch.io/treasure-hunt-exercise
      
      
      
