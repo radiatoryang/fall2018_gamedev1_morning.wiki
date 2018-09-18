@@ -1,1 +1,13 @@
+# Week 1
+
 The roles that I felt I would fit into the best based off of my interests and knowledge would be Combat Designer, however I believe that I would most enjoy Character Design if my artistic skills were at a high enough level. After doing some animation last semester in intro to game dev, I found that animation is my least favorite part of  all of game design, as I spent hours and hours trying to fix animation bugs when I should have been working on something else.  I think audio engineer peaked my interest as well because I always thought most game designers would go to a third party for the sounds of the game.  The Core Engine programmer was also something I didn't know existed, but my guess is this is mainly for triple A games.  The Door Problem was interesting, and i can see why it would take such a large amount of people and work to get a mechanic working.  I myself ran into that idea in my past game after setting out to accomplish a task for my game thinking it would be quick and easy only to find out there are way more steps than I thought.  I realize now that this applies to nearly every aspect of game design, and that the idea of making top level games on my own isn't out of the question, but surely will be easier with a team.
+
+# Week 2
+
+Why do we rely on triangles instead of quads (squares) in 3D graphics?
+What’s the difference between Painter’s Algorithm vs Z-Buffer?
+Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
+Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
+
+We Rely on triangles because they are simpler, "3 points define a plane".  This allows us to use three coordinates to define a plane which we see on the screen (Xyz in unity). Painter's Algorithm uses an algorithm to order the polygons in order to fill them up using anti aliasing, while Z-Buffer uses a pre set matrix of values set in memory.  Z-Buffer tests each pixel and tests for overlaps, and Z-Buffer is faster due to it skipping overlapping pixels that won't even show.  
+
