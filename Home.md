@@ -41,6 +41,7 @@ paste links to your WebGL player on itch.io below here!
 - Maddy: https://msutton22.itch.io/snowman-treasure-hunt
 - Matt: [https://rhetoricalflamingo.itch.io/itdgamedev-week3-dadhunt](https://rhetoricalflamingo.itch.io/itdgamedev-week3-dadhunt)
 - Samina: https://saminatrachier.itch.io/treasure-hunt-maya-exercise
+- Ryan: https://saladprodigy.itch.io/week2-homework
     
      
      
