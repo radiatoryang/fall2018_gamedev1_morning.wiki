@@ -9,7 +9,7 @@ The painter's algorithm is the idea that you start placing polygons in a scene f
 
 - Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
 
-There is a carpet next to me. It's surface normal Vector 3 would be (0,0,0) because it is laying flat on the ground facing upward.
+There is a carpet next to me. It's surface normal Vector 3 would be (0,1,0) because it is laying flat on the ground facing upward.
 
 - Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
 
