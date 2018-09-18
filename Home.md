@@ -49,9 +49,9 @@ paste links to your WebGL player on itch.io below here!
 - Kevin: https://kevin-ray.itch.io/treasure-hunt-exercise
 - Cindy: https://cinlin.itch.io/robot-cat-finds-entertainment
 - Mary: https://whotookmycake.itch.io/moby
-- Sean: https://sparkwon.itch.io/bumbos-odyssey
+- Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-treasure-hunt
      
-     
+  
      
 ***
  # WEEK 1 HOMEWORK, due Sept 11
