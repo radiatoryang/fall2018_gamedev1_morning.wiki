@@ -97,3 +97,4 @@ paste links to your WebGL player on itch.io below here!
 - Brian
 https://bk1917.itch.io/intermediate-gamedev-1
 - Charlie : https://chazzmcfreely.itch.io/the-boys-room
+https://thegroove.itch.io/treasure-hunt-game
