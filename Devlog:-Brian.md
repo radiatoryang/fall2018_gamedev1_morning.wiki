@@ -1,10 +1,12 @@
 Week_01) 
+
 For me, I think the best roles were the level designer, UI designer, and community manager. They sounded to make the most sense to me as they were thoughtful in the aspect of players interacting with the game. They seemed to like my type of thinking and perspective when it comes to game development. As for the worst roles, the CEO and Monetization Designer were the worst. What they said were only regarding the business side of the game but didn’t really think about the “success” of the game – will people like it enough to pay for it. I think such a perspective is important, but it could also potentially ruin the game. I think the game must be “good” before thinking about making money. 
 
 PR and Customer Support sounded most stressful jobs for me. All the other roles were mostly working within the teams – even the business side. Even when communicating with players and potential players, they could listen but didn’t necessarily have to make decisions solely based on those feedbacks. The PR and Customer Support, however, have their jobs to communicate with players mostly, and that could mean they are the ones taking bullets for the developers. 
 
 
-Week_02) 
+Week_02)
+ 
 For more complex shapes, triangles are better to minimize the polygon count for computer to render faster and more efficiently for the sake of better framerate. Better framerate means better animation frame rate - smoother framerate, smoother gameplay.This is due to algorithms for simplifying meshes in 3D space. 3D space needs 3 points, and triangles have the minimal points of 3 points for the developer to draw those 3 points on a plane.
   
 The difference between Painter’s Algorithm and Z-Buffer is that each uses a different algorithm. Painter’s algorithm renders in the order of the depth - from the farthest to the closest. So It sorts all the polygons from farthest to nearest, then fills each polygon in that order each at a time. It’s also called that way since a real painter paints from farthest to nearest. On the other hand, Z-Buffer doesn’t sort each polygon in such order. It rather uses Z-Buffer, matrix of values sitting in the memory, to keep track of closest distance of polygon for every pixel in the scene. First, every polygon is initialized in infinity. Then starts with a polygon in its list. Instead of coloring them in, it calculates the distances. Because they aren’t sorted, there’s no guarantee that all polygons will be visible. The pro for such algorithm is that it’s much faster to render than Painter’s algorithm. However, it could cause flickering effect if the polygons have same distances as the polygons and orders of access are constantly shuffled around in the memory. 
