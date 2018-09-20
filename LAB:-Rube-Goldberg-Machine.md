@@ -34,7 +34,7 @@ declare a public variable of type Transform called "followTarget"
 Update:
 	if followTarget is not equal to null, then:
 		// what's the formula to get a vector from point A towards point B?
-		declare a variable of type Vector3 called "newForwardDirection", and set it equal to: the vector from this transform's position towards followTarget's position
+		declare a variable of type Vector3 called "newForwardDirection", and set it equal to: the vector from myCamera's transform's position towards followTarget's position
 		set myCamera's transform's forward equal to newForwardDirection
 </pre>
 
