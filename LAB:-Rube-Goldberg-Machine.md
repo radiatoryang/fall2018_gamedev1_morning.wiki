@@ -26,6 +26,7 @@ OnTriggerEnter:
 	set "enabled" on myCamera to true
 </pre>
 - test the script, see if you can trigger a camera change when the ball bounces off the floor
+- now that you have a working camera trigger, you can just duplicate this gameObject to make a new one!
 
 ## 3. improve the camera system
 if you want, code some additional functionality for your camera switching system...
