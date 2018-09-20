@@ -1,4 +1,5 @@
 Class Slack: https://fall2018intermediate1.slack.com
+<!--
  - we will use this to communicate instead of e-mail
 - click the "signup" link at the bottom of the page, use your @nyu.edu email address
 - use your preferred first name / last name
@@ -7,6 +8,7 @@ Class Slack: https://fall2018intermediate1.slack.com
 - click the green "New Page" button in the upper-right
 - title your new wiki page with your name, e.g. "Devlog: Robert"
 - you are expected to update and maintain this devlog every week throughout this class
+-->
  ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 - view tutorial slides here (NYU login required) https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/
  ***
