@@ -75,7 +75,7 @@ OnDrawGizmos:
 
 ## requirements
 - it should begin when we press [SPACE]
-- you must have at least 3 camera changes, using physics triggers
+- you must have at least 3 camera changes, using physics triggers (see Step 2)
 - model at least four (4) 3D objects in Maya, and at least 2 of those objects must use Mesh Colliders
 - there should be some kind of finale, activated by a physics trigger
 - add school-appropriate music (but OK Go is banned)
