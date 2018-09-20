@@ -65,7 +65,7 @@ OnDrawGizmos:
 ## 5. build your rube goldberg machine
 - test often!
 - you'll want to switch back and forth between Maya and Unity to fine-tune your Mesh Collider objects
-- when you are halfway done, do a test build in WebGL... trust me
+- **when you are halfway done, do a test build in WebGL... trust me**
 - hint: if you need to test the second half of your machine, you'll have to watch the first half of your machine over and over... unless you made a cheat code that could teleport a ball to a special position?
 
 ## 6. add a starting trigger and a finale
