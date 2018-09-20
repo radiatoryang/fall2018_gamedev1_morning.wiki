@@ -84,6 +84,7 @@ paste links to your WebGL player on itch.io below here!
 - Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-treasure-hunt
 - Sean: https://sparkwon.itch.io/bumbos-odyssey
 - Brian: https://bk1917.itch.io/week2-assignment
+- 3D: https://3dorellana.itch.io/theboatgame
      
   
      
