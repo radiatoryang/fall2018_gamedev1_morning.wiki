@@ -35,7 +35,7 @@ Update:
 	if followTarget is not equal to null, then:
 		// what's the formula to get a vector from point A towards point B?
 		declare a variable of type Vector3 called "newForwardDirection", and set it equal to: the vector from this transform's position towards followTarget's position
-		set this transform's forward equal to newForwardDirection
+		set myCamera's transform's forward equal to newForwardDirection
 </pre>
 
 - to visualize the camera triggers in the Unity Editor, translate this pseudocode and add it to the camera script:
