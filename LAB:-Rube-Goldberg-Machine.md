@@ -16,7 +16,7 @@ examples from a previous semester:
 - tag every Camera as "MainCamera"
      - double-check that your Main Camera is tagged as "MainCamera"
      - create a Camera object, and also set its tag to "MainCamera", and then disable it (uncheck the checkbox on the Camera **component**)
-          - do NOT disable the entire GameObject! only uncheck the checkbox on the Camera component, NOT the checkbox for the whole GameObject at the top of the inspector
+          - do NOT uncheck the checkbox for the whole GameObject at the top of the inspector! that disables the entire GameObject
 - translate this pseudocode, and **put the script on the trigger**:
 <pre>
 declare a public variable of type Camera called "myCamera"
