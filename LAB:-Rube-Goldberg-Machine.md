@@ -15,7 +15,7 @@ examples from a previous semester:
 - create an invisible cube trigger object like we practiced in class
 - tag every Camera as "MainCamera"
      - double-check that your Main Camera is tagged as "MainCamera"
-     - create a Camera object, and also set its tag to "MainCamera", and then disable it (uncheck the checkbox on the Camera component)
+     - create a Camera object, and also set its tag to "MainCamera", and then disable it (uncheck the checkbox on the Camera **component**)
           - do NOT disable the entire GameObject! only uncheck the checkbox next to Camera, not for the whole GameObject
 - translate this pseudocode, and **put the script on the trigger**:
 <pre>
