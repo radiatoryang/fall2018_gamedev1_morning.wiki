@@ -66,3 +66,10 @@ OnDrawGizmos:
 ## 6. add a starting trigger and a finale
 - let us press [SPACE] to start the whole thing... maybe pressing SPACE would move a door out of the way, and let a ball drop down? etc.
 - when the last object reaches an ending, it should activate a trigger for some kind of finale... a big text object that says "THE END"? maybe it turns on a light? maybe it activates some particles? you decide
+
+## requirements
+- it should begin when we press [SPACE]
+- you must have at least 3 camera changes, using physics triggers
+- model at least four (4) 3D objects in Maya, and at least 2 of those objects must use Mesh Colliders
+- there should be some kind of finale, activated by a physics trigger
+- add school-appropriate music (but OK Go is banned)
