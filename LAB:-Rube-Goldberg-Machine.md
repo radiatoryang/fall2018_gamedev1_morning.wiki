@@ -1,3 +1,5 @@
+![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
+
 examples from a previous semester:
 - https://spencerpilarski.itch.io/week-3-homework-rube-goldberg
 - https://kariomart.itch.io/rubego
