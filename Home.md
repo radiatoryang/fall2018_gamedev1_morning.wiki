@@ -83,6 +83,7 @@ paste links to your WebGL player on itch.io below here!
 - Mary: https://whotookmycake.itch.io/moby
 - Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-treasure-hunt
 - Sean: https://sparkwon.itch.io/bumbos-odyssey
+- Brian: https://bk1917.itch.io/week2-assignment
      
   
      
