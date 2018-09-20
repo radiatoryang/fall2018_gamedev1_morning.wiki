@@ -22,7 +22,7 @@ OnTriggerEnter:
 </pre>
 - test the script, see if you can trigger a camera change when the ball bounces off the floor
 
-## 3. improve the camera system (optional, but recommended)
+## 3. improve the camera system
 if you want, code some additional functionality for your camera switching system...
 
 - to make the camera follow an object, translate this pseudocode and add it to the camera script:
