@@ -6,3 +6,7 @@
      2) Painter's Algorithm decides ordering by polygon during rendering (which is costly). Z-Buffering determines distance in a second, preliminary stage, then renders by pixel. The downside to Z-Buffering is that pixels with the same z-distance fight over render priority (which looks funky).
      3) Physical Surface - Top triangle of Tim's Leg. Its vector normal is up, assuming that that section of skin is facing perfectly upward.
      4) The difference between the painter's algorithm and z-buffering was really interesting, because I believe I've worked with painter's algorithm in processing, and z-buffering in Unity (I think). It's the kinda thing that I already knew, but enjoy having a reference term for now.
+
+**Homework 3 - Messing Around in 3D Studio**
+     1) They probably are rendering every once in a while to check the render for errors while working. In Maya we don't need to do this because the program renders the workspace in realtime while editing.
+     2) Similarities include: Vertex selection, mirror editing, and the move/rotate/scale tools.
