@@ -10,3 +10,5 @@
 **Homework 3 - Messing Around in 3D Studio**
      1) They probably are rendering every once in a while to check the render for errors while working. In Maya we don't need to do this because the program renders the workspace in realtime while editing.
      2) Similarities include: Vertex selection, mirror editing, and the move/rotate/scale tools.
+     3) 3D Studio 4 was released in 1994. I've looked for games for a while but I can't find any directories of 3D Studio R4 Games, and Google searches aren't finding anything either. Happy days.
+     4) I'm glad that I'm working in 3D now. Good ideas come out of technological restraints (like early 3D), but I'd rather work with easier tools and place restraints on my work arbitrarily than be forced to adhere to more difficult work and design tools.
