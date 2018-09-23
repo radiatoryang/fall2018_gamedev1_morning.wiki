@@ -5,7 +5,9 @@ I think that the user was rendering because they needed to see the progress of t
 
 - Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
 
-1) The Pathmaker 2) Smoothing Tool 3) Shape tools (move, rotate, etc)
+1. The Pathmaker 
+2. Smoothing Tool 
+3. Shape tools (move, rotate, etc)
 
 - What year is 3DS 4 from? Google / name two 3D games from that year.
 
