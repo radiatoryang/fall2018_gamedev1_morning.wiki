@@ -1,3 +1,20 @@
+Devlog Week 3
+- Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+
+I think that the user was rendering because they needed to see the progress of their work. We don't do this in Maya as much because we can see the final product as we are making it, therefore regular renders are not necessary.
+
+- Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+
+1) The Pathmaker 2) Smoothing Tool 3) Shape tools (move, rotate, etc)
+
+- What year is 3DS 4 from? Google / name two 3D games from that year.
+
+.3ds 4 came out in 1994. Some 3D games that came out in 1994 include Nitemare 3D and Donkey Kong Country.
+
+- Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+
+Making 3D in the 90s seems very tedious and annoying so I am very thankful that I'm learning how to do it now, rather than back then. However, maybe having learned it in the 90s would have made the transition into better programs a lot easier and made them better modelers overall. 
+
 Devlog Week 2
 - Why do we rely on triangles instead of quads (squares) in 3D graphics?
 
