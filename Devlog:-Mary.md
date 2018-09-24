@@ -1,5 +1,7 @@
 wk3.
 Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
+I think the user made a render at 2:22 to check that the model is solid. I'm not sure if he/she intended to only look at the silhouette or wasn't as concerned with lighting during that time, but the render at 3:18 shows the cup with lighting. It proves that the cup is a solid object and that it is reflecting shadows correctly. We don't do that anymore because rendering is time and resource consuming. Each adjustment in the scene will need to be rendered, which is unnecessary. 
+
 Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
 bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
 What year is 3DS 4 from? Google / name two 3D games from that year.
