@@ -13,3 +13,10 @@ From the video, I was able to gather that triangles are used mainly for the sake
 Looking at a physical surface (wall) near me, its surface normal in vector 3 would be (1, 0, 0) or (0, 0, 1) because the direction that is perpendicular to the wall would be a horizontal line.
 
 One thing I found interesting was the explanation of how Z-Fighting causes the glitches in the walls that we see all the time. And the whole thing made so much sense because of how you can mainly see the flickering when the objects are moving on the screen.
+
+Devlog 03: 
+
+The user make renders at 2:22 and 3:18 so that the wireframe can be made into an actual 3D object and to see if everything checks out right. I believe that people don't regularly make renders when working in Maya because the program does the rendering in real time.
+There actually seem to be many tools that seem to be similar between Maya and 3DS 4 such as a smoothing tool which seems to smooth out rough edges, various shape making tools such as tools to make quads, ellipses, and lines, along with various transform tools to move things around.
+3D Studio 4 was made in 1994 and Tekken and Doom II were both 3D games that were also made in that year.
+I am extremely thankful for learning 3D in 2018. Making 3D back then seems like the biggest pain in the neck in the world.
