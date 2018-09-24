@@ -7,6 +7,11 @@ We rely on triangles instead of quads in 3D graphics because triangles can be us
 The painters algorithm is a method of creating a scene by rendering the objects in the background before rendering objects on the foreground, to allow the image on the screen to look smooth and not overload the computer's rendering powers. The Z-buffer is an alternative algorithm that can be used to achieve the same affect; instead of coloring pixels, it checks the distance of the polygon versus what is recorded in its Z-buffer.
 In the instance of the desk I am sitting at, its surface normal in vector 3 would be the surface of the wood that I am able to see, touch, and interact with. To be honest, the entire video left me more confused and full of questions than before I watched it, the only part that made a little bit of sense was the part about the painter's algorithm.
 
+Week 3:
+I think the user created renders to see how the model would look like in game or within the engine they were working in. I don't think we make renders anymore because Maya is easily compatible with most popular game engines so the way it is projected in the software is pretty accurate to what is displayed within Maya.
+There are some similarities between, 3DS 4 and Maya mainly the simple move and draw buttons to create new lines or to manipulate the objects, however they both have tools to manipulate the camera and lighting of the scene, which is unexpected.
+The initial release of the software was in 1996, and two 3D games from that year are _Super Mario 64_ and _Tomb Raider_.
+I am really grateful that I am able to work within modern software as opposed to the older alternatives, just because it seems much easier and more accessible to learn because there are more resources available to me to teach myself how to use the software, that probably would not have been available to those older modelers.
 
 
 
