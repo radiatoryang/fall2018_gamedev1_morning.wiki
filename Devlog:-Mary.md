@@ -4,8 +4,18 @@ I think the user made a render at 2:22 to check that the model is solid. I'm not
 
 Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
 bonus: in Maya, the Lathe tool is called "Revolve"... here's a tutorial on how to use it: https://www.youtube.com/watch?v=JYTCtUn_WGc
+1. Mirror
+2. Helix
+3. Scale
+4. Bevel
+5. Shapes (box/rectangle, cylinder, sphere)
+
 What year is 3DS 4 from? Google / name two 3D games from that year.
+1994, System Shock and Earthworm Jim
+
 Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
+I kind of wish I was making 3D back then because it seems a lot more straightforward. Although 3D modeling apps are more powerful now, they seem very bloated. They're intimidating and a little hard to pick up, which is unfortunate since a lot of 3D modeling is manipulating primitive shapes. I am very glad I don't have to deal with all the lighting toggles in 3DS 4r (although I might just not know it yet) in today's apps. 
+I guess the best case scenario would be to pick up 3D around 2000 - 2010 so that all these new features would be easier to digest as they are released. 
 
 wk2.
 
