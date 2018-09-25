@@ -5,5 +5,10 @@ Due to the fact that video-games are an amalgamation of audio, visual, and inter
 
 Week 2:
 
-Reading Response:
+READING RESPONSE:
 Triangles are used for 3D graphics because three points in a space is the bare minimum you need to have to define a plane, or a flat surface. In terms of occlusion, the painter's algorithms renders objects from furthest to closest to the player/camera while Z-Buffering finds out the distance of polygons that are closest to the camera (distance) in the game space and scan-lines the shapes according to this buffer. For the vector 3 of a wall to the right of me would be (-1,0,0) as the face of the wall is facing outwards towards the left. I've always found how strangely effective anti-aliasing is for how simple of a technical trick it is to create the illusion of smoother lines on a screen of pixels. It's mind boggling how slight changes in light/color create such a difference in visual fidelity. 
+
+Week 3:
+
+READING RESPONSE:
+Watching the slow nature of 3D Studio 4 was quite frustrating compared Maya's much quicker workflow. This is probably why the person in the video had to render twice before finishing his wireframe, as they needed to check if their mesh had any errors/the model didn't look like what they imagined it to be. Maya does this in real-time so there's no need to wait. In terms of similar tools between the two programs, buttons to manipulate the vertex, scaling, and even mirrored creation are present. Since 3D studio 4 was released in 94, I can see how assets in games like Daytona USA or Myst were created in such 3d modeling software. I sort of wish I started to learn how to 3D model from this era, as I feel it would have given me both an insane foundation of understanding 3d space/math and a great deal of patience. While I agree Maya 2018 is way better than 3D studio, I'm curious how it would have felt working in 3D graphics when it was still in its infancy.
