@@ -8,3 +8,7 @@ What stands out to me is the role of Monetization Designer because while it soun
 3. There is a table near me, and the surface normal of the tabletop would be (0f, 1f, 0f) as it is facing straight vertically. 
 4. Anti-aliasing makes a lot of sense once explained since I have seen the lighter shades on the edges of shapes when I work on things in photoshop. Now I know why there are lighter squares. 
 
+## 9/25/2018
+1. The user makes renderers because that seems to be the only way to see the surface, as the program defaults to only showing the vertices and axis. We do not create them today because Maya shows us what the object looks like rendered automatically. 
+2.
+
