@@ -11,3 +11,6 @@ Pick a part of the video where you thought either "wow that makes so much sense"
 
 We Rely on triangles because they are simpler, "3 points define a plane".  This allows us to use three coordinates to define a plane which we see on the screen (Xyz in unity). Painter's Algorithm uses an algorithm to order the polygons in order to fill them up using anti aliasing, while Z-Buffer uses a pre set matrix of values set in memory.  Z-Buffer tests each pixel and tests for overlaps, and Z-Buffer is faster due to it skipping overlapping pixels that won't even show.  Im looking at my keyboard, its surface normal would be (0f, 1f, 0f) because the light from my desk is shining directly down on it.  I didn't understand how Z-Buffer reflected on the polygon values using infinity.  She was like "20 wins easily" and I just didn't understand what that even meant.
 
+# Week 3
+
+I think it may be that the computers could possibly have not been able to handle renders of detailed models back then compared to now so we do not have to render as often.  The Rotate, Scale, and Move tools are all in Maya as well as 3DS 4.  3DS was released in 1994 and 2 games that were released that year were The Elder Scrolls: Arena and Donkey Kong Country.  I am very thankful I do not have to deal with that much meticulous stuff, and can use the technology of 2018.
