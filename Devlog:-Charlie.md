@@ -1,5 +1,15 @@
 chips
-Delog 02:
+Devlog 03:
+I think the user makes renders to actually visual what they are creating. We don’t ever really do this because we are able to drag and pull visible models so there is no need for rendering it out.
+
+It has scale, auto smooth, vertices selection functions, all of which are in maya
+
+3DS 4 is from 1994, the year in which Donkey Kong Country and Tekken were released
+
+There isn’t a single part of me that would like to 3d back then. I am bad enough as is with Maya so I know that I wouldn’t even be able to produce in 3DS 4
+
+
+Devlog 02:
 
 Triangles are used for simplicity, 3 points always create a plane to map on a 3D object, there is no guarantee that a shape with 4 or more points will be able to do such, so three is the perfect minimum to create these shapes
 
