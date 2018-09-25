@@ -47,6 +47,7 @@ add links to Rube Goldberg WebGL players below here
 - Sean: https://sparkwon.itch.io/frogdigestivesystemexe
 - Sam: https://samyoed.itch.io/rube-goldberg
 - Cindy: https://cinlin.itch.io/rube-goldberg
+- 3D: https://3dorellana.itch.io/goldberg
 
      
      
