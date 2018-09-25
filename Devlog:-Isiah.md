@@ -20,7 +20,7 @@
    * I think the user makes renders during the modeling process in order to test if the computer can safely handle rendering the model. Today, we are lucky to have computers and software that are lightyears more powerful than 20 years ago so we don't usually need to worry about rendering models unless they are very taxing on our machines.
 * Which functions/buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
    * Similar to Maya, 3DS 4 has the Scale, Boolean, and Rotate tools.
-*What year is 3DS 4 from? Google/name two 3D games from that year.
+* What year is 3DS 4 from? Google/name two 3D games from that year.
    * 3DS 4 was released in 1994. That also os the same year that _Tekken_ and _Donkey Kong Country_ were released. DId the developers use this software to work on those games?
 * Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
    * I'm grateful that I am working on 3D in 2018 because after watching somebody work in 3DS 4, it seems to me that 3D in the 90s was VERY Difficult.
