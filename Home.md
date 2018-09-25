@@ -45,6 +45,7 @@ add links to Rube Goldberg WebGL players below here
 - Jackson: https://jcela.itch.io/rainbowroad
 - Sean: https://sparkwon.itch.io/frogdigestivesystemexe
 - Sam: https://samyoed.itch.io/rube-goldberg
+- Cindy: https://cinlin.itch.io/rube-goldberg
 
      
      
