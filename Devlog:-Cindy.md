@@ -1,4 +1,15 @@
 **_Week 3_**
+* **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
+The user likely made those renders in order to make sure the model they revolved out looks how they want it to, because 3DS 4 cannot render out actual faces, only the wireframe. Maya now can display faces and present the result of revolves or bevels, etc., immediately, and in the model's final form. It's now possible to work from start to finish in the viewport that 3DS 4 presents only after rendering, with wireframe now being relegated to an optional view instead of a mandatory view. Because of this, there's no point in regularly making renders in Maya - the render of 3DS 4 is the default workspace in Maya.
+
+* **Which functions / buttons from 3DS 4 are in Maya too? Name at least 3 similarities.**
+The smoothing and the mirror functions exist in both 3DS 4 and Maya. Both programs also have a list of materials that can be used without needing to search outside the program. 
+
+* **What year is 3DS 4 from? Google / name two 3D games from that year.**
+3DS 4 is from 1994. Tekken 1994 and Nitemare 3D both came out in 1994.
+
+* **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?**
+3DS 4 looks like the most incomprehensible, clunky piece of 3D modeling possible, I'm indescribably glad to not have to learn all that. 
 
 **_Week 2_**
 * **Why do we rely on triangles instead of quads (squares) in 3D graphics?**
