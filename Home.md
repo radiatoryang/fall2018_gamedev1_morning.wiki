@@ -36,10 +36,10 @@ HOMEWORK GOES BELOW HERE
 ***
 add links to Rube Goldberg WebGL players below here
 ***
-- Maddy: https://msutton22.itch.io/rube-goldberg-machine
 - Kevin: https://kevin-ray.itch.io/rube-goldberg-unity
 - Samina: https://saminatrachier.itch.io/rube-goldberg-machine
 - Ryan: https://saladprodigy.itch.io/week3-homework
+- Maddy: https://msutton22.itch.io/rube-goldberg-machine
 - Ren: https://kreetin7.itch.io/the-cookie-machine
 - Charlie: https://chazzmcfreely.itch.io/rubs
 - Matt: [https://rhetoricalflamingo.itch.io/itddev-week4-rubegoldbergpencilsharpener](https://rhetoricalflamingo.itch.io/itddev-week4-rubegoldbergpencilsharpener)
