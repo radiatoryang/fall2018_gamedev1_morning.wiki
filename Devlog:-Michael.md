@@ -14,7 +14,9 @@ The table I’m sitting beside has a durface normal of (0,1,0) because the top o
 
 Anti-aliasing is something that I’ve noticed from time to time, but never really consciously considered why it was necessary. It’s interesting how some light coloration can make an object look so much smoother.
 
+
 Devlog 9/25
+
 Presumably, the user checks the renders at those times to ensure that there are no errors. With Maya, our 3D objects are rendered in real time, meaning we can notice any errors on the fly.
 Both programs share the most standard tools, including basic shapes, lines, the ability to move/rotate/scale objects, and vertex manipulation. It seems like they share other similarities, but I’m not familiar with either product enough to say with certainty. 
 3D Studio 4 was released in 1994, the same year that Doom II and the original Tekken were released. 
