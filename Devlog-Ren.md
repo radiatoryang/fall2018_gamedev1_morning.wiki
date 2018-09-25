@@ -11,4 +11,4 @@ What stands out to me is the role of Monetization Designer because while it soun
 ## 9/25/2018
 1. The user makes renderers because that seems to be the only way to see the surface, as the program defaults to only showing the vertices and axis. We do not create them today because Maya shows us what the object looks like rendered automatically. 
 2.
-
+3. 3DS is from 1996, two 3D games from that era are Quake and the original Diablo. 
