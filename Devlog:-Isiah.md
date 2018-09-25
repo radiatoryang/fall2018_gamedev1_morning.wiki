@@ -9,7 +9,7 @@
 * Why do we rely on triangles instead of quads (squares) in 3D graphics?
     * The reason why we rely on triangles instead of squares in 3D graphics is for the sake of simplicity. 3 points are the minimum amount needed in order to define a plane, so we use triangles instead of more complex shapes to render graphics.
 * What’s the difference between Painter’s Algorithm vs Z-Buffer?
-    * The Painter's Algorithm handles occlusion by sorting and rendering polygons from farthest to nearest, much like how a painter starts a piece with the background. Unlike the Painter's Algorithm, the Z-Buffer doesn't not need to sort polygons, which makes it the faster of the two. Instead, the Z-Buffer checks the distance of polygons versus what it has recorded and then renders based on that. 
+    * The Painter's Algorithm handles occlusion by sorting and rendering polygons from farthest to nearest, much like how a painter starts a piece with the background. Unlike the Painter's Algorithm, the Z-Buffer doesn't need to sort polygons, which makes it the faster of the two. Instead, the Z-Buffer checks the distance of polygons versus what it has recorded and then renders based on that. 
 * Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
     * When I look at my table in my bedroom, I can see that its surface normal would be facing diagonally upwards towards me. This is because I can see the light reflecting off of it brightly, and the light in my room is on the ceiling, so it is hitting the table directly
 * Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
@@ -17,10 +17,10 @@
 
 **DEVLOG 03**
 *Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
-   * I think the user makes renders during the modeling process in order to test if the computer can safely handle rendering the model. Today, we are lucky to have computers and software that are lightyears more powerful than 20 years ago so we dont usually need to worry about rendering models unless they are very taxing on our machines.
-*Which functions/buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
+   * I think the user makes renders during the modeling process in order to test if the computer can safely handle rendering the model. Today, we are lucky to have computers and software that are lightyears more powerful than 20 years ago so we don't usually need to worry about rendering models unless they are very taxing on our machines.
+* Which functions/buttons from 3DS 4 are in Maya too? Name at least 3 similarities.
    Similar to Maya, 3DS 4 has the Scale, Boolean, and Rotate tools.
 *What year is 3DS 4 from? Google/name two 3D games from that year.
-   *3DS 4 was released in 1994. That also os the same year that _Tekken_ and _Donkey Kong Country_ were released. DId the developers use this software to work on those games?
+   * 3DS 4 was released in 1994. That also os the same year that _Tekken_ and _Donkey Kong Country_ were released. DId the developers use this software to work on those games?
 *Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
-  *I'm grateful that I am working on 3D in 2018 because after watching somebody work in 3DS 4, it seems to me that 3D in the 90s was VERY Difficult.
+  * I'm grateful that I am working on 3D in 2018 because after watching somebody work in 3DS 4, it seems to me that 3D in the 90s was VERY Difficult.
