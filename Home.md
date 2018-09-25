@@ -44,6 +44,7 @@ add links to Rube Goldberg WebGL players below here
 - Matt: [https://rhetoricalflamingo.itch.io/itddev-week4-rubegoldbergpencilsharpener](https://rhetoricalflamingo.itch.io/itddev-week4-rubegoldbergpencilsharpener)
 - Jackson: https://jcela.itch.io/rainbowroad
 - Sean: https://sparkwon.itch.io/frogdigestivesystemexe
+- Sam: https://samyoed.itch.io/rube-goldberg
 
      
      
