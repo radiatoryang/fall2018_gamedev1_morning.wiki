@@ -10,5 +10,6 @@ What stands out to me is the role of Monetization Designer because while it soun
 
 ## 9/25/2018
 1. The user makes renderers because that seems to be the only way to see the surface, as the program defaults to only showing the vertices and axis. We do not create them today because Maya shows us what the object looks like rendered automatically. 
-2.
+2. The similarities between 3DS and Maya are: you can still edit individual vertices in a vertices mode, you can still hand draw objects with your mouse, and you can still rotate your object. 
 3. 3DS is from 1996, two 3D games from that era are Quake and the original Diablo. 
+4. I do not wish I was making 3D games back then, I am bad enough at Maya as a program, and Maya seems far more intuitive than this software. I'm thankful to be learning 3D in 2018 but I also wish I was learning 3D in maybe another 20 years when technology is even more intuitive and easy to understand with even more options. 
