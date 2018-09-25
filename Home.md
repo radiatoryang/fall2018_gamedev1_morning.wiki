@@ -43,6 +43,7 @@ add links to Rube Goldberg WebGL players below here
 - Ren: https://kreetin7.itch.io/the-cookie-machine
 - Matt: [https://rhetoricalflamingo.itch.io/itddev-week4-rubegoldbergpencilsharpener](https://rhetoricalflamingo.itch.io/itddev-week4-rubegoldbergpencilsharpener)
 - Jackson: https://jcela.itch.io/rainbowroad
+- Sean: https://sparkwon.itch.io/frogdigestivesystemexe
 
      
      
