@@ -1,3 +1,13 @@
+Week 3)
+
+I think there could be many reasons why he renders them beforehand like for the sake of saving progress occasionally due to how it seems not easy to fix/undo progress in the editor. And I think he placed some physics/light effects on the cups at 2:22 and 3:18, so maybe the computer at that time doesn’t have enough memory to calculate them correctly in real time, and it was better, at that time, it was like a command sense to render any important changes you made before editing further from there. We don’ do that in Maya the models users create have much more complex calculations, and it takes more time to render. And user can fix anything in realtime with ease compared to 3DS 4.
+
+Create, Rotate, Shapes and Scale functions are still in today’s Maya too. 
+
+3D Studio R4 was a 1994 modeling program. The two games developed with it were Donkey Kong Country and System Shock. 
+
+I do appreciate the capability and better UI of today’s Maya, but I think the 3D Studio R4 wasn’t too bad at all - it actually seems great. I think the modeling technique and polygon count it can actually render was way less in terms of complexity back in1994. So the user’s job with modeling was more about adding much detail and important characteristics as much as possible in the given polygon count, which was also way less maximum polygon count compared to nowadays. There weren’t as much 3D modeling programs to compared to back in the day, so, as for the UI, it looks straightforward and manageable. 
+
 Week_01) 
 
 For me, I think the best roles were the level designer, UI designer, and community manager. They sounded to make the most sense to me as they were thoughtful in the aspect of players interacting with the game. They seemed to like my type of thinking and perspective when it comes to game development. As for the worst roles, the CEO and Monetization Designer were the worst. What they said were only regarding the business side of the game but didn’t really think about the “success” of the game – will people like it enough to pay for it. I think such a perspective is important, but it could also potentially ruin the game. I think the game must be “good” before thinking about making money. 
@@ -14,3 +24,4 @@ The difference between Painter’s Algorithm and Z-Buffer is that each uses a di
 The surface normal in Vector 3 of my keyboard would be something like (0f,1f,0f). It’s perpendicular and flat on my desk. 
 
 Z-Buffer made so much sense in understanding the flickering effects in certain games. Many people called them as “bugs” or “glitches” when they encountered them. I thought there were some glitches too at first, but because I encountered them numerous times, I always thought there must be reason behind it - there must be a solid reason why developers can’t really do anything with it. Some game examples were like “Call of Duty Modern Warfare” - it has great balance between great visual fidelity and high framerate yet I often found those flicking effects. Now, I know it was because they were using Z-Buffer algorithm for graphical calculations.
+
