@@ -68,8 +68,8 @@ To upload your files to GitHub, you need to "push" your commits
 ## 3. save a backup / snapshot (a "commit") in Git
 Git is only useful if you make **commits** -- a commit is a snapshot / backup of all the files in your folder
 - click on ``Commit Message`` and type a good message to describe your changes
-     good example: "initial commit" or "added new script for level 3, changed rock model to look more orange"
-	 bad example: "blah" or "robert smells" or "I hate git"
+     - good example: "initial commit" or "added new script for level 3, changed rock model to look more orange"
+     - bad example: "blah" or "robert smells" or "I hate git"
 - to commit a file, you must "stage" it first
      - click ``Untracked files`` button
 	 - click the ``Stage`` button next to each file you want to stage (hint: all of them)
