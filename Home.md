@@ -42,6 +42,7 @@ HOMEWORK GOES BELOW HERE
 ### prototype player movement, camera, and mechanic (with basic test level)
 - you have learned how to make third person and first person games; choose one
 - build a simple test level, it's OK if it's just gray boxes
+- **AVOID WORKING IN MAYA**, don't do your artpass yet, **focus on prototyping your game functionality**
 - from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git)
 
 ***
