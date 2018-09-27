@@ -1,3 +1,16 @@
+**_Week 4_**
+* **Which of Michael Brough's steps seem most important to you? Why?**
+Step 7 seems to be the most important - in the end you'll never have enough time, so tying up loose ends by merging things in order to have a game that works instead of the game you wanted is something that always happens, and is integral to having a game to submit at all.
+
+* **So... What is your midterm game concept? (2-3 sentences maximum)**
+A blobby human has to cross the wreckage of a bridge, collecting rocks along the way, in order to build a tiny rock tower in the middle of a big river. 
+
+* **What will happen in it? How big will your game world be? Can you build all that?**
+There's a big river, with wreckage floating in it. The game world is just the two shores and the river, with random rocks and planks of wood. There's one really big rock in the middle. Some rocks can be picked up, and be placed on the big middle rock to make a tower.
+
+* **What will be hard to make? Foresee any difficulties? What do you need to learn to do?**
+The water will be annoying to texture, and deciding where to place the flotsam and rocks to create the optimal platforming will be hard. I will have to learn how to make believable water in Unity.
+
 **_Week 3_**
 * **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?**
 The user likely made those renders in order to make sure the model they revolved out looks how they want it to, because 3DS 4 cannot render out actual faces, only the wireframe. Maya now can display faces and present the result of revolves or bevels, etc., immediately, and in the model's final form. It's now possible to work from start to finish in the viewport that 3DS 4 presents only after rendering, with wireframe now being relegated to an optional view instead of a mandatory view. Because of this, there's no point in regularly making renders in Maya - the render of 3DS 4 is the default workspace in Maya.
