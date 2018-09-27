@@ -24,3 +24,13 @@
    * 3DS 4 was released in 1994. That also os the same year that _Tekken_ and _Donkey Kong Country_ were released. DId the developers use this software to work on those games?
 * Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2018?
    * I'm grateful that I am working on 3D in 2018 because after watching somebody work in 3DS 4, it seems to me that 3D in the 90s was VERY Difficult.
+
+**DEVLOG 04**
+* which of Michael Brough's steps seem most important to you? why?
+   * Step 2 is the most important to me. I feel that believing that your work is real and works is super important because it can motivate me to keep working at it and making it better. instead of thinking I have a prototype that I need to build, believing that I have a game that I need to improve brings my mind ease when working.
+* so... what is your midterm game concept? (2-3 sentences maximum)
+   * my midterm game concept is a game where the player is wearing their favorite shoes. However, it is a mess outside and the player has to avoid different hazards on the ground by running and jumping around the environment. The cleaner you keep your sneakers, the higher your score will be. 
+* what will happen in it? how big will your game world be? can you build all that?
+   * In the game, the player will navigate through a city-like environment littered with hazards that will mess up the player's shoes, such as poop, puddles, mud, wet grass, gum, etc. The game world will initially be one level with hazards everywhere, and I think I can build all that. 
+* what will be hard to make? foresee any difficulties? what do you need to learn to do?
+   * This project will be modeling intensive since I intend on having multiple hazards. The first priority will be modeling the player character and their shoes, three hazards, and some city buildings. I think the difficult part will be modeling oblong objects like dog poop and gum, but I am confident I can do it!
