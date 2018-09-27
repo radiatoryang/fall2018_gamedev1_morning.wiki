@@ -35,7 +35,7 @@ HOMEWORK GOES BELOW HERE
 ## MIDTERM MILESTONE 1, due October 2
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
 - which of Michael Brough's steps seem most important to you? why?
-- what is your game concept?
+- so... what is your midterm game concept? (2-3 sentences maximum)
 - what will happen in it? how big will your game world be? can you build all that?
 - what will be hard to make? foresee any difficulties? what do you need to learn to do?
 
