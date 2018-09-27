@@ -10,7 +10,7 @@
 ## 2. create a Git folder ("repository") for your Unity project folder
 A Git **repository** ("repo") is a folder that remembers how it changes
 - in Sublime Merge, click ``New Repository`` and browse to your project folder (the folder that has \Assets\ and \ProjectSettings\ in it)
-- (VERY IMPORTANT) then go to ``Tools > Edit .gitignore...`` and open it in a text editor
+- (VERY IMPORTANT) then go to ``Tools > Edit .gitignore...`` and open it in a text editor like Notepad (Windows) or TextEdit (Mac)
      - google "gitignore unity", click the first result, then copy and paste that template into your own
 	 - WHY? the GitIgnore tells Git what files to ignore, and for Unity, we want to ignore 99% of these files... if you don't do this step, then you will have to check thousands of useless files every time you use Git
 	 
