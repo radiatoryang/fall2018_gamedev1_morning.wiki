@@ -87,6 +87,7 @@ add links to Rube Goldberg WebGL players below here
 - Matt: [https://rhetoricalflamingo.itch.io/itddev-week4-rubegoldbergpencilsharpener](https://rhetoricalflamingo.itch.io/itddev-week4-rubegoldbergpencilsharpener)
 - Jackson: https://jcela.itch.io/rainbowroad
 - Kevin: https://kevin-ray.itch.io/rube-goldberg-unity
+- Brian: https://briankim.itch.io/rubegoldberg (still in the works...)
 - Sean: https://sparkwon.itch.io/frogdigestivesystemexe
 - Sam: https://samyoed.itch.io/rube-goldberg
 - Cindy: https://cinlin.itch.io/rube-goldberg
