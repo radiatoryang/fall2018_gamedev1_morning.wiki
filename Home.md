@@ -10,9 +10,51 @@ Class Slack: https://fall2018intermediate1.slack.com
 - you are expected to update and maintain this devlog every week throughout this class
 -->
  ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
-- view tutorial slides here (NYU login required) https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/
+- [tutorial slides (NYU login required)](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/)
+ ### HOW TO USE GIT / GITHUB
+- [TELL ME HOW TO GIT tutorial](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git)
  ***
 HOMEWORK GOES BELOW HERE
+***
+
+## MIDTERM PROJECT: autobiographical game (solo project)
+- choose a memory, or moment, or real-world real-life aspect of your life / daily routine / identity
+- keep it **small** (you only have 3-4 weeks to do this), keep it **short (1-4 minutes long)**
+- must have 1 interaction / mechanic / verb other than basic movement (e.g. jump, pick-up, vomit, sing, dance, etc.)
+- must be "character based" (control a character in a game world)
+- must use 3D assets (a "2.5D" game is OK)
+    - you must model at least one of each in Maya:
+	- a character (player or npc)
+	- gameplay object / powerup / pickup / item
+	- world object / decoration
+- must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
+- as usual: TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED, ASSET STORE IS BANNED, NO OK GO MUSIC, ONLY A LITTLE ANIME ALLOWED (5% maximum)
+- some examples from past semesters: https://itch.io/jam/nyu-fall2017-midterms // https://itch.io/jam/nyu-fall2017-midterms2
+- turn in via itch.io jam page: https://itch.io/jam/nyu-fall-2018-midterms1
+
+## MIDTERM MILESTONE 1, due October 2
+### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
+- which of Michael Brough's steps seem most important to you? why?
+- what is your game concept?
+- what will happen in it? how big will your game world be? can you build all that?
+- what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+### prototype player movement, camera, and mechanic (with basic test level)
+- you have learned how to make third person and first person games; choose one
+- build a simple test level, it's OK if it's just gray boxes
+- from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git)
+
+***
+add links to prototype WebGL player **and your GitHub repo**
+***
+     
+     
+
+
+     
+
+
+***
 ***
 
 # WEEK 3 HOMEWORK, due Sept 25
