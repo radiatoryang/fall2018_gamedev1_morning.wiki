@@ -45,7 +45,7 @@ HOMEWORK GOES BELOW HERE
 - from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git)
 
 ***
-add links to prototype WebGL player **and your GitHub repo**
+add links to prototype WebGL player **and your GitHub repo** below here...
 ***
      
      
