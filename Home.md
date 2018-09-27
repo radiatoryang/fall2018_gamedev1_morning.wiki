@@ -29,7 +29,7 @@ HOMEWORK GOES BELOW HERE
 	- world object / decoration
 - must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
 - as usual: TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED, ASSET STORE IS BANNED, NO OK GO MUSIC, ONLY A LITTLE ANIME ALLOWED (5% maximum)
-- some examples from past semesters: https://itch.io/jam/nyu-fall2017-midterms // https://itch.io/jam/nyu-fall2017-midterms2
+- some examples from past semesters: https://itch.io/jam/nyu-fall2017-midterm // https://itch.io/jam/nyu-fall2017-midterms2
 - turn in via itch.io jam page: https://itch.io/jam/nyu-fall-2018-midterms1
 
 ## MIDTERM MILESTONE 1, due October 2
