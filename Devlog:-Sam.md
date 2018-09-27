@@ -20,3 +20,8 @@ The user make renders at 2:22 and 3:18 so that the wireframe can be made into an
 There actually seem to be many tools that seem to be similar between Maya and 3DS 4 such as a smoothing tool which seems to smooth out rough edges, various shape making tools such as tools to make quads, ellipses, and lines, along with various transform tools to move things around.
 3D Studio 4 was made in 1994 and Tekken and Doom II were both 3D games that were also made in that year.
 I am extremely thankful for learning 3D in 2018. Making 3D back then seems like the biggest pain in the neck in the world.
+
+Devlog 04:
+Ideas
+-Trying to get home before midnight, you have to try to speed + not get caught by police + answer your texts at traffic lights + not hit any other cars
+
