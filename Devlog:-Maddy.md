@@ -1,3 +1,21 @@
+Devlog Week 4
+
+- Which of Michael Brough's steps seem most important to you? Why?
+
+I think step five is the most important. Playing a game while you're making it, over and over again is super important. For testing that everything works, testing that it's actually fun, testing that continuing on is actually doable. It's super important to play your game as much as you can. I think you should always be an expert at your own game. 
+
+- So... what is your midterm game concept? (2-3 sentences maximum)
+
+I am making a game about the time I was a lifeguard in high school. The plan is to have a playable lifeguard character (me) that patrols the pool, has to clean up around the deck, and save a drowning kid. 
+
+- What will happen in it? How big will your game world be? Can you build all that?
+
+The main mechanics will be walking, picking things up, and diving in to save a kid. The world will not be very big; just the pool and the deck really. I think I'll definitely be able to build the world I'm imagining as there is not a ton to it.
+
+- What will be hard to make? Foresee any difficulties? What do you need to learn to do?
+
+I'm not great at modeling so the idea of making so many 3D models is a little intimidating. That's the issue I'm most concerned with, as I feel pretty confident in my skills of programming what I want to happen. I think I just need to practice 3D modeling as much as possible to make something I'm happy with.
+
 Devlog Week 3
 - Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
 
