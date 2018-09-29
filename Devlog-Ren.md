@@ -13,3 +13,10 @@ What stands out to me is the role of Monetization Designer because while it soun
 2. The similarities between 3DS and Maya are: you can still edit individual vertices in a vertices mode, you can still hand draw objects with your mouse, and you can still rotate your object. 
 3. 3DS is from 1996, two 3D games from that era are Quake and the original Diablo. 
 4. I do not wish I was making 3D games back then, I am bad enough at Maya as a program, and Maya seems far more intuitive than this software. I'm thankful to be learning 3D in 2018 but I also wish I was learning 3D in maybe another 20 years when technology is even more intuitive and easy to understand with even more options. 
+
+
+## 10/2/2018
+1. The most important part of "How to do a Game Jam" is number 2, believe that it is a real game. Mostly because convincing yourself something will work seems to be the best way for me to get something done. If it doesn't work, make it work. Everything will work until it doesn't, in which case do number 6 and drop it. 
+2. My midterm concept is to create a game in which you are absurdly tiny and have to get ready for class on a Monday morning by climbing up to the objects you need, like an exaggeration of my current height problems. 
+3. The game world is only one room, my side of my tiny dorm, and in it you jump up onto surfaces in order to get to triggers. Those triggers turn on a light and that light changes the text so you know which object to get next. There are 6 objects in total, so it should not be too hard to build. 
+4. What will be hard for me is my backpack, the final trigger since it's more rounded than the desk or computer or coffee maker. Maya is my biggest challenge as it isn't intuitive to me and what I can do in class is not necessarily what I can do on my own. So creating the object models will be the biggest issue. 
