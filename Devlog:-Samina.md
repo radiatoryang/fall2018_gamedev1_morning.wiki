@@ -15,6 +15,10 @@ There are some similarities between, 3DS 4 and Maya mainly the simple move and d
 The initial release of the software was in 1996, and two 3D games from that year are _Super Mario 64_ and _Tomb Raider_.
 I am really grateful that I am able to work within modern software as opposed to the older alternatives, just because it seems much easier and more accessible to learn because there are more resources available to me to teach myself how to use the software, that probably would not have been available to those older modelers.
 
+Week 4:
+
+I believe that step 6 is probably the most important to me, though the most painful part of game development. In previous games that I have made, I focused so heavily on the fact that I could not accurately create the vision in my head for my game that I would just get frustrated and want to give up. My concept for my midterm project is that I want to be able to pet as many dogs as possible in the span of a minute, I want to keep it a pretty small fast paced game, and because of this my challenge lies not in the fact that the actual creation of the mechanics will be hard because it will mostly be a run-and-touch type of game, rather making sure the game feels good to play. Because my mechanics are so simple I have nothing to hide behind if they are bad, therefore I will try my best to continuously playtest and be flexible in my tweaking based on that feedback. I hope to make multiple waves if I can, so I will have to teach myself how to mess with prefabs and spawners, I just hope that the scope of the challenge is appropriate for the time we are given.
+
 
 
 
