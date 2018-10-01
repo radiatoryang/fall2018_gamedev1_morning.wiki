@@ -48,7 +48,7 @@ HOMEWORK GOES BELOW HERE
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-     
+     -Samina: https://saminatrachier.itch.io/midterm-1 || https://github.com/saminatrachier/Midterm-fall2018-
      
 
 
