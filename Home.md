@@ -71,6 +71,7 @@ https://samyoed.itch.io/midnight-madness-prototype
 - Mary: https://github.com/regularegg/gamedev-midterm || https://whotookmycake.itch.io/midterm-milestone-1
 
 - Ryan: https://github.com/SaladProdigy/gamedev_Midterm , https://saladprodigy.itch.io/midterm-v1
+-Kevin: https://kevin-ray.itch.io/firstbuild
 
      
 
