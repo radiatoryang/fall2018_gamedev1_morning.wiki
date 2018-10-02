@@ -75,7 +75,7 @@ https://samyoed.itch.io/midnight-madness-prototype
 -Kevin: https://kevin-ray.itch.io/firstbuild
 https://github.com/KevinRay17/gameDev_Midterm
 
--Brian: 
+-Brian: https://briankim.itch.io/midterm
 https://github.com/brkim1324/intergamedev_midterm
 
 - Matt : https://rhetoricalflamingo.itch.io/itd-gamedev-midterm-inprogress
