@@ -66,6 +66,8 @@ https://samyoed.itch.io/midnight-madness-prototype
 
 - Maddy: https://github.com/msutton22/midterm || https://msutton22.itch.io/midterm-progress
 
+- Mary: https://github.com/regularegg/gamedev-midterm || https://whotookmycake.itch.io/midterm-milestone-1
+
      
 
 
