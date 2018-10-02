@@ -66,6 +66,8 @@ https://samyoed.itch.io/midnight-madness-prototype
 
 - Cindy: https://github.com/Soar318/gamedev_midterm_Bridge || https://cinlin.itch.io/wrecked-bridge
 
+- Jackson: https://github.com/JCela/JacksonCella_Midterm  ||  https://jcela.itch.io/autobio-build-1?secret=jFDgNKhd7KLuyAUQ7byJj9FG1LM
+
 - Maddy: https://github.com/msutton22/midterm || https://msutton22.itch.io/midterm-progress
 
 - Mary: https://github.com/regularegg/gamedev-midterm || https://whotookmycake.itch.io/midterm-milestone-1
