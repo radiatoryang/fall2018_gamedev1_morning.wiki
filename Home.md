@@ -85,6 +85,8 @@ https://github.com/brkim1324/intergamedev_midterm
 
 - 3D: https://github.com/aso279/gameDevMid / https://3dorellana.itch.io/midterm-project-demo-1
 
+- Sean: https://sparkwon.itch.io/midterm-test-1  https://github.com/sparkwon/Park_Int_Dev_Midterm
+
      
 
 
