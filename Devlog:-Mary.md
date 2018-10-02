@@ -1,9 +1,16 @@
 wk4.
 
 which of Michael Brough's steps seem most important to you? why?
+I think step 4 is the most important in terms of morale and actually having a finished product. It's discouraging to see little progress on something that you put a lot of effort into, so "tricking" yourself into seeing progress is pretty important. I also think step 5 is very important for the quality of the game. It would be hard to judge how good the game is without playing it.
+
 so... what is your midterm game concept? (2-3 sentences maximum)
+My game is about going to Yellowstone and trying to beat the crowd to popular scenic spots to take pictures. The player will have to jump around platforms to scale the mountains and reach the designated picture taking area before their phone runs out of power.
+
 what will happen in it? how big will your game world be? can you build all that?
+The player will start at the base of the mountain and must follow the designated trail of platforms to get to all the scenic spots for photos. Along the way, there will be minor hazards like sharp rocks and wolves that the player must avoid by jumping over them. My game will only be played on the X and Y axis and will be 30x15 units (roughly). I also envision a vast sprawling background that is visible but not reachable in the distance, but that will depend on how much time I have. I want to build the mountain by creating a giant mountain with a flat face to attach the platforms onto. To give it depth, I want to model some tall rocks and scale them to create the mountainside. I'm not sure how long it will take, so my backup plan is to just have the flat mountain and platforms.
+
 what will be hard to make? foresee any difficulties? what do you need to learn to do?
+I think it will be medium hard to make. I have been struggling a little with the basic movement code already but the basic concept of the game is very simple, so I think it will get easier from here on out. I imagine coding the "hazards" would be a little bit difficult because hazards will take off chunks of time. I also think modeling the mountain will be very time consuming. I need to find out if Maya has a randomize height function like Blender. It would help me make the mountainside much faster. The movement code still needs some work, so I'll also need to learn to code a better jumping system.
 
 wk3.
 Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Maya today?
