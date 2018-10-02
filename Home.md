@@ -53,7 +53,8 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Ren: (github repo) https://github.com/kreetin7/Midterm_Climber    
        (prototype) https://kreetin7.itch.io/tinymorningmechanicalprototype
 
--Brendy: (Github repo) https://github.com/BrendanMarquardt/Obscenity-Identity-Serenity.git
+-Brendy: https://github.com/BrendanMarquardt/Obscenity-Identity-Serenity.git
+https://thegroove.itch.io/obscenity-identity-serenity
 
 -Michael: https://mjc886.itch.io/midterm-milestone-1 || https://github.com/swim2see/Midterm
 
