@@ -1,3 +1,13 @@
+Week 4)
+“Keep playing it to get the right feel of it” seemed most important to me. I think that’s the most important part of it since games are developed for players to “play. I’m also developing a game to make what’s in my head come true, so I want my players to have the most similar experience of it - at least the core of it. 
+
+Since you mentioned you want to “know” us, my game’s going to be about my experience/time while I was in a military trainee boot camp. The Player will go through a variety of levels of military basic training, experience what it’s like, and ultimately become a private in the end. 
+My actual time there was about 4-6 weeks, but it’s going to be short 3-4 minute game, so I’m going to just focus on the “core” experiences and levels for my game. 
+
+Player will be able to walk around and interact with objects to complete tasks to advance to next level. My game world will be in rooms of levels, so they will be about 4 levels - a minute for each level. I think I can manage. I have a feeling I’m going to spend most of my time with Maya than coding. 
+
+The hardest part would be creating that “right” feeling. It’s relatively going to be a simple game, but I also want my Player to experience what it’s likely to be a trainee at a bootcamp. So I’m going to have actually play my game a lot to closely replicate my memory and experience as much as possible. I’m going to have to learn to code and model in a way that would fulfill my needs for my development. 
+
 Week 3)
 
 I think there could be many reasons why he renders them beforehand like for the sake of saving progress occasionally due to how it seems not easy to fix/undo progress in the editor. And I think he placed some physics/light effects on the cups at 2:22 and 3:18, so maybe the computer at that time doesn’t have enough memory to calculate them correctly in real time, and it was better, at that time, it was like a command sense to render any important changes you made before editing further from there. We don’ do that in Maya the models users create have much more complex calculations, and it takes more time to render. And user can fix anything in realtime with ease compared to 3DS 4.
