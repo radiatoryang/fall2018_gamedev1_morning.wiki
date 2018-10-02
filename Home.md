@@ -57,6 +57,8 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 -Sam: https://github.com/samyoed/Midnight_Madness , 
 https://samyoed.itch.io/midnight-madness-prototype
 
+- Isiah: https://zayzizzurp.itch.io/inter-game-dev-midterm-milestone-01 || https://github.com/ZayZizzurp/interGameDevMidterm
+
      
 
 
