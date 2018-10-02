@@ -22,6 +22,9 @@ There actually seem to be many tools that seem to be similar between Maya and 3D
 I am extremely thankful for learning 3D in 2018. Making 3D back then seems like the biggest pain in the neck in the world.
 
 Devlog 04:
-Ideas
--Trying to get home before midnight, you have to try to speed + not get caught by police + answer your texts at traffic lights + not hit any other cars
+
+After reading Michael Brough's article, I feel like number 4 seems the most important to me. I feel like this step doesn't only apply to game jams, it feels like a very important step when trying to come up with a game idea in general. I feel like I never really believe in the ideas I have until I try to put effort into it. Then after a while, after enough of it is done, I feel like it could actually, realistically, become a real game.
+My midterm game concept will be trying to get home before midnight coming from a friend's house. I remember my parents would always get super mad if I got home later than 12 AM and so sometimes I would have to speed a bit to try to beat the clock.
+This game will just be that you have to get back home within a certain time frame. When I wrote this, I've already built a long road that will build itself as you keep driving along it. Obstacles would be to: not crash into any cars, maybe something with police officers, maybe something with traffic lights, maybe something with picking up your phone every once and a while. We will see what I will have to learn how to do. Maybe I will do some cool particle effects too, I don't really know much about particle systems.
+
 
