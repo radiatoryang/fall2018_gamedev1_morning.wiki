@@ -54,7 +54,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 -Brendy: (Github repo) https://github.com/BrendanMarquardt/Obscenity-Identity-Serenity.git
 
 -Sam: https://github.com/samyoed/Midnight_Madness
-      https://samyoed.itch.io/midnight-madness-prototype
+https://samyoed.itch.io/midnight-madness-prototype
 
      
 
