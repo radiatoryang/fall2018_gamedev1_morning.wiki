@@ -14,3 +14,17 @@ We Rely on triangles because they are simpler, "3 points define a plane".  This 
 # Week 3
 
 I think it may be that the computers could possibly have not been able to handle renders of detailed models back then compared to now so we do not have to render as often.  The Rotate, Scale, and Move tools are all in Maya as well as 3DS 4.  3DS was released in 1994 and 2 games that were released that year were The Elder Scrolls: Arena and Donkey Kong Country.  I am very thankful I do not have to deal with that much meticulous stuff, and can use the technology of 2018.
+
+# Week 4
+
+which of Michael Brough's steps seem most important to you? why?
+I think step 8, which essentially is vigorous play testing, is the most important.  I believe play testing is the most important part of a game jam and game development as it is the determining factor on how to make the game fun.
+
+so... what is your midterm game concept? (2-3 sentences maximum)
+It is a 2.5D platform kind of game where you play as me, working as a Post mate delivering food.  You must pick up the food from the restaurants and bring them to the correct people in order to earn money.  I will make it timed or score based so that its difficult but not too difficult.
+
+what will happen in it? how big will your game world be? can you build all that?
+The player will move side to side getting food orders and looking for the correct person to deliver to.  The game world will no be that big,  I will model a 3D world but the camera angle will be to the side so i can choose exactly what the player will see.  I hope I can build all that.
+
+what will be hard to make? foresee any difficulties? what do you need to learn to do?
+The person to deliver to mechanic, I want each food item to have a specific person to deliver to, which might be difficult to code.
