@@ -1,4 +1,5 @@
 Week 4)
+
 “Keep playing it to get the right feel of it” seemed most important to me. I think that’s the most important part of it since games are developed for players to “play. I’m also developing a game to make what’s in my head come true, so I want my players to have the most similar experience of it - at least the core of it. 
 
 Since you mentioned you want to “know” us, my game’s going to be about my experience/time while I was in a military trainee boot camp. The Player will go through a variety of levels of military basic training, experience what it’s like, and ultimately become a private in the end. 
