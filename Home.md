@@ -62,7 +62,7 @@ https://samyoed.itch.io/midnight-madness-prototype
 
 - Isiah: https://zayzizzurp.itch.io/inter-game-dev-midterm-milestone-01 || https://github.com/ZayZizzurp/interGameDevMidterm
 
-- Cindy: https://github.com/Soar318/gamedev_midterm_Bridge
+- Cindy: https://github.com/Soar318/gamedev_midterm_Bridge || https://cinlin.itch.io/wrecked-bridge
 
      
 
