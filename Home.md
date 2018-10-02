@@ -49,6 +49,9 @@ HOMEWORK GOES BELOW HERE
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
      -Samina: https://saminatrachier.itch.io/midterm-1 || https://github.com/saminatrachier/Midterm-fall2018-
+- Ren: (github repo) https://github.com/kreetin7/Midterm_Climber    
+       (prototype) https://kreetin7.itch.io/tinymorningmechanicalprototype
+
      
 
 
