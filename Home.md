@@ -83,7 +83,7 @@ https://github.com/brkim1324/intergamedev_midterm
 - Matt : https://rhetoricalflamingo.itch.io/itd-gamedev-midterm-inprogress
          https://github.com/RhetoricalFlamingo/ItdDev_Midterm
 
-- 3D: https://github.com/aso279/gameDevMid /
+- 3D: https://github.com/aso279/gameDevMid / https://3dorellana.itch.io/midterm-project-demo-1
 
      
 
