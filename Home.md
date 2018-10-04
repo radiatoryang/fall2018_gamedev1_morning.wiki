@@ -32,7 +32,7 @@ HOMEWORK GOES BELOW HERE
 - some examples from past semesters: https://itch.io/jam/nyu-fall2017-midterm // https://itch.io/jam/nyu-fall2017-midterms2
 - turn in via itch.io jam page: https://itch.io/jam/nyu-fall-2018-midterms1
 
-## MIDTERM MILESTONE 2, due October 9
+## MIDTERM MILESTONE 2, due October 11
 
 ### NO CLASS ON TUESDAY (Tuesday follows a Monday schedule)
 
