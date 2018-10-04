@@ -49,7 +49,7 @@ HOMEWORK GOES BELOW HERE
 - start modeling the most important game-critical meshes in Maya now
 - don't forget to push / update your GitHub repo! 
      - you just need to commit and push... see the [git guide](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git#congrats-what-now) for help
-     - to avoid losing credit on homework, you must push to your GitHub** anytime from Tuesday Oct 9 to before class
+     - to **avoid losing credit on homework, you must push to your GitHub** anytime from Tuesday Oct 9 to before class
 
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
