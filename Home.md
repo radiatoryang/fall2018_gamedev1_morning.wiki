@@ -32,6 +32,38 @@ HOMEWORK GOES BELOW HERE
 - some examples from past semesters: https://itch.io/jam/nyu-fall2017-midterm // https://itch.io/jam/nyu-fall2017-midterms2
 - turn in via itch.io jam page: https://itch.io/jam/nyu-fall-2018-midterms1
 
+## MIDTERM MILESTONE 2, due October 9
+
+### NO CLASS ON TUESDAY (Tuesday follows a Monday schedule)
+
+### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)
+- which of those 10 things resonates with you? why?
+- write a 100-150 word devlog entry about your midterm project
+     - what did you do last week?
+     - what are you going to do next? do you have any concerns?
+     - how do you feel about your progress so far?
+
+### iterate on your midterm prototype: start prototyping content / level / game world
+- finish your movement / input tuning; if you haven't prototyped all your mechanics, ASK FOR HELP ASAP
+- make a more complicated test level / game world now
+- start modeling the most important game-critical meshes in Maya now
+- don't forget to push / update your GitHub repo! 
+     - you just need to commit and push... see the [git guide](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git#congrats-what-now) for help
+     - to avoid losing credit on homework, you must push to your GitHub** anytime from Tuesday Oct 9 to before class
+
+***
+add links to prototype WebGL player **and your GitHub repo** below here...
+***
+
+
+
+
+
+
+
+
+***
+
 ## MIDTERM MILESTONE 1, due October 2
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
 - which of Michael Brough's steps seem most important to you? why?
