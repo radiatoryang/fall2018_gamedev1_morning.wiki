@@ -1,3 +1,22 @@
+Devlog Week 5
+
+- Which of those 10 things resonates with you? why?
+
+The section that really resonated the most with me is the section about not being able to estimate tasks. As someone who likes to plan out steps of a project before I actually start working on it, I can't emphasize this enough. It's almost impossible to outline all of the tasks of a game before you make it, or make a super detailed schedule of things that need to be done. You kind of have to go with the flow with games, planning for the big things but letting the small things reveal themselves at the right time.
+
+- What did you do last week?
+
+I spent most of my time last week working on the movement. I just wanted the character movement and gravity to feel pretty good before I started messing around with the other components of the game. Right before the end of last week, I also added some items that the player can collect and got the code worked out for that. I also modeled a pool and set up the main scene.
+
+- What are you going to do next? do you have any concerns?
+
+My next plan is to make sure that all of my main components (yelling, collecting, and diving) work as expected. I'm not super concerned about anything yet, but I probably will come up with problems later on. I'm not really sure how I want to do the diving mechanic yet so that's kind of a dark cloud over my head.
+
+- How do you feel about your progress so far?
+
+I feel like my progress is pretty good. I generally have a game, it's just not very good yet. I think it's all doable by the time we're finished with this project. 
+
+
 Devlog Week 4
 
 - Which of Michael Brough's steps seem most important to you? Why?
