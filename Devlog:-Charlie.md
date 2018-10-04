@@ -1,4 +1,15 @@
 chips
+Devlog 04:
+For me, the most important step to me is dropping the original concept. I really enjoyed the tone of this post because it is super realistic, I feel that I have never actually created a game jam game the way I wanted.
+
+I want to make a game about my show that I was in this past summer, but more specifically about my final show in which I did a front flip for the first time after my serious skateboarding accident
+
+I want the player to be me, and for them to move from place to place exciting the “chores”, The game wont be big, literally just moving around, picking up a news paper, and then, doing a front flip. I should be capable of getting that done
+
+I see my biggest difficulties being the actual front flip and camera movement, other than that the rest is fairly simple.
+
+
+
 Devlog 03:
 I think the user makes renders to actually visual what they are creating. We don’t ever really do this because we are able to drag and pull visible models so there is no need for rendering it out.
 
