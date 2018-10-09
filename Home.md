@@ -54,7 +54,7 @@ HOMEWORK GOES BELOW HERE
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-
+Ryan: https://github.com/SaladProdigy/gamedev_Midterm / https://saladprodigy.itch.io/midterm-v2
 
 
 
