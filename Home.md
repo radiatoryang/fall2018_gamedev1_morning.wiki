@@ -68,7 +68,7 @@ Mary: https://whotookmycake.itch.io/midterm-v2 || https://github.com/regularegg/
 
 Maddy: https://msutton22.itch.io/midterm-progress || https://github.com/msutton22/midterm
 
-Kevin: https://kevin-ray.itch.io/midtermpart2
+Kevin: https://kevin-ray.itch.io/midtermpart2 || https://github.com/KevinRay17/gameDev_Midterm
 
 Jackson: https://github.com/JCela/JacksonCella_Midterm |  
 
