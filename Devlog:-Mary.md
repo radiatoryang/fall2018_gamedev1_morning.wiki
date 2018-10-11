@@ -1,3 +1,11 @@
+wk5.
+
+which of those 10 things resonates with you? why?
+write a 100-150 word devlog entry about your midterm project
+what did you do last week?
+what are you going to do next? do you have any concerns?
+how do you feel about your progress so far?
+
 wk4.
 
 which of Michael Brough's steps seem most important to you? why?
