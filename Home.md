@@ -34,7 +34,7 @@ HOMEWORK GOES BELOW HERE
 
 ## MIDTERM MILESTONE 3, due October 16
 
-### devlog 6, go to polycount.com/categories/3d-art-showcase-critiques and read a thread
+### devlog 6, go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
 Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:
 - What kind of 3D asset did they make? What techniques did they use to make it?
 - What kind of feedback are they getting? What was the most important feedback?
