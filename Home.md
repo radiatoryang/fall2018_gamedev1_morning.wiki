@@ -56,7 +56,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 Ryan: https://github.com/SaladProdigy/gamedev_Midterm / https://saladprodigy.itch.io/midterm-v2
 Ren: https://kreetin7.itch.io/tiny-morning-prototype-iteration || https://github.com/kreetin7/Midterm_Climber
-
+-Sam: https://github.com/samyoed/Midnight_Madness || https://samyoed.itch.io/midnight-madness-prototype-2
 
 
 
