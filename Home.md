@@ -78,6 +78,7 @@ Samina: https://saminatrachier.itch.io/midtermproject-2 || https://github.com/sa
 Isiah: https://zayzizzurp.itch.io/intergamedev-midterm-week-2-progress || https://github.com/ZayZizzurp/interGameDevMidterm
 
 Matt: https://rhetoricalflamingo.itch.io/itd-gamedev-midterm-inprogress
+
 Sean: https://github.com/sparkwon/Park_Int_Dev_Midterm
 
 ***
