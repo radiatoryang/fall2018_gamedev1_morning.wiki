@@ -58,6 +58,8 @@ Ryan: https://github.com/SaladProdigy/gamedev_Midterm / https://saladprodigy.itc
 Ren: https://kreetin7.itch.io/tiny-morning-prototype-iteration || https://github.com/kreetin7/Midterm_Climber
 -Sam: https://github.com/samyoed/Midnight_Madness || https://samyoed.itch.io/midnight-madness-prototype-2
 
+-3D:  https://github.com/aso279/gameDevMid /
+
 
 
 
