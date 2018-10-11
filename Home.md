@@ -81,6 +81,8 @@ Matt: https://rhetoricalflamingo.itch.io/itd-gamedev-midterm-inprogress
 
 Sean: https://github.com/sparkwon/Park_Int_Dev_Midterm
 
+Brendy: https://thegroove.itch.io/ois-v2-other-level  https://thegroove.itch.io/ois-v2
+
 ***
 
 ## MIDTERM MILESTONE 1, due October 2
