@@ -70,7 +70,7 @@ Maddy: https://msutton22.itch.io/midterm-progress || https://github.com/msutton2
 
 Kevin: https://kevin-ray.itch.io/midtermpart2 || https://github.com/KevinRay17/gameDev_Midterm
 
-Jackson: https://github.com/JCela/JacksonCella_Midterm |  
+Jackson: https://github.com/JCela/JacksonCella_Midterm |  https://jcela.itch.io/prototype-2?secret=r06IIBU24fznrFQQRtmQQBXhRiE
 
 Samina: https://saminatrachier.itch.io/midtermproject-2 || https://github.com/saminatrachier/Midterm-fall2018-
 
