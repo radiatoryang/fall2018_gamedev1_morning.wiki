@@ -21,3 +21,20 @@ Presumably, the user checks the renders at those times to ensure that there are 
 Both programs share the most standard tools, including basic shapes, lines, the ability to move/rotate/scale objects, and vertex manipulation. It seems like they share other similarities, but I’m not familiar with either product enough to say with certainty. 
 3D Studio 4 was released in 1994, the same year that Doom II and the original Tekken were released. 
 
+Devlog 10/2
+
+Personally, I find steps 5 and 10 to be most applicable to me. It’s never particularly difficult for me to come up with concepts or cut features due to time constraints, but I have a really problem with finishing a product. My lack of coding experience (or so I like to think) greatly impedes my willingness to go the extra mile for a project, so I’ll generally submit something that’s sufficient.
+A socially anxious conversation simulator. It will be a heavy emphasis on multitasking, wherein you must maintain eye contact and dig for conversation topics whilst paying attention to the person talking.
+It will take place in a room, potentially at a party, with player movement being restricted to head rotation. It feels manageable. 
+This won’t be necessarily difficult but I foresee a decent amount of writing. I also want the microgames to be intensive enough that the player doesn’t focus on the conversation.
+
+
+Devlog 10/11
+
+Out of those ten, I would say keeping a devlog to stay on schedule is what resonates with me most. I have poor time management skills— resulting from saying yes to too many people coupled with a proclivity to avoid my work when it becomes difficult. I’ve tried remediating this by buying a weekly schedule for my wall, and it’s helped a bit, but I don’t follow it religiously like I ought to. 
+This week, I experienced a brain aneurysm for approximately 3 hours, not including breaks. I had a game-breaking bug that I could not solve. I spent a good amount of time researching under the assumption that it was a syntax error (as they generally are with me) and the rest of that time using brute force aggression trying to fix my code. It turns out I did figure out the issue at one point, but I didn’t realize it because I had broken my code in several other places in my efforts to fix the problem.
+I also refamiliarized myself with and learned more about Maya. It took around an hour to make my human model. 
+From here on out, it’s just content creation and aesthetics. The gameplay is all coded. 
+I’m worried about my progress thus far. This was supposed to be a day dedicated entirely to this project, but issues arose with my capstone and, despite how much time I put in, I made virtually no progress on this project. 
+
+
