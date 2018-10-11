@@ -19,6 +19,16 @@ Week 4:
 
 I believe that step 6 is probably the most important to me, though the most painful part of game development. In previous games that I have made, I focused so heavily on the fact that I could not accurately create the vision in my head for my game that I would just get frustrated and want to give up. My concept for my midterm project is that I want to be able to pet as many dogs as possible in the span of a minute, I want to keep it a pretty small fast paced game, and because of this my challenge lies not in the fact that the actual creation of the mechanics will be hard because it will mostly be a run-and-touch type of game, rather making sure the game feels good to play. Because my mechanics are so simple I have nothing to hide behind if they are bad, therefore I will try my best to continuously playtest and be flexible in my tweaking based on that feedback. I hope to make multiple waves if I can, so I will have to teach myself how to mess with prefabs and spawners, I just hope that the scope of the challenge is appropriate for the time we are given.
 
+Week 5:
+
+which of those 10 things resonates with you? why?
+write a 100-150 word devlog entry about your midterm project
+what did you do last week?
+what are you going to do next? do you have any concerns?
+how do you feel about your progress so far?
+
+It feels like I’m trending in the right direction: I feel like I am on the right track because I can feel myself progressing and coming so far compared to where I started. I am still not good, but I feel like I am on the path to get there so it feels good!
+Last week i made most of my models, including the floor, the dogs, and some interactable things within the dog park. This week I am going to focus on creating a cap for the max. dogs allowed in the scene, the UI elements that displays the score and time, and get to juice if I have time. I feel like I have been good at sitting down and working on my game frequently but for short periods of time, so I have yet to burn out and that feels nice.
 
 
 
