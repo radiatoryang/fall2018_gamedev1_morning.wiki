@@ -1,12 +1,12 @@
-wk5.
+**_wk5._**
 
-which of those 10 things resonates with you? why?
-Not being able to estimate tasks. I have a horrible habit of overestimating my ability to get work done, which often bites me back in the butt. In my mind, coding a simple platforming game and creating assets shouldn't take more than 2 weeks tops. I forget that I don't actually know how to code a lot of the physics, Unity doesn't always work the way I imagine it to, and that I need to sleep at night. It wouldn't be so bad on its own, but I also have no sense of scope. I end up taking up too much in too short of a time and I end up with a terrible product and exhaustion. It is one of the biggest things I need to keep in mind for this project and not let myself get too excited about doing everything. 
+**which of those 10 things resonates with yo*
+<br><br>Not being able to estimate tasks. I have a horrible habit of overestimating my ability to get work done, which often bites me back in the butt. In my mind, coding a simple platforming game and creating assets shouldn't take more than 2 weeks tops. I forget that I don't actually know how to code a lot of the physics, Unity doesn't always work the way I imagine it to, and that I need to sleep at night. It wouldn't be so bad on its own, but I also have no sense of scope. I end up taking up too much in too short of a time and I end up with a terrible product and exhaustion. It is one of the biggest things I need to keep in mind for this project and not let myself get too excited about doing everything. 
 
-write a 100-150 word devlog entry about your midterm project
-what did you do last week?
-what are you going to do next? do you have any concerns?
-how do you feel about your progress so far?
+**write a 100-150 word devlog entry about your midterm project**
+**what did you do last week?**
+**what are you going to do next? do you have any concerns?**
+**how do you feel about your progress so far?**
 
 Last week, I focused on improving the movement of the player. I initially thought coding movements would be pretty simple, especially with Robert's examples as a guide. However, I quickly realized that I couldn't rely wholly on his script. First, my game is 2.5D and only moves in 2 axises. The physics in his examples also didn't fit my game, so I had to experiment with different ways of moving and different physic materials. Finally, I found that jumping was incredibly hard to get right. 
 <br><br>I began by trying to move the player by changing its vector. It worked well for horizontal movement and allowed me to implement quick breaks so the player didn't slide around. However, it became a disaster when the Y axis was involved. Because I was setting the object's vector directly, I ended up hard coding the Y vector and overriding its physics calculations. When the player moved vertically, it drifted slowly down instead of accelerating into a free fall. 
@@ -15,16 +15,16 @@ The next step I took was to change the physics to a force based system. Instead 
 <br><br>MY next steps are to design the level and models. I am somewhat concerned because I am not great at level design and so far, my game seems super boring. Getting from place to place is quite simple and there is very little feedback when hitting enemies or reward points. I did implement a picture taking reward system where the player can look at the pictures they've managed to take at the end of the game, which I am quite proud of. <br><br>Other than that, I am pretty concerned about making my game "fun". If I have time, I'd like to make the enemies and rewards more responsive (ex. pushing player back when hit, particles maybe).
 Overall, I am quite happy with where I am at this stage. As I mentioned before, I tend to have a horrible sense of scope and time management, and end up piling too much on my plate. This time, I made a real effort to keep my game simple and manageable, which let me keep on top of my work. The work I've done so far is pretty solid in comparison to my work in the past, so I am very pleased.
 
-wk4.
+_**wk4.**_
 
-which of Michael Brough's steps seem most important to you? why?
-I think step 4 is the most important in terms of morale and actually having a finished product. It's discouraging to see little progress on something that you put a lot of effort into, so "tricking" yourself into seeing progress is pretty important. I also think step 5 is very important for the quality of the game. It would be hard to judge how good the game is without playing it.
+**which of Michael Brough's steps seem most important to you? why?**
+<br><br>I think step 4 is the most important in terms of morale and actually having a finished product. It's discouraging to see little progress on something that you put a lot of effort into, so "tricking" yourself into seeing progress is pretty important. I also think step 5 is very important for the quality of the game. It would be hard to judge how good the game is without playing it.
 
-so... what is your midterm game concept? (2-3 sentences maximum)
+**so... what is your midterm game concept? (2-3 sentences maximum)**<br><br>
 My game is about going to Yellowstone and trying to beat the crowd to popular scenic spots to take pictures. The player will have to jump around platforms to scale the mountains and reach the designated picture taking area before their phone runs out of power.
 
-what will happen in it? how big will your game world be? can you build all that?
-The player will start at the base of the mountain and must follow the designated trail of platforms to get to all the scenic spots for photos. Along the way, there will be minor hazards like sharp rocks and wolves that the player must avoid by jumping over them. My game will only be played on the X and Y axis and will be 30x15 units (roughly). I also envision a vast sprawling background that is visible but not reachable in the distance, but that will depend on how much time I have. I want to build the mountain by creating a giant mountain with a flat face to attach the platforms onto. To give it depth, I want to model some tall rocks and scale them to create the mountainside. I'm not sure how long it will take, so my backup plan is to just have the flat mountain and platforms.
+**what will happen in it? how big will your game world be? can you build all that?**
+<br><br>The player will start at the base of the mountain and must follow the designated trail of platforms to get to all the scenic spots for photos. Along the way, there will be minor hazards like sharp rocks and wolves that the player must avoid by jumping over them. My game will only be played on the X and Y axis and will be 30x15 units (roughly). I also envision a vast sprawling background that is visible but not reachable in the distance, but that will depend on how much time I have. I want to build the mountain by creating a giant mountain with a flat face to attach the platforms onto. To give it depth, I want to model some tall rocks and scale them to create the mountainside. I'm not sure how long it will take, so my backup plan is to just have the flat mountain and platforms.
 
 what will be hard to make? foresee any difficulties? what do you need to learn to do?
 I think it will be medium hard to make. I have been struggling a little with the basic movement code already but the basic concept of the game is very simple, so I think it will get easier from here on out. I imagine coding the "hazards" would be a little bit difficult because hazards will take off chunks of time. I also think modeling the mountain will be very time consuming. I need to find out if Maya has a randomize height function like Blender. It would help me make the mountainside much faster. The movement code still needs some work, so I'll also need to learn to code a better jumping system.
