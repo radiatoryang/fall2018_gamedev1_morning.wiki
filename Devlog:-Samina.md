@@ -21,12 +21,6 @@ I believe that step 6 is probably the most important to me, though the most pain
 
 Week 5:
 
-which of those 10 things resonates with you? why?
-write a 100-150 word devlog entry about your midterm project
-what did you do last week?
-what are you going to do next? do you have any concerns?
-how do you feel about your progress so far?
-
 It feels like I’m trending in the right direction: I feel like I am on the right track because I can feel myself progressing and coming so far compared to where I started. I am still not good, but I feel like I am on the path to get there so it feels good!
 Last week i made most of my models, including the floor, the dogs, and some interactable things within the dog park. This week I am going to focus on creating a cap for the max. dogs allowed in the scene, the UI elements that displays the score and time, and get to juice if I have time. I feel like I have been good at sitting down and working on my game frequently but for short periods of time, so I have yet to burn out and that feels nice.
 
