@@ -74,6 +74,8 @@ Jackson: https://github.com/JCela/JacksonCella_Midterm |
 
 Samina: https://saminatrachier.itch.io/midtermproject-2 || https://github.com/saminatrachier/Midterm-fall2018-
 
+Matt: https://rhetoricalflamingo.itch.io/itd-gamedev-midterm-inprogress
+
 ***
 
 ## MIDTERM MILESTONE 1, due October 2
