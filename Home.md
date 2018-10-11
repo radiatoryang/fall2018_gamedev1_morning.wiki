@@ -70,6 +70,8 @@ Maddy: https://msutton22.itch.io/midterm-progress || https://github.com/msutton2
 
 Kevin: https://kevin-ray.itch.io/midtermpart2
 
+Jackson: https://github.com/JCela/JacksonCella_Midterm |  
+
 ***
 
 ## MIDTERM MILESTONE 1, due October 2
