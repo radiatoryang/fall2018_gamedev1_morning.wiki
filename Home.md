@@ -72,6 +72,8 @@ Kevin: https://kevin-ray.itch.io/midtermpart2 || https://github.com/KevinRay17/g
 
 Jackson: https://github.com/JCela/JacksonCella_Midterm |  
 
+Samina: https://saminatrachier.itch.io/midtermproject-2 || https://github.com/saminatrachier/Midterm-fall2018-
+
 ***
 
 ## MIDTERM MILESTONE 1, due October 2
