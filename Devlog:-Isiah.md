@@ -34,3 +34,14 @@
    * In the game, the player will navigate through a city-like environment littered with hazards that will mess up the player's shoes, such as poop, puddles, mud, wet grass, gum, etc. The game world will initially be one level with hazards everywhere, and I think I can build all that. 
 * what will be hard to make? foresee any difficulties? what do you need to learn to do?
    * This project will be modeling intensive since I intend on having multiple hazards. The first priority will be modeling the player character and their shoes, three hazards, and some city buildings. I think the difficult part will be modeling oblong objects like dog poop and gum, but I am confident I can do it!
+
+**DEVLOG 05**
+* which of those 10 things resonates with you? why?
+    * The one point that resonated with me the most was "My progress is more apparent to myself". This point resonated with me a lot because something I have issues with in terms of talking about games I've made in the past is detailing what exactly I did design wise or code wise. I can talk about my game generally, but if somebody asks me how I did a certain thing, I blank out. Not cool. Keeping a devlog and a GitHub repo filled with my changelog makes looking back at old work much easier.
+* write a 100-150 word devlog entry about your midterm project
+   * what did you do last week?
+       * Last week I created a bigger test level filled with hazards. I created a new hazard type that hangs from a spring joint in the air, and I also fine-tuned my push mechanic and move code. I also created two models for hazards, a pile of poop, and a piece of chewed gum.
+   * what are you going to do next? do you have any concerns?
+       * Next, I am going to add a new hazard type, one that chases the player around the map. I am also going to add the better mouse look code we made in class to enhance my player controller. I need to bring some life to my game world by modeling some environmental things such as buildings, bushes, trees, etc. Right now my game doesn't have a unique look to it, and I need to get started on that. Gameplay wise, the things I need to add to get to a gameplay complete state is a third hazard type and a power-up that can slow down time to aid the player in navigating the environment. 
+   * how do you feel about your progress so far?
+       * At the moment, I don't feel particularly proud of my progress, since there isn't much there compared to my peers. This week I feel like I slacked of regarding my game, and going forward I need to kick things into high gear. I know that comparing my own work to others is never a good idea, but I need to hold myself up to a standard if I want to make something I am proud of.
