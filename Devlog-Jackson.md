@@ -28,3 +28,7 @@ The player will move side to side getting food orders and looking for the correc
 
 what will be hard to make? foresee any difficulties? what do you need to learn to do?
 The person to deliver to mechanic, I want each food item to have a specific person to deliver to, which might be difficult to code.
+
+# Week 5
+
+I think the thing that I felt the most was the "I have no idea what I'm doing part".  Not in that I actually don't have any idea what I'm doing, but there are some moments where I'm so lost and need to reset and google something quickly or ask a professor.  This past week I coded the basic player movement and task systems into the game.  You can now pick up food from a store and deliver it to a door to earn points, and there is an ongoing timer counting down to the end of the game where you will be displayed how many points you got.
