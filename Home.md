@@ -66,6 +66,8 @@ Cindy: https://cinlin.itch.io/wrecked-bridge-v02 || https://github.com/Soar318/g
 
 Mary: https://whotookmycake.itch.io/midterm-v2 || https://github.com/regularegg/gamedev-midterm
 
+Maddy: https://msutton22.itch.io/midterm-progress || https://github.com/msutton22/midterm
+
 
 ***
 
