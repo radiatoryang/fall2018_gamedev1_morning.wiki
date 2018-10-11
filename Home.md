@@ -75,6 +75,8 @@ Jackson: https://github.com/JCela/JacksonCella_Midterm |  https://jcela.itch.io/
 
 Samina: https://saminatrachier.itch.io/midtermproject-2 || https://github.com/saminatrachier/Midterm-fall2018-
 
+Isiah: https://zayzizzurp.itch.io/intergamedev-midterm-week-2-progress || https://github.com/ZayZizzurp/interGameDevMidterm
+
 Matt: https://rhetoricalflamingo.itch.io/itd-gamedev-midterm-inprogress
 
 ***
