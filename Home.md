@@ -64,7 +64,7 @@ Michael: https://mjc886.itch.io/midterm-vol-2 / https://github.com/swim2see/Midt
 
 Cindy: https://cinlin.itch.io/wrecked-bridge-v02 || https://github.com/Soar318/gamedev_midterm_Bridge
 
-Mary: https://whotookmycake.itch.io/midterm-v2|| https://github.com/regularegg/gamedev-midterm
+Mary: https://whotookmycake.itch.io/midterm-v2 || https://github.com/regularegg/gamedev-midterm
 
 
 ***
