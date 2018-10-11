@@ -61,7 +61,7 @@ Ren: https://kreetin7.itch.io/tiny-morning-prototype-iteration || https://github
 -3D:  https://github.com/aso279/gameDevMid / https://3dorellana.itch.io/midterm-progress-2
 
 Michael: https://mjc886.itch.io/midterm-vol-2 / https://github.com/swim2see/Midterm
-
+Cindy: https://cinlin.itch.io/wrecked-bridge-v02 || https://github.com/Soar318/gamedev_midterm_Bridge
 
 
 
