@@ -1,10 +1,14 @@
 wk5.
 
 which of those 10 things resonates with you? why?
+Not being able to estimate tasks. I have a horrible habit of overestimating my ability to get work done, which often bites me back in the butt. In my mind, coding a simple platforming game and creating assets shouldn't take more than 2 weeks tops. I forget that I don't actually know how to code a lot of the physics, Unity doesn't always work the way I imagine it to, and that I need to sleep at night. It wouldn't be so bad on its own, but I also have no sense of scope. I end up taking up too much in too short of a time and I end up with a terrible product and exhaustion. It is one of the biggest things I need to keep in mind for this project and not let myself get too excited about doing everything. 
+
 write a 100-150 word devlog entry about your midterm project
 what did you do last week?
 what are you going to do next? do you have any concerns?
 how do you feel about your progress so far?
+
+This week, I focused on improving the movement of the player. 
 
 wk4.
 
