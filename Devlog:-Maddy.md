@@ -1,3 +1,15 @@
+Devlog Week 6
+
+Link: https://polycount.com/discussion/205256/foliage-my-fourth-attempt-at-making-trees-id-use-some-critique-and-advice
+
+- What kind of 3D asset did they make? What techniques did they use to make it?
+
+The person made various trees and was looking for some feedback. He says he made it in ZBrush. He first sculpted the roots and branches of the tree, to create a sort of skeleton for it, and then started adding the leaves and more details to the bark. 
+
+- What kind of feedback are they getting? What was the most important feedback?
+
+The person who designed the trees was asking for advice on how to make his trees more realistic. A lot of the comments were originally about how his leaves were too connected and seem to be the least realistic part. Eventually, after a lot of people were giving out some solid ideas on how to fix this, the artist starts to get frustrated, upset that no one seems to have an easy fix. People keep telling him to push through and just keep trying things if he doesn't want to listen to other techniques, but he just seems to want someone to fix the trees for him. A lot of people comment that the lighting is a bit off, which he then focuses on for a while, but eventually, someone suggests a video tutorial on how to create more realistic branches which helps the artist a lot. 
+
 Devlog Week 5
 
 - Which of those 10 things resonates with you? why?
