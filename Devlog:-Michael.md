@@ -37,4 +37,12 @@ I also refamiliarized myself with and learned more about Maya. It took around an
 From here on out, it’s just content creation and aesthetics. The gameplay is all coded. 
 I’m worried about my progress thus far. This was supposed to be a day dedicated entirely to this project, but issues arose with my capstone and, despite how much time I put in, I made virtually no progress on this project. 
 
+Devlog 10/16
+
+https://polycount.com/discussion/204523/portfolio-project-2018
+
+The artist was trying to make a set of three candles for her portfolio. She began by hand-painting some candle assets (from what I can gather, without using any reference images), then translated them into her 3D modeling program (Marmoset). She then hand-painted a texture for the candles which she applied to their UV map.
+The feedback she received was largely centered around the poly count she had. Apparently, she used far more triangles than was necessary, and the silhouettes of the candles were not very well defined. She then reduced the poly count by about 3,000, which was great, but people still thought she could go lower. They recommended she download some art assets from released games (i.e. Paladins) and see how many polygons pro artist use for their models.
+Despite her asking about several things, everybody in the forum zeroed in on the candles, explaining how to optimize their polygon count, leading me to believe this was the most crucial feedback she received.
+
 
