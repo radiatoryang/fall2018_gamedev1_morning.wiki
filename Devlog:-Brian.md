@@ -1,3 +1,11 @@
+Week 5)
+
+Among the 10 things, “I still have further aspirations” resonates with me the most. I like my core gameplay mechanic, playing with mouse and platforming, and the more I play, the more inspiration I get. I keep wanting to add more, but that’s not really possible as we have a deadline in about 2 weeks. I do want to talk about my game for feedback, but I think I already know what I’ll get – add more depth to the gameplay. I’m aware of the problems and lack of gameplay depth, but I can’t really add more as that could just be too ambitious for this particular project. I do resonate with most of the talks in “I still further aspirations” but I find myself repressing my desires. 
+
+I’ve been working on the core gameplay mechanics for the past week. I changed the main Player control from WSAD to Mouse Control, and added jumping mechanic. The jumping isn’t really working as I intended so I might be removing it soon, but the jumping itself it related my autobiographical game idea, so I want to figure it out. As soon as I think I’m done with mechanics, I think I’ll be spending most of my time with Maya. For some reason, my Unity Project folder has gotten too big to upload. I found out my Library folder is over 350 megabytes. So it keeps giving me “Too large to upload – use GitHub large file subscription whatever” so I’ve been manually just uploading Assets folder. I was going to implement many dialogue popups when Player is in close radius with another NPCs, but I realized that alone consumes a lot of time, so I’m going to just keep the way it is for now as finishing the game is main priority. 
+ 
+
+
 Week 4)
 
 “Keep playing it to get the right feel of it” seemed most important to me. I think that’s the most important part of it since games are developed for players to “play. I’m also developing a game to make what’s in my head come true, so I want my players to have the most similar experience of it - at least the core of it. 
