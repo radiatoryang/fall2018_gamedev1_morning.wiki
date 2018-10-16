@@ -69,6 +69,9 @@ Cindy: https://cinlin.itch.io/wrecked-bridge-v03 || https://github.com/Soar318/g
 
 Mary: https://whotookmycake.itch.io/midterm-v3 || https://github.com/regularegg/gamedev-midterm
 
+Sam: -Sam: https://github.com/samyoed/Midnight_Madness || https://samyoed.itch.io/midnight-madness-prototype-3
+
+
 ***
 ***
 
