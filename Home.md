@@ -58,6 +58,8 @@ Michael: https://mjc886.itch.io/midterm-build-3 || https://github.com/swim2see/M
 
 Maddy: https://msutton22.itch.io/midterm-progress || https://github.com/msutton22/midterm
 
+Sean: https://github.com/sparkwon/Park_Int_Dev_Midterm
+
 
 ***
 ***
