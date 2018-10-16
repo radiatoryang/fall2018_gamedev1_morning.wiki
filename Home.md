@@ -54,6 +54,7 @@ Samina: https://saminatrachier.itch.io/midterm-prototype-2 || https://github.com
 
 Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-midterm-playable-prototype || https://github.com/ZayZizzurp/interGameDevMidterm
 
+Michael: https://mjc886.itch.io/midterm-build-3 || https://github.com/swim2see/Midterm
 
 
 
