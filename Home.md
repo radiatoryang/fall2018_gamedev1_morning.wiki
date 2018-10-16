@@ -52,6 +52,8 @@ Ren: https://kreetin7.itch.io/tiny-morning-prototype-3 || https://github.com/kre
 
 Samina: https://saminatrachier.itch.io/midterm-prototype-2 || https://github.com/saminatrachier/Midterm-fall2018-
 
+Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-midterm-playable-prototype || https://github.com/ZayZizzurp/interGameDevMidterm
+
 
 
 
