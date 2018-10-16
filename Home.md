@@ -73,6 +73,7 @@ Sam: -Sam: https://github.com/samyoed/Midnight_Madness || https://samyoed.itch.i
 
 Kevin: https://kevin-ray.itch.io/midtermpart2 || https://github.com/KevinRay17/gameDev_Midterm
 
+Ryan: https://github.com/SaladProdigy/gamedev_Midterm / Gimme a sec had to rebuild oopsies
 
 ***
 ***
