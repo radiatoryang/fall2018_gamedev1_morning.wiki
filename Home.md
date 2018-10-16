@@ -60,6 +60,9 @@ Maddy: https://msutton22.itch.io/midterm-progress || https://github.com/msutton2
 
 Sean: https://github.com/sparkwon/Park_Int_Dev_Midterm
 
+Brian: https://briankim.itch.io/midterm ||https://github.com/brkim1324/intergamedev_midterm
+
+
 Charlie:  https://github.com/Chazzmcfreely/MidTermGameDev || https://chazzmcfreely.itch.io/newsies-game-no-art
 
 Cindy: https://cinlin.itch.io/wrecked-bridge-v03 || https://github.com/Soar318/gamedev_midterm_Bridge
@@ -99,6 +102,8 @@ Ren: https://kreetin7.itch.io/tiny-morning-prototype-iteration || https://github
 
 Charlie: https://github.com/Chazzmcfreely/MidTermGameDev
 Michael: https://mjc886.itch.io/midterm-vol-2 / https://github.com/swim2see/Midterm
+
+Brian: https://briankim.itch.io/midterm ||https://github.com/brkim1324/intergamedev_midterm
 
 Cindy: https://cinlin.itch.io/wrecked-bridge-v02 || https://github.com/Soar318/gamedev_midterm_Bridge
 
