@@ -1,4 +1,5 @@
 **_Week 6_**
+
 https://polycount.com/discussion/187654/finished-leona-overwatch-style
 
 * **What kind of 3D asset did they make? What techniques did they use to make it?**
