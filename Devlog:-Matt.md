@@ -25,7 +25,6 @@
 
 **Homework 6 - 3D Models Online**
      https://polycount.com/discussion/194733/wip-oseram-malevanguard
-
      The OP was trying to make a knight character, their equipment, and weapon. I'm not gonna lie I didn't know a lot of the methods referenced in the post. There's something called zBrush that was used to touch up cloth and stuff. The community's comments were pretty positive, and they mostly advised additional takes on the character's proportions, cloth drape, and use of colour. I'd be fuckin jazzed if I could make a model like this, from the detail and styling to small touches like the well-modeled face inside the helm.
 
      10/10 has a warhammer
