@@ -56,6 +56,7 @@ Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-midterm-playable-prototy
 
 Michael: https://mjc886.itch.io/midterm-build-3 || https://github.com/swim2see/Midterm
 
+Maddy: https://msutton22.itch.io/midterm-progress || https://github.com/msutton22/midterm
 
 
 ***
