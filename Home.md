@@ -64,6 +64,8 @@ Charlie:  https://github.com/Chazzmcfreely/MidTermGameDev || https://chazzmcfree
 
 Cindy: https://cinlin.itch.io/wrecked-bridge-v03 || https://github.com/Soar318/gamedev_midterm_Bridge
 
+Mary: https://whotookmycake.itch.io/midterm-v3 || https://github.com/regularegg/gamedev-midterm
+
 ***
 ***
 
