@@ -75,7 +75,7 @@ Kevin: https://kevin-ray.itch.io/midtermpart2 || https://github.com/KevinRay17/g
 
 Ryan: https://github.com/SaladProdigy/gamedev_Midterm / https://saladprodigy.itch.io/midterm-v3
 
-3D: https://github.com/aso279/gameDevMid /
+3D: https://github.com/aso279/gameDevMid / https://3dorellana.itch.io/midterm-progress-3
 
 ***
 ***
