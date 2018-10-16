@@ -22,3 +22,8 @@
 **Homework 5 - Keeping a DevLog**
      1) The thing that most resonated with me from our reading was one of the last headings, where the author talks about the dangers of losing motivation and becoming jaded with the core premise of a project. The feeling is one of the most important learning experiences I think I've had at the game center, because the reality's every game pitch is flawed, and after the first couple of weeks pass those flaws really become apparent. Writing (like Pittman says) helps recenter myself and remember: a game's quality comes from persistence and execution, not planning and excitement.
      2) Last week I made the player's main interaction with the game--flipping burgers. I modeled a pan for flipping and got part of the collision system working. This week was extremely stressful, with broken colliders, initialised public variables, and Sublime Merge only half-pulling a previous version. I spent most of my time playing catch up to fix broken features, but also added a game quit and reset function, as well as an end game results screen. I made the burger cook correctly by rescripting physics for the burger and pan. For next week I need to get final art for the game, finish the setting around the burger cooking area, and finally solve the strange physics glitch where my burger's Rigidbody randomly activates and deactivates for no reason!
+
+**Homework 6 - 3D Models Online**
+     https://polycount.com/discussion/194733/wip-oseram-malevanguard
+
+     
