@@ -1,3 +1,12 @@
+**_Week 6_**
+https://polycount.com/discussion/187654/finished-leona-overwatch-style
+
+* **What kind of 3D asset did they make? What techniques did they use to make it?**
+The modeler recreated and remodeled Leona, a character from League of Legends, in the style of Overwatch, adjusting and remodeling her outfit and weapons accordingly. For their high-res model, they used Z-Brush to sculpt the model, and for the "in-game" model, they utilized a lot of beveling and bump maps(?) to preserve all the small details while remaining within the Overwatch game model standards. They also used a mixture of quads and triangles to get a smoother curve for the modeled cloth and armor. The smooth, curving shield was definitely made using either soft selection or deformers, with the edge on it and the sword being made with a tiny bevel. 
+
+* **What kind of feedback are they getting? What was the most important feedback?**
+A lot of the feedback had to do with the proportions of Leona, mostly to do with her head and eye size in order to match the Overwatch style better, as well as making sure her collar wasn't clipping directly into her chest. A good amount also related to textures and materials - specifically to change the color values and variation in order to make Leona look less monochromatic, due to the modeler originally going for an all gold, red, and warm silver look. In the end, the push for a closer look to her original colors really cemented the final look; the modeler redid her textures so that it was much more cool toned, which highlighted a lot of the sculpting and accents they had put in. 
+
 **_Week 5_**
 * **Which of those 10 things resonates with you? Why?**
 The uncertainty of the type and quality of the content one puts out is something that resonates deeply with me, and I suspect with many other creators. The anxiety of trying to measure up to the standards set by someone else, with no way to tell how you're doing currently besides your own internal, skewed metric, is terrifying. In addition, the mention of throwing away feedback is hilariously, painfully true - you want to stay as close as possible to your original design, but in order to improve it you need to change it based on the opinions of others, but change is scary and so much work and it's so much easier to just fiddle with your original nonsense until it works, but if you don't use your feedback then it's garbage, etc., etc.
