@@ -35,4 +35,5 @@ For my project, I feel like I am making good progress in making the system work 
 
 Devlog 06:
 
+Post: https://polycount.com/discussion/204768/wwii-m2-2-flamethrower
 I picked a project in which someone made a WWII M2-2 Flamethrower as a portfolio asset. He/she did this for a company called cView Studios and it looks very professionally done. Most of the received feedback was good with the only big criticism being the large watermark on the bottom right corner of the screenshot. There were a lot of comments about the texturing and how it was very well made and that the weathering and edge wear was very realistic. They also began talking about how they did the denting in the gas tank part of the flamethrower but the the original poster didn't end up replying.
