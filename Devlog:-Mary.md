@@ -1,6 +1,7 @@
 **_wk6._**
-https://polycount.com/discussion/196817/wip-scifi-renaissance-dude-and-dogWhat kind of 3D asset did they make? What techniques did they use to make it?<br>
-The work I chose is a model of a "scifi renaissance dude and a dog". Although I don't see the renaissance part, I do see the dog. The artist wanted to practice human anatomy and stylizing his characters, so he began by sketching his character in 2D. He then created a low poly model in Maya and imported that into ZBrush to detail. 
+https://polycount.com/discussion/196817/wip-scifi-renaissance-dude-and-dog<br>
+What kind of 3D asset did they make? What techniques did they use to make it?<br>
+The work I chose is a model of a "scifi renaissance dude and a dog". Although I don't see the renaissance part, I do see the dog. The artist wanted to practice human anatomy and stylizing his characters, so he began by sketching his character in 2D. He then created a low poly model in Maya and imported that into ZBrush to detail. He also paid more detail to the styling of the models to make sure that different items are readable. 
 
 What kind of feedback are they getting? What was the most important feedback?<br>
 Most of the feedback was about the proportions of the models. I think this artist is experienced with 3D modeling, so he isn't getting as much technique pointers as some less popular posts. I found it interesting that people were so invested in helping this guy perfect his clothes wrinkles. One commenter even made a collage of relevant fabrics to illustrate his point. I think that was the most important comment because of how in depth the person went into explaining his concept. A lot of the other comments were jokes or compliments, so this guy's critique felt even more significant.
