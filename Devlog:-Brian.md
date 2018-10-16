@@ -2,7 +2,8 @@ Week 6)
 
 https://polycount.com/discussion/194733/wip-oseram-malevanguard
 
-He/she is creating a fan version of Oseram malvenguard from Horizon Zero Dawn. He/she mentions referencing from an concept art as a base then using lots of symmetry techniques, and using low poly on certain parts – tasset and arm protection– to save time. The creator also uploaded a breakdown of his process of creating a model. It goes from the outer layer and silhouettes of the model, details on the outermost layer, then builds toward the inner layer step by step. 
+He/she is creating a fan version of Oseram malvenguard from Horizon Zero Dawn. He/she mentions referencing from a concept art as a base then using lots of symmetry techniques, and using low poly on certain parts – tasset and arm protection– to save time. The creator also uploaded a breakdown of his process of creating a model. It goes from the outer layer and silhouettes of the model, details on the outermost layer, then builds toward the inner layer step by step. 
+
 Most of the feedbacks were compliments on his work, but some were giving useful feedbacks on the balance in proportions on like how the head seems bigger than the original concept art so it gives more cartoony look than it should. So the creator edited the head and body proportions later on, giving more realistic and majestic look to the character. 
 
 Week 5)
