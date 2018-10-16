@@ -1,3 +1,10 @@
+Week 6)
+
+https://polycount.com/discussion/194733/wip-oseram-malevanguard
+
+He/she is creating a fan version of Oseram malvenguard from Horizon Zero Dawn. He/she mentions referencing from an concept art as a base then using lots of symmetry techniques, and using low poly on certain parts – tasset and arm protection– to save time. The creator also uploaded a breakdown of his process of creating a model. It goes from the outer layer and silhouettes of the model, details on the outermost layer, then builds toward the inner layer step by step. 
+Most of the feedbacks were compliments on his work, but some were giving useful feedbacks on the balance in proportions on like how the head seems bigger than the original concept art so it gives more cartoony look than it should. So the creator edited the head and body proportions later on, giving more realistic and majestic look to the character. 
+
 Week 5)
 
 Among the 10 things, “I still have further aspirations” resonates with me the most. I like my core gameplay mechanic, playing with mouse and platforming, and the more I play, the more inspiration I get. I keep wanting to add more, but that’s not really possible as we have a deadline in about 2 weeks. I do want to talk about my game for feedback, but I think I already know what I’ll get – add more depth to the gameplay. I’m aware of the problems and lack of gameplay depth, but I can’t really add more as that could just be too ambitious for this particular project. I do resonate with most of the talks in “I still further aspirations” but I find myself repressing my desires. 
