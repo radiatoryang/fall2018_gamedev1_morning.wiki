@@ -71,6 +71,8 @@ Mary: https://whotookmycake.itch.io/midterm-v3 || https://github.com/regularegg/
 
 Sam: -Sam: https://github.com/samyoed/Midnight_Madness || https://samyoed.itch.io/midnight-madness-prototype-3
 
+Kevin: https://kevin-ray.itch.io/midtermpart2 || https://github.com/KevinRay17/gameDev_Midterm
+
 
 ***
 ***
