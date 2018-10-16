@@ -62,7 +62,7 @@ Sean: https://github.com/sparkwon/Park_Int_Dev_Midterm
 
 Charlie:  https://github.com/Chazzmcfreely/MidTermGameDev || https://chazzmcfreely.itch.io/newsies-game-no-art
 
-Cindy: || https://github.com/Soar318/gamedev_midterm_Bridge
+Cindy: https://cinlin.itch.io/wrecked-bridge-v03 || https://github.com/Soar318/gamedev_midterm_Bridge
 
 ***
 ***
