@@ -13,3 +13,9 @@ DEVLOG 4:
 DEVLOG 5: 
 The one that really sticks with me is the “This game is still interesting to me” mostly because I find it strange how deadset I get when making games. Out of all the art forms I’ve tried, game making is really the only one where I’m super pumped starting out and just never lose steam with and I’ve backed out of many things in the past. 
 	Last week I mostly worked on raycasting for the Boyfriend npc. I decided I didn’t like the spring joint and I wanted to make him move more independently. It took a while but I managed to make it to where if the raycast hits an object tagged “Player” it will move him towards it. I also modelled some Maya things (one of them is finished and in the game). Next week I want to make the code that spawns the people perfect because currently it’s okay but it could easily be better. So far I feel like I’m doing pretty good, I just want to spend a little more time working on it to make it more complete as a whole.
+
+DEVLOG 6:
+https://polycount.com/discussion/192027/demon-creature-wip
+
+In this thread, they were making a demon creature (sort of like a small gremlin boy) in maya and painting in in some other software that I don’t know. They used a lot of fine detail and I think they went into Zbrush for some of the harder edges and such. Most of it seems to be soft select in Maya, though. For the feedback, it’s all surprisingly positive and very helpful. Some people were saying the logo on the head should be thicker to match the reference picture, others were talking about how to improve the tiny details without making the file too big while the rest was complimenting the artist. The most important comments of feedback were the people who went out of their way to paint over the model in order to show the original artist how to improve their paintings.
+
