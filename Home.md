@@ -32,6 +32,30 @@ HOMEWORK GOES BELOW HERE
 - some examples from past semesters: https://itch.io/jam/nyu-fall2017-midterm // https://itch.io/jam/nyu-fall2017-midterms2
 - turn in via itch.io jam page: https://itch.io/jam/nyu-fall-2018-midterms1
 
+## MIDTERM MILESTONE 4, due October 19 / October 23
+
+### your midterm is due on Friday (Oct 19)... make sure you submit before the timer locks you out!
+the complete midterm deliverable is in the form of your itch.io WebGL project page: https://itch.io/jam/nyu-fall-2018-midterms1
+- you can update / patch your game afterwards, but there is no guarantee that I'll grade it after you patch it
+- if you are sick / have a bad life situation going on, DM me by Thursday Oct 18 11:59pm for a possible extension on your due date
+
+you will be graded on:
+- **completeness;** can we play the game from start to finish? did you do at least 3 models in Maya (a character, an environment object, a gameplay object/powerup)
+- **balanced production;** did you iterate evenly on gameplay, art, etc? (if you did all art and no code, that's bad -- if you did all code and no art / polish, that's also bad) (it's OK if the art is ugly, it's OK if the code has some bugs)
+- **basic usability;** what are the controls? does the player to know what to do? do we know when the game is over, and if it has a lose state, is there a way to restart the game to try again? basically, can people play your game?
+- **reflection;** on your project's itch.io page, you need 2 paragraphs in the "description":
+    - paragraph 1: describe your game, what do we do in it, why you chose the topic, etc.
+    - paragraph 2: describe the process of making your game, what was the funnest part for you and what was least fun to do, did you make any good decisions or bad decisions?
+
+### devlog 7, due October 23: read chapter 10 "Introduction" of 10PRINT
+free PDF: http://10print.org/ ... respond with ~100 words total...
+- What is the difference between platform studies and critical code studies?
+- In the “RND(1)” in 10PRINT, What does the “1” do?
+- What does the 10PRINT result resemble? How would you use it for a game?
+
+***
+***
+
 ## MIDTERM MILESTONE 3, due October 16
 
 ### devlog 6, go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
