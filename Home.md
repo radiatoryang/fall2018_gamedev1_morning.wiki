@@ -37,7 +37,7 @@ HOMEWORK GOES BELOW HERE
 ### your midterm is due on Friday (Oct 19)... make sure you submit before the timer locks you out!
 the complete midterm deliverable is in the form of your itch.io WebGL project page: https://itch.io/jam/nyu-fall-2018-midterms1
 - you can update / patch your game afterwards, but there is no guarantee that I'll grade it after you patch it
-- if you are sick / have a bad life situation going on, DM me by Thursday Oct 18 11:59pm for a possible extension on your due date
+- if you are sick / have a bad life situation going on, Slack DM me by Thursday Oct 18 11:59pm for a possible extension on your due date
 
 you will be graded on:
 - **completeness;** can we play the game from start to finish? did you do at least 3 models in Maya (a character, an environment object, a gameplay object/powerup)
