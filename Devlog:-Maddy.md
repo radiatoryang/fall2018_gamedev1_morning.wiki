@@ -1,3 +1,17 @@
+Devlog Week 7
+
+- What is the difference between platform studies and critical code studies?
+
+Platform studies in relation to programming, is the study of the platform for which the code runs. Platforms are the basis for why it works, like the hardware and the operating system. Critical Code Studies, however, is more the idea of understanding what a code means in a larger sense. While Platform is looking at what is making the code what it is (small scope), Critical is looking at what this code represents (large scope).
+
+- In the “RND(1)” in 10PRINT, What does the “1” do?
+
+The "1" is a positive value inserted into the function RND that will give the user a random (pseudorandom) number in between 0 and 1. If the number inserted into this function is another positive number, the function will return a number 0 to that number. 
+
+- What does the 10PRINT result resemble? How would you use it for a game?
+
+The result creates a sort of random maze out of characters. This is useful in a game if you want to create a game that has a different map every time the game resets. 
+
 Devlog Week 6
 
 Link: https://polycount.com/discussion/205256/foliage-my-fourth-attempt-at-making-trees-id-use-some-critique-and-advice
