@@ -48,9 +48,17 @@
 
 **DEVLOG 06** 
 
-* Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:
+* Choose a thread with 10+ posts that interest you, and link to it, then write 100+ words about it:
     The thread I am going to be writing about is of this cyberpunk girl: https://polycount.com/discussion/201111/cyberpunk-ish-girl
     * What kind of 3D asset did they make? What techniques did they use to make it?
         * The artist, Chris Bruin made a 3D model of a "cyberpunk-ish girl". It's a very detailed model, with detailed skin, hair, and other textures. She also is wearing an awesome futuristic Nike Tech-like outfit and is holding a walkman in her right hand. The model and its assets were primarily made in Zbrush. To create the character, Bruin used a mix of scan, sculpt, and simulation data to create the model for the character. He also used this method to create the detailed clothing that she wears. First, he simulated the clothing. Next, after finding areas of the simulation that he didn't like, Bruin redid them by using a photo reference to sculpt those areas to his liking. Lastly, after sculpting, Bruin then supplemented his sculpt data with scans of the clothing so that they look physically accurate to the model. 
     * What kind of feedback are they getting? What was the most important feedback?
-         * A lot of the feedback that Bruin received on this piece was positive and inquisitive. Lots of "great jobs!" and "this is awesome"s thrown around by other users, commending Bruin for his work and also his detailed recount of what he did for each step of the modeling process. A lot of the feedback asked Bruin for his process of modeling the clothes on the character. The most important feedback, rather, the most critical feedback I found was a photo posted by another user. In this photo, the user goes through various areas detailing things they would change or adjust to make the model better. Although mostly subjective, this feedback is the most important because it gives the artist a different perespective to look at his art from. 
+         * A lot of the feedback that Bruin received on this piece was positive and inquisitive. Lots of "great jobs!" and "this is awesome"s thrown around by other users, commending Bruin for his work and also his detailed recount of what he did for each step of the modeling process. A lot of the feedback asked Bruin for his process of modeling the clothes on the character. The most important feedback, rather, the most critical feedback I found was a photo posted by another user. In this photo, the user goes through various areas detailing things they would change or adjust to make the model better. Although mostly subjective, this feedback is the most important because it gives the artist a different perspective to look at his art form.
+
+DEVLOG 07: 
+* What is the difference between platform studies and critical code studies?
+     * Critical Code Studies is the application of critical theory and hermeneutics to the interpretation of computer source code. It uses the sources code as a means of starting a discussion about technological objects in their fullest contexts. It involves reading code closely and attentively. Platform studies focus on the platforms that code is run on instead of the code itself, such as hardware systems, operating systems, and virtual machines.
+* In the “RND(1)” in 10PRINT, What does the “1” do?
+     * The 1 in "RND(1)" of 10PRINT produces a number using the current seed. This means that anytime 10PRINT is invoked, it will produce the same result.
+* What does the 10PRINT result resemble? How would you use it for a game?
+     * The 10PRINT result resembles a complex maze. You could use 10PRINT to generate mazes for the player to travese in a game, or you could use it for a loading screen animation or effect.
