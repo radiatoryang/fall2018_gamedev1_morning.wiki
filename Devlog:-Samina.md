@@ -29,4 +29,10 @@ Week 6:
 https://polycount.com/discussion/187654/finished-leona-overwatch-style
 This artist created a 3D model of Leeona from LOL in Overwatch's art style. The Creator appeared to model a low-poly version based off their concept art, and continued to render more detailed models from there. The creator was getting overwhelmingly positive feedback because it was such amazing work, because of this there was very little constructive feedback. The most valuable feedback the creator received appeared to be around coloring the model because that is where they struggled most. The final copy was almost identical, just the color palettes were lacking just a little to resemble Overwatch's style.
 
+Week 7:
+
+What is the difference between platform studies and critical code studies?
+Critical Code Studies is the study of the code of the software and the interpretation of computer source code.Platform studies are the studies involving the lower computational levels, like the platforms.
+The "RND(1)" in 10PRINT means that the RND function returned the random number 1, and that it is invoked immediately and will always produce the result of 0.185564016 no matter when or which Commodore 64 is used.
+The 10PRINT result can resemble randomness and chance, which can be generated for the use of designers, artists, and as well as simulations to. Adding randomess to regularity created fun and interesting games.
 
