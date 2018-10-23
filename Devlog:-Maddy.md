@@ -6,7 +6,7 @@ Platform studies in relation to programming, is the study of the platform for wh
 
 - In the “RND(1)” in 10PRINT, What does the “1” do?
 
-The "1" is a positive value inserted into the function RND that will give the user a random (pseudorandom) number in between 0 and 1. If the number inserted into this function is another positive number, the function will return a number 0 to that number. 
+The "1" is a positive value inserted into the function RND that will give the user a random (pseudorandom) number in between 0 and 1. If 1 is entered, the result will always be the same.
 
 - What does the 10PRINT result resemble? How would you use it for a game?
 
