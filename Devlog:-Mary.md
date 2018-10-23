@@ -2,6 +2,7 @@
 What is the difference between platform studies and critical code studies?<br>
 Platform studies is the study of the hardware while critical code looks at how the code itself is written and its intention<br>
 In the “RND(1)” in 10PRINT, What does the “1” do?<br>
+1 is the seed
 What does the 10PRINT result resemble? How would you use it for a game?
 
 <br>
