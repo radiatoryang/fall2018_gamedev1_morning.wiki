@@ -23,3 +23,7 @@ week 6:
 READING RESPONSE:
 https://polycount.com/discussion/203655/little-bastard
 In this post the artist is trying to create a little goblin creature for what seems to be a third person action game. Their approach to modeling/sculpting seemed to be quite planned out as each part of the model: the goblin, its sash, and its sword were all modeled separately. On top of that, the 3D artist was using another artists concept art as a reference point for his creation. While not very exactly symmetrical, I can see how he could have used something like the symmetry tool in maya to start creating the general body shape of the goblin. The biggest critique that the artist got was that the tail of the model seemed too squiggly and bent in an unnatural shape. While the artist claimed that the tail's weird curves would look better once it got animated, he still took the feedback seriously and made changes to his model to see how both versions would look once in a game engine. 
+
+week 7:
+
+READING RESPONSE:
