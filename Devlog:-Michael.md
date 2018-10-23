@@ -46,3 +46,9 @@ The feedback she received was largely centered around the poly count she had. Ap
 Despite her asking about several things, everybody in the forum zeroed in on the candles, explaining how to optimize their polygon count, leading me to believe this was the most crucial feedback she received.
 
 
+Devlog 10/23
+Software studies “generally emphasizes the investigation of process, focusing on function, form and cultural context”. Platform studies “focuses on the lower computational levels, the plaforms on which code runs.” 
+Using “1” in RND(1) ensures that the value produced by RND will always be 0.185564016. The next invocation will be the same, regardless of what commodore 64 is used. 
+The 10 print result looks like a maze, which makes sense considering the book’s first chapter is centered around mazes. Outside of that, I could potentially use it as a texture or sprite, but I don’t see too many practical applications for this pattern. 
+
+
