@@ -36,4 +36,13 @@ For my project, I feel like I am making good progress in making the system work 
 Devlog 06:
 
 Post: https://polycount.com/discussion/204768/wwii-m2-2-flamethrower
-I picked a project in which someone made a WWII M2-2 Flamethrower as a portfolio asset. He/she did this for a company called cView Studios and it looks very professionally done. Most of the received feedback was good with the only big criticism being the large watermark on the bottom right corner of the screenshot. There were a lot of comments about the texturing and how it was very well made and that the weathering and edge wear was very realistic. They also began talking about how they did the denting in the gas tank part of the flamethrower but the the original poster didn't end up replying.
+I picked a project in which someone made a WWII M2-2 Flamethrower as a portfolio asset. He/she did this for a company called cView Studios and it looks very professionally done. Most of the received feedback was good with the only big criticism being the large watermark on the bottom right corner of the screenshot. There were a lot of comments about the texturing and how it was very well made and that the weathering and edge wear was very realistic. They also began talking about how they did the denting in the gas tank part of the flamethrower but the original poster didn't end up replying.
+
+Devlog 07:
+
+What is the difference between platform studies and critical code studies?
+Platform studies is more focused on the hardware side of things while critical code studies is more focused on the line by line analysis
+In the “RND(1)” in 10PRINT, What does the “1” do?
+The 1 in "RND(1)" represents the seed for the random number generator and the random number generator will generate a number according to this certain seed. This means that if there is a seed that is inputted, it will return the same random number as long as the seed is the same.
+What does the 10PRINT result resemble? How would you use it for a game?
+It sort of resembles a puzzle or maze game, considering how twisty and turny it is.
