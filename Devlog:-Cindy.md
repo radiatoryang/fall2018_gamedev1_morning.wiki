@@ -1,3 +1,13 @@
+**_Week 7_**
+* **What is the difference between platform studies and critical code studies?**
+Platform studies is the study of various platforms that code runs on, such as the hardware itself or virtual machines, rather than the code itself. Critical code studies is the study of code without neglecting the cultural and historical contexts that surround it.
+
+* **In the “RND(1)” in 10PRINT, What does the “1” do?**
+The 1 is used to generate the same number, no matter what, using the current seed. 
+
+* **What does the 10PRINT result resemble? How would you use it for a game?**
+It resembles a maze. You could use it to make randomly generated mazes for roguelikes, or have randomly generated mazes for puzzle solving, etc., without ever having to manually build out levels. 
+
 **_Week 6_**
 
 https://polycount.com/discussion/187654/finished-leona-overwatch-style
