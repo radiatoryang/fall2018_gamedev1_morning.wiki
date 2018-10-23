@@ -41,7 +41,7 @@ I picked a project in which someone made a WWII M2-2 Flamethrower as a portfolio
 Devlog 07:
 
 What is the difference between platform studies and critical code studies?
-Platform studies is more focused on the hardware side of things while critical code studies is more focused on the line by line analysis
+Platform studies is more focused on the hardware side of things while critical code studies is more focused on the line by line analysis, understanding it more as a text as opposed to a command.
 In the “RND(1)” in 10PRINT, What does the “1” do?
 The 1 in "RND(1)" represents the seed for the random number generator and the random number generator will generate a number according to this certain seed. This means that if there is a seed that is inputted, it will return the same random number as long as the seed is the same.
 What does the 10PRINT result resemble? How would you use it for a game?
