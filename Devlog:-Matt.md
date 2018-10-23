@@ -28,3 +28,8 @@
      The OP was trying to make a knight character, their equipment, and weapon. I'm not gonna lie I didn't know a lot of the methods referenced in the post. There's something called zBrush that was used to touch up cloth and stuff. The community's comments were pretty positive, and they mostly advised additional takes on the character's proportions, cloth drape, and use of colour. I'd be fuckin jazzed if I could make a model like this, from the detail and styling to small touches like the well-modeled face inside the helm.
 
      10/10 has a warhammer
+
+**Homework 7 - 10 PRINT**
+     1) Platform studies and critical code studies (CCS) are similar in that both disciplines study code not by the code but by the context in which the code was written. Platform studies analyses code as the productive of the hardware it was written on and for. CCS analyses code in the environment is was written in and for. Platform studies is (unsurprisingly) hardware focused; CCS is creator and socially focused, more holistic.
+     2) RND produces a random float value between 0 and 1. The qualifying value of (1) is a seed for the random number generator, so every time "10 PRINT" is ran it is deterministically set to be the same.
+     3) The result of 10 PRINT looks like it could be used as a sprite. Maybe if I were making a very low filesize game I could use 10 PRINT to dynamically create a sprite at game start to reduce filesize at the cost of runspeed. I'd probably only do this if I was physically restricted for space by something like a cartridge.
