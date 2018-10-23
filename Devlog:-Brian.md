@@ -1,3 +1,10 @@
+Week 7)
+
+The differences between platform studies and critical code studies are the efficiency in different conditions. Platform studies relies more on hardware and is more efficient and productive depending on hardware. Critical code, on the other hand, is more dependent on the creators and is used for analysis and  therefore more flexible compared to the former. 
+The 1 in RND is the base of RND. The RND creates random based on the value of 1. 
+The result of 10 PRINT resembles a compactor. I think I could use it to compress the sizes of sprites to optimize the game. 
+
+
 Week 6)
 
 https://polycount.com/discussion/194733/wip-oseram-malevanguard
