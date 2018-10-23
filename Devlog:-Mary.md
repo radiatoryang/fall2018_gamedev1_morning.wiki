@@ -1,8 +1,10 @@
 
-What is the difference between platform studies and critical code studies?
-Platform studies is the study of the hardware while critical code looks at how the code itself is written and its intention
-In the “RND(1)” in 10PRINT, What does the “1” do?
+What is the difference between platform studies and critical code studies?<br>
+Platform studies is the study of the hardware while critical code looks at how the code itself is written and its intention<br>
+In the “RND(1)” in 10PRINT, What does the “1” do?<br>
 What does the 10PRINT result resemble? How would you use it for a game?
+
+<br>
 **_wk6._**
 https://polycount.com/discussion/196817/wip-scifi-renaissance-dude-and-dog<br>
 What kind of 3D asset did they make? What techniques did they use to make it?<br>
