@@ -4,6 +4,7 @@ Platform studies is the study of the hardware while critical code looks at how t
 In the “RND(1)” in 10PRINT, What does the “1” do?<br>
 1 is the seed
 What does the 10PRINT result resemble? How would you use it for a game?
+The result looks like a map of some sort. It would be good for generating rooms or roads or any other path. It also can be made into a maze.
 
 <br>
 **_wk6._**
