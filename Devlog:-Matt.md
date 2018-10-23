@@ -31,5 +31,7 @@
 
 **Homework 7 - 10 PRINT**
      1) Platform studies and critical code studies (CCS) are similar in that both disciplines study code not by the code but by the context in which the code was written. Platform studies analyses code as the productive of the hardware it was written on and for. CCS analyses code in the environment is was written in and for. Platform studies is (unsurprisingly) hardware focused; CCS is creator and socially focused, more holistic.
+
      2) RND produces a random float value between 0 and 1. The qualifying value of (1) is a seed for the random number generator, so every time "10 PRINT" is ran it is deterministically set to be the same.
+
      3) The result of 10 PRINT looks like it could be used as a sprite. Maybe if I were making a very low filesize game I could use 10 PRINT to dynamically create a sprite at game start to reduce filesize at the cost of runspeed. I'd probably only do this if I was physically restricted for space by something like a cartridge.
