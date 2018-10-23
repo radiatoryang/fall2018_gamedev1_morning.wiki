@@ -32,3 +32,7 @@ The person to deliver to mechanic, I want each food item to have a specific pers
 # Week 5
 
 I think the thing that I felt the most was the "I have no idea what I'm doing part".  Not in that I actually don't have any idea what I'm doing, but there are some moments where I'm so lost and need to reset and google something quickly or ask a professor.  This past week I coded the basic player movement and task systems into the game.  You can now pick up food from a store and deliver it to a door to earn points, and there is an ongoing timer counting down to the end of the game where you will be displayed how many points you got.
+
+# Week 7
+
+Platform studies is the studies of what the code's hardware and what the platform physically is while Code Studies is using more logic and is based on the coder. The 1 in RND(1) produces the same result every time using the current seed.  In the past 10Print was used to make a maze, but i feel it could be used for level generation in general or for other uses.
