@@ -1,3 +1,11 @@
+**_Week 8_**
+* **Which of the ports do you like most? What does the book say about it?**
+
+* **What is an "esolang"? What's the point of an esolang?**
+
+* **In this list of esolangs, which is your favorite / which is most interesting to you? Why?**
+
+
 **_Week 7_**
 * **What is the difference between platform studies and critical code studies?**
 Platform studies is the study of various platforms that code runs on, such as the hardware itself or virtual machines, rather than the code itself. Critical code studies is the study of code without neglecting the cultural and historical contexts that surround it.
