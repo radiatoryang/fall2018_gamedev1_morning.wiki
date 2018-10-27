@@ -38,5 +38,5 @@ The artist, Steamy-Steve, is attempting to make realistic-ish looking maple tree
 
 ## 10/30/2018
 1. The port I like the most is the Unicode Perl fix of the Javascript port since it's the only other port that actually looks like a maze and not just a random jumble of slashes. The book says that there are laps at the junctions where the original Commodore 64 version had thin connectors. I find that the lap junctions look far more maze-like. 
-2. Esoteric languages are coding languages created to rely on aesthetic rather than functionality that test the limits of code design.
-3. Shakespeare is the most interesting esoteric language to me because getting a coding language to mimic The Bard flys very much in the face of "Computers can't make art." Also, since Shakespeare is mostly 14th-century insults and low humor (like poop jokes) I believe it would lead to some of the most hilarious lines of text ever created by a coding language. 
+2. Esolang languages are coding languages created to rely on aesthetic rather than functionality that test the limits of code design.
+3. Shakespeare is the most interesting esolang language to me because getting a coding language to mimic The Bard flys very much in the face of "Computers can't make art." Also, since Shakespeare is mostly 14th-century insults and low humor (like poop jokes) I believe it would lead to some of the most hilarious lines of text ever created by a coding language. 
