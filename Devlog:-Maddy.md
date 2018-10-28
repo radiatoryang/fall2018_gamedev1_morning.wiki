@@ -1,3 +1,17 @@
+Devlog Week 8
+
+- Which of the ports do you like most? What does the book say about it?
+
+I liked the unicode PERL port the most as it is able to more accurately show what the maze will look like using PETSCII characters. The book talks about how the use of these characters really enhances the look of the maze as there are not gaps in between the slashes like there are for many of the other ports. Unicode PERL does seem to be a bit more finicky than other port choices, but the look of the port can make the extra lines of code worth it.
+
+- What is an "esolang"? What's the point of an esolang?
+
+An esolang is a programming language that is meant to test what a programming language can do. They are often used for hacking or for fun, but not really used for normal or commercial circumstances. It's often used as satire to make fun of things. 
+
+- In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+
+I think .Gertrude is pretty funny. It's meant to make code resemble Gertrude Stein poetry and I think that's very creative.
+
 Devlog Week 7
 
 - What is the difference between platform studies and critical code studies?
