@@ -35,8 +35,7 @@ respond with 100-ish words
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-
-
+- Ryan: https://saladprodigy.itch.io/procgen / https://github.com/SaladProdigy/nyu_vlambeerLab
 
 
 
