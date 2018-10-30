@@ -36,6 +36,7 @@ respond with 100-ish words
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
 - Ryan: https://saladprodigy.itch.io/procgen / https://github.com/SaladProdigy/nyu_vlambeerLab
+- Brian: https://briankim.itch.io/pathgen || https://github.com/brkim1324/vlambeerlab
 - Ren: https://kreetin7.itch.io/apple-tree-generator || https://github.com/kreetin7/nyu_vlambeerLab
 - Samina: https://saminatrachier.itch.io/procgen-exercise || https://github.com/saminatrachier/nyu_vlambeerLab
 - Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-week-08-procedural-level-generator || https://github.com/ZayZizzurp/nyu_vlambeerLab
