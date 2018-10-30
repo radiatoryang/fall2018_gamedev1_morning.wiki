@@ -44,6 +44,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Sean: https://sparkwon.itch.io/spooky-proc-gen || https://github.com/sparkwon/nyu_vlambeerLab
 - Sam: https://samyoed.itch.io/nyu-vlambeerlab || https://github.com/samyoed/nyu_vlambeerLab
 - Cindy: https://cinlin.itch.io/proc-gen || https://github.com/Soar318/nyu_vlambeerLab
+- Brendy: https://thegroove.itch.io/random-penguin-game
 
 
 ***
