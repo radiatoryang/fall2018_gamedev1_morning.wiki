@@ -36,3 +36,8 @@ Critical Code Studies is the study of the code of the software and the interpret
 The "RND(1)" in 10PRINT means that the RND function returned the random number 1, and that it is invoked immediately and will always produce the result of 0.185564016 no matter when or which Commodore 64 is used.
 The 10PRINT result can resemble randomness and chance, which can be generated for the use of designers, artists, and as well as simulations to. Adding randomess to regularity created fun and interesting games.
 
+Week 8:
+
+I preferred the Unicode Perl port the most because it still maintained the maze-like structure of the 10 PRINT for the original Commodore 64. The book says that "the use of Unicode’s similar
+characters does a great deal to enhance the appearance of the output," which explains why it is so visually appealing to me. An esolang is a coding language that relies on the aesthetics of the code rather than functionality of that code. My favorite esolang is  Befunge,
+which uses “<,” “v,” and “^” to direct program flow simply because that just seems like a cool idea. Out of all of the other esolangs this one makes the most sense in my brain and I am not quite sure why. It just jumps out to me even though it would probably be impossible to read, it just seems like a strange kind of morse code.
