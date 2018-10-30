@@ -48,6 +48,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Brendy: https://thegroove.itch.io/random-penguin-game
 - Mary: https://whotookmycake.itch.io/procedural-generation-tiles || https://github.com/regularegg/nyu_vlambeerLab
 - Maddy: https://msutton22.itch.io/procgen-floor || https://github.com/msutton22/nyu_vlambeerLab
+- Kevin: https://kevin-ray.itch.io/tilegeneratontest || https://github.com/KevinRay17/nyu_vlambeerLab
 
 ***
 ***
