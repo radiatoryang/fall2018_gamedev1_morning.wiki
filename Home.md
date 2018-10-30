@@ -41,7 +41,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-week-08-procedural-level-generator || https://github.com/ZayZizzurp/nyu_vlambeerLab
 - Michael: https://mjc886.itch.io/procgen || https://github.com/swim2see/nyu_vlambeerLab
 - Sean: https://sparkwon.itch.io/spooky-proc-gen || https://github.com/sparkwon/nyu_vlambeerLab
-
+- Sam: https://samyoed.itch.io/nyu-vlambeerlab || https://github.com/samyoed/nyu_vlambeerLab
 
 
 
