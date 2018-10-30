@@ -17,6 +17,39 @@ Class Slack: https://fall2018intermediate1.slack.com
 HOMEWORK GOES BELOW HERE
 ***
 
+## FINAL PROJECT: clone part of a famous 3D game
+- I really do mean: CLONE. Copy *everything* as exactly as you can. The "perfect" project will be totally indistinguishable from the original game.
+- You cannot use any asset ripped from the game. You must paint every texture, model every object, record every song, etc.
+- You obviously cannot clone the entire game. Part of this project is about scoping and planning. How much will you clone? What makes sense to do? 
+- Why are we doing this?
+	- take game design out of the equation, focus on game development
+	- art education involves copying / studying masterpieces
+	- reverse-engineering is very common in the game industry
+- Choose a game from this list:
+	- Mario 64 (N64)
+	- Star Fox 64 (N64)
+	- Resident Evil 1 (PS1)
+	- Twisted Metal 1 (PS1) (2 player)
+	- Katamari Damacy (PS2)
+	- Gone Home (Steam)
+	- Superhot (non-VR) (Steam)
+	- Overcooked (Steam) (2 player)
+	- other (you can try to pitch me on something, but I will deny 99% of requests)
+	
+### get in these randomly determined pairs (50% of college is networking and meeting people)
+	- introduce yourselves
+	- which games would you want to clone, and why?
+<pre>Brian, Michael
+Jackson, Ren
+Brendy, Sam
+Kevin, Mary
+Matt, Cindy
+Samina, 3D
+Isiah, Maddy
+Sean, Ryan, Charlie</pre>
+
+
+
 ## PROC GEN LAB, due October 30
 
 - reminder: if you want feedback on your midterm grade / class performance, please DM me on Slack
