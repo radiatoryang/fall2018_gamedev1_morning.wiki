@@ -38,6 +38,7 @@ HOMEWORK GOES BELOW HERE
 	
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
 	- introduce yourselves
+        - what kinds of games do you like to play?
 	- which games would you want to clone, and why?
 <pre>Brian, Michael
 Jackson, Ren
