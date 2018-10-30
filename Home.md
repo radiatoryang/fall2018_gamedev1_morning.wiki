@@ -39,7 +39,8 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Ren: https://kreetin7.itch.io/apple-tree-generator || https://github.com/kreetin7/nyu_vlambeerLab
 - Samina: https://saminatrachier.itch.io/procgen-exercise || https://github.com/saminatrachier/nyu_vlambeerLab
 - Isiah: https://zayzizzurp.itch.io/intermediate-game-dev-week-08-procedural-level-generator || https://github.com/ZayZizzurp/nyu_vlambeerLab
--Michael: https://mjc886.itch.io/procgen || https://github.com/swim2see/nyu_vlambeerLab
+- Michael: https://mjc886.itch.io/procgen || https://github.com/swim2see/nyu_vlambeerLab
+- Sean: https://sparkwon.itch.io/spooky-proc-gen || https://github.com/sparkwon/nyu_vlambeerLab
 
 
 
