@@ -1,9 +1,14 @@
 
-Which of the ports do you like most? What does the book say about it?
-What is an "esolang"? What's the point of an esolang?
-esolang(s) are programming languages specifically designed to be an experiment in computer science or art. They are generally used experimentally and not practically. However, they can result in practical applications.
-In this list of esolangs, which is your favorite / which is most interesting to you? Why?
+Which of the ports do you like most? What does the book say about it?<br>
 
+<br>
+What is an "esolang"? What's the point of an esolang?<br>
+
+<br>
+esolang(s) are programming languages specifically designed to be an experiment in computer science or art. They are generally used experimentally and not practically. However, they can result in practical applications.<br>
+In this list of esolangs, which is your favorite / which is most interesting to you? Why?<br>
+My favorite is Chef because it is cute and steers programming language into a different style. Usually programming languages feel like a robot trying to communicate in English. It's not very forgiving and a lot of the nuance is lost to me. 
+It weirdly makes cooking more robotic but programming more natural, which is an interesting contrast.
 What is the difference between platform studies and critical code studies?<br>
 Platform studies is the study of the hardware while critical code looks at how the code itself is written and its intention<br>
 In the “RND(1)” in 10PRINT, What does the “1” do?<br>
