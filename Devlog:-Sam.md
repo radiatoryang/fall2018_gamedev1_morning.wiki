@@ -46,3 +46,9 @@ In the “RND(1)” in 10PRINT, What does the “1” do?
 The 1 in "RND(1)" represents the seed for the random number generator and the random number generator will generate a number according to this certain seed. This means that if there is a seed that is inputted, it will return the same random number as long as the seed is the same.
 What does the 10PRINT result resemble? How would you use it for a game?
 It sort of resembles a puzzle or maze game, considering how twisty and turny it is.
+
+Devlog 08:
+
+I think I like the Unicode Perl script because the output looks the most faithful to the original 10Print. I feel like while a lot of the others have 45-degree lines going back and forth, the Unicode Perl script, while the lines aren't perfectly 45 degrees, at least the ends of all the lines are connected. 
+There are also these languages called "esoteric" languages that try to test the limits of programming design and people try to make languages that might not even look like programming languages. The main one that the book talks about is PATH which just looks like random dashes and characters all across a 2D plane.
+Chef is probably the most interesting one because it tries to make code look like cooking recipies. "program recipes should not only generate valid output, but be easy to prepare and delicious", and Morgan-Mar notes that an example Hello World program with "101 eggs" and "111 cups oil" would produce "a lot of food for one person."
