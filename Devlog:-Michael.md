@@ -51,4 +51,9 @@ Software studies “generally emphasizes the investigation of process, focusing 
 Using “1” in RND(1) ensures that the value produced by RND will always be 0.185564016. The next invocation will be the same, regardless of what commodore 64 is used. 
 The 10 print result looks like a maze, which makes sense considering the book’s first chapter is centered around mazes. Outside of that, I could potentially use it as a texture or sprite, but I don’t see too many practical applications for this pattern. 
 
+Devlog 10/30
+I would say the ASCII Perl is my favorite port. Why? Because I know that everybody is going to select the Unicode Perl. Why wouldn’t they? The Unicode’s looks so intentional and more maze like.  Whatever. 10Print is not a critical line of code. The ASCII Perl wasn’t designed to represent it, and I appreciate its best attempt at approximating the pattern. It isn’t the ASCII Perl’s fault that the kerning wasn’t tailored to 10Print, so I don’t blame it for being ugly. 
+“Esoteric languages” are programming languages that prioritize a code’s aesthetic properties as oppose to functionality. They are intended to test the limits of programming language design. 
+My favorite esolanguage is Piet. Most of the esolanguages listed here feel like they’re trying too hard to be funny or quirky, but Piet actually produces nice abstract art, giving it purpose beyond a one-use gag. 
+
 
