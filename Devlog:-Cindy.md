@@ -1,10 +1,12 @@
 **_Week 8_**
 * **Which of the ports do you like most? What does the book say about it?**
+I like the Unicode Perl port of 10 Print most, mostly because it's the most aesthetically pleasing. The program runs slightly slower due to outputting in Unicode, but the usage of diagonal lines rather than forward and back slashes enhances the look into a very nice looking maze.
 
 * **What is an "esolang"? What's the point of an esolang?**
+An esolang, or an esoteric programming language, is a programming language that favors something other than efficiency and clarity. Esolangs explore the boundaries of programming language design, sometimes poking fun at traditional convention.
 
 * **In this list of esolangs, which is your favorite / which is most interesting to you? Why?**
-
+FiM++ is really interesting to me, mostly because it's hilarious that someone created as esolang that reads like the script of My Little Pony, but also because while it uses lines from the show, it reads like regular English, and the function of each segment is more or less written out - the sign off of "Your faithful student" ends both the "report" and the code, etc. This would be a good esolang to teach to very young or very beginner programmers, as long as they don't mind MLP.
 
 **_Week 7_**
 * **What is the difference between platform studies and critical code studies?**
