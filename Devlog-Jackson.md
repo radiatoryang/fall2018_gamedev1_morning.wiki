@@ -36,3 +36,7 @@ I think the thing that I felt the most was the "I have no idea what I'm doing pa
 # Week 7
 
 Platform studies is the studies of what the code's hardware and what the platform physically is while Code Studies is using more logic and is based on the coder. The 1 in RND(1) produces the same result every time using the current seed.  In the past 10Print was used to make a maze, but i feel it could be used for level generation in general or for other uses.
+
+# Week 8
+
+I like the PATH port because I think it is the most interesting in terms of how it is made. I think how its cool how it uses Unicode to make a maze and such.
