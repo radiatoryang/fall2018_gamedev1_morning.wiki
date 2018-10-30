@@ -43,7 +43,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 - Michael: https://mjc886.itch.io/procgen || https://github.com/swim2see/nyu_vlambeerLab
 - Sean: https://sparkwon.itch.io/spooky-proc-gen || https://github.com/sparkwon/nyu_vlambeerLab
 - Sam: https://samyoed.itch.io/nyu-vlambeerlab || https://github.com/samyoed/nyu_vlambeerLab
-- Cindy: https://github.com/Soar318/nyu_vlambeerLab
+- Cindy: https://cinlin.itch.io/proc-gen || https://github.com/Soar318/nyu_vlambeerLab
 
 
 ***
