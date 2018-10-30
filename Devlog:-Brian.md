@@ -1,3 +1,15 @@
+Week 8)
+
+My favorite port is Apple II port as it is one of the first ports of 10 PRINT. It’s quite interesting to see how they used codes and characters around to replicate 10 PRINT as much as possible. He says they use the same BASIC statements and keywords, but there are differences. Slash and backlash must be used as the maze walls because PETSCII characters are not available, and the codes are different so more elaborate characters must be used. 
+
+Esolang is an abbreviation  for Esoteric language. It’s not really a practical language but used more like an experiment in computer science and artistic areas. 
+
+I like Arnoldc the most as I’m a fan of Terminator series. It doesn’t look that straightforward to understand and doesn’t seem to be the most “logical” language, it’s at least sounds like a “language” that we can actually read and comprehend. 
+
+
+
+
+
 Week 7)
 
 The differences between platform studies and critical code studies are the efficiency in different conditions. Platform studies relies more on hardware and is more efficient and productive depending on hardware. Critical code, on the other hand, is more dependent on the creators and is used for analysis and  therefore more flexible compared to the former. 
