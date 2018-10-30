@@ -39,4 +39,4 @@ Platform studies is the studies of what the code's hardware and what the platfor
 
 # Week 8
 
-I like the PATH port because I think it is the most interesting in terms of how it is made. I think how its cool how it uses Unicode to make a maze and such.  An esolang is a type of programming that is meant to test a language and how it functions in order to make sure there are no loop holes or problems with the language.  It can be used in hacking, testing security, modifications, or fun.  They are mostly experimental.
+I like the Perl port because I think it looks the best. I appreciate the methods of others such as PATH because I think its cool, but all the rest don't look as good.  An esolang is a type of programming that is meant to test a language and how it functions in order to make sure there are no loop holes or problems with the language.  It can be used in hacking, testing security, modifications, or fun.  They are mostly experimental.
