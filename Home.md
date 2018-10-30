@@ -19,8 +19,8 @@ HOMEWORK GOES BELOW HERE
 
 ## FINAL PROJECT: clone part of a famous 3D game
 - I really do mean: CLONE. Copy *everything* as exactly as you can. The "perfect" project will be totally indistinguishable from the original game.
-- You cannot use any asset ripped from the game. You must paint every texture, model every object, record every song, etc.
-- You obviously cannot clone the entire game. Part of this project is about scoping and planning. How much will you clone? What makes sense to do? 
+- **You cannot use any asset ripped from the game.** You must paint every texture, model every object, record every song, etc.
+- **You obviously cannot clone the entire game.** Part of this project is about scoping and planning. How much will you clone? What makes sense to do? 
 - Why are we doing this?
 	- take game design out of the equation, focus on game development
 	- art education involves copying / studying masterpieces
