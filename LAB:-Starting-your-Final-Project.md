@@ -1,7 +1,7 @@
 ### PART A: setup group collaboration systems (in-class)
 1. make a group channel in Slack, invite everyone + me and Xin
 2. share e-mail addresses (maybe in the slack channel?)
-3. one person should initialize a GitHub repo with a blank Unity project... and then everyone else should FORK and CLONE from that repo, and ideally make a branch called "[your_name]-develop" (e.g. "robert-develop")
+3. one person should initialize a GitHub repo with a blank Unity project... and then everyone else should FORK and CLONE from that repo, and ideally on your fork you make a branch called "[your_name]-develop" (e.g. "robert-develop")
 
 ### PART B: project planning (in-class)
 1. finalize group consensus: which game you want to clone?
