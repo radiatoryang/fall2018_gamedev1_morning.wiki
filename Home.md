@@ -35,28 +35,14 @@ HOMEWORK GOES BELOW HERE
 	- Superhot (non-VR) (Steam)
 	- Overcooked (Steam) (2 player)
 	- other (you can try to pitch me on something, but I will deny 99% of requests)
+
+***
+***
 	
 ## week 09 homework, due Nov 6
 
-### setup group collaboration systems (in-class)
-1. make a group channel in Slack, invite everyone + me and Xin
-2. share e-mail addresses (maybe in the slack channel?)
-3. one person should initialize a GitHub repo with a blank Unity project... and then everyone else should FORK and CLONE from that repo, and ideally make a branch called "[your_name]-develop" (e.g. "robert-develop")
-
-### project planning (in-class)
-- finalize group consensus: which game you want to clone?
-- PLAY THE GAME in the GAME LIBRARY to research it, discuss and take notes as you play:
-     - what are the most important mechanics / subsystems in the game?
-     - how should you scope this project?
-- discuss: the scope of your project (which levels to clone? which mechanics to clone? what systems? what is doable in the next 5 weeks?)
-	
-### prototyping (begin in-class)
-- discuss: what are 4-5 most important subsystems in the game?
-- assign each group member some kind of system / feature to try to prototype
-	- for example: player controller? camera system? build out a test level with working doors? inventory / pickup? NPC / AI? ... etc.
-        - everyone should be coding something, no Maya work yet (unless you are prototyping a test level)
-- write each member's task in the slack channel, @ them with their task
-- next week, we will talk about how to merge your work together via GitHub + Sublime Merge
+### final project prep and prototyping
+go to our class wiki page ["LAB: starting your final project"](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/LAB:-Starting-your-Final-Project)
 
 ### devlog 10, "What Do Prototypes Prototype?"
 read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.224.2119 and respond with ~100 words:
