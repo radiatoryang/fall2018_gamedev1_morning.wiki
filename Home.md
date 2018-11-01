@@ -36,6 +36,51 @@ HOMEWORK GOES BELOW HERE
 	- Overcooked (Steam) (2 player)
 	- other (you can try to pitch me on something, but I will deny 99% of requests)
 	
+## week 09 homework, due Nov 6
+
+### setup group collaboration systems (in-class)
+1. make a group channel in Slack, invite everyone + me and Xin
+2. share e-mail addresses (maybe in the slack channel?)
+3. one person should initialize a GitHub repo with a blank Unity project... and then everyone else should FORK and CLONE from that repo, and ideally make a branch called "[your_name]-develop" (e.g. "robert-develop")
+
+### project planning (in-class)
+- finalize group consensus: which game you want to clone?
+- PLAY THE GAME in the GAME LIBRARY to research it, discuss and take notes as you play:
+     - what are the most important mechanics / subsystems in the game?
+     - how should you scope this project?
+- discuss: the scope of your project (which levels to clone? which mechanics to clone? what systems? what is doable in the next 5 weeks?)
+	
+### prototyping (begin in-class)
+- discuss: what are 4-5 most important subsystems in the game?
+- assign each group member some kind of system / feature to try to prototype
+	- for example: player controller? camera system? build out a test level with working doors? inventory / pickup? NPC / AI? ... etc.
+        - everyone should be coding something, no Maya work yet (unless you are prototyping a test level)
+- write each member's task in the slack channel, @ them with their task
+- next week, we will talk about how to merge your work together via GitHub + Sublime Merge
+
+### devlog 10, "What Do Prototypes Prototype?"
+read this paper by Apple engineers http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.224.2119 and respond with ~100 words:
+- what type of prototype is example 2, and why?
+- what type of prototype is example 10, and why?
+- what kind of prototype are you making for the final project, and why?
+
+***
+link to your github repo and/or your github fork below here (no WebGL required this week)
+***
+
+
+
+
+
+
+
+
+
+
+***
+***
+
+<!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
 	- introduce yourselves
         - what kinds of games do you like to play?
@@ -48,7 +93,7 @@ Matt, Cindy
 Samina, 3D
 Isiah, Maddy
 Sean, Ryan, Charlie</pre>
-
+-->
 
 
 ## PROC GEN LAB, due October 30
