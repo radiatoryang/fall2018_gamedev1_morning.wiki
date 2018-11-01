@@ -1,3 +1,8 @@
+**_Week 9_**
+* ** What type of prototype is example 2, and why?**
+* ** What type of prototype is example 10, and why?**
+* ** What kind of prototype are you making for the final project, and why?**
+
 **_Week 8_**
 * **Which of the ports do you like most? What does the book say about it?**
 I like the Unicode Perl port of 10 Print most, mostly because it's the most aesthetically pleasing. The program runs slightly slower due to outputting in Unicode, but the usage of diagonal lines rather than forward and back slashes enhances the look into a very nice looking maze.
