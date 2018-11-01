@@ -1,7 +1,10 @@
 **_Week 9_**
-* ** What type of prototype is example 2, and why?**
-* ** What type of prototype is example 10, and why?**
-* ** What kind of prototype are you making for the final project, and why?**
+* **What type of prototype is example 2, and why?**
+
+* **What type of prototype is example 10, and why?**
+
+* **What kind of prototype are you making for the final project, and why?**
+
 
 **_Week 8_**
 * **Which of the ports do you like most? What does the book say about it?**
