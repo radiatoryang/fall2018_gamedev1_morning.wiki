@@ -1,3 +1,17 @@
+Devlog Week 9
+
+- What type of prototype is example 2, and why?
+
+A look-and-feel and feel prototype for 3D planning. The purpose of this kind of prototype is to get feedback from users early on about the look and feel of game. This prototype is purely visual and for aesthetics. 
+
+- What type of prototype is example 10, and why?
+
+The pizza box prototype was about giving an architect a pizza box with the expected weight of the computer to see how it feels to carry the box and what the architect would do with the box. This helped the designers decide to come up with different formats for their computer in order to create an optimal computer.
+
+- What kind of prototype are you making for the final project, and why?
+
+I think my prototype is more like example 3 because it's more about setting up the physical scene of the game. We are setting up the most basic version of 3D models for the scene.
+
 Devlog Week 8
 
 - Which of the ports do you like most? What does the book say about it?
