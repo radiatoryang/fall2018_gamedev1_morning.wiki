@@ -40,3 +40,8 @@ The artist, Steamy-Steve, is attempting to make realistic-ish looking maple tree
 1. The port I like the most is the Unicode Perl fix of the Javascript port since it's the only other port that actually looks like a maze and not just a random jumble of slashes. The book says that there are laps at the junctions where the original Commodore 64 version had thin connectors. I find that the lap junctions look far more maze-like. 
 2. Esolang languages are coding languages created to rely on aesthetic rather than functionality that test the limits of code design.
 3. Shakespeare is the most interesting esolang language to me because getting a coding language to mimic The Bard flys very much in the face of "Computers can't make art." Also, since Shakespeare is mostly 14th-century insults and low humor (like poop jokes) I believe it would lead to some of the most hilarious lines of text ever created by a coding language. 
+
+## 11/06/2018
+1. Example 2 is a look and feel prototype. It did not deal in the implementation of its final concept, but more in getting feedback on how the interface worked with the playtesters. 
+2. Example 10 is also a look and feel prototype, as it was meant to just give designers an idea of how the weight actually felt to work with. 
+3. I believe we are making a look and feel prototype for the final project on cloning SuperHot, because it is a clone. We are creating a smaller version of an already out there product, one meant to create the feeling of playing SuperHot as closely as possible. We're not exploring questions about how Superhot works in your life, or it's technical prowess, we are simply recreating how it feels to play. 
