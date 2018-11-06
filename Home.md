@@ -58,7 +58,10 @@ Ren: (fork) https://github.com/kreetin7/GameDevFinal2018 || (original) https://g
 
 Maddy: (original) https://github.com/msutton22/KatamariRecreate
 
-Isiah: (fork) https://github.com/ZayZizzurp/KatamariRecreate || (original) https://github.com/JCela/GameDevFinal2018
+Isiah: (fork) https://github.com/ZayZizzurp/KatamariRecreate || (original) https://github.com/msutton22/KatamariRecreate
+
+
+https://github.com/JCela/GameDevFinal2018
 
 
 
