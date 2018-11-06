@@ -60,13 +60,15 @@ Charlie: (Fork) https://github.com/Chazzmcfreely/GameDevFinal2018 || (Original) 
 
 Maddy: (original) https://github.com/msutton22/KatamariRecreate
 
+Michael: https://github.com/swim2see/KatamariRecreate
+
 Isiah: (fork) https://github.com/ZayZizzurp/KatamariRecreate || (original) https://github.com/msutton22/KatamariRecreate
 
 Jackson: https://github.com/JCela/GameDevFinal2018
 
 Sam: (original) https://github.com/samyoed/MonkeyBall
 
-Brian: (fork) https://github.com/brkim1324/KatamariRecreate.git || https://github.com/msutton22/KatamariRecreate (original)
+Brian: https://github.com/brkim1324/KatamariRecreate.git
 
 Samina: https://github.com/saminatrachier/Overcooked_GameDev
 
