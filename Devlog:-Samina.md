@@ -43,8 +43,6 @@ characters does a great deal to enhance the appearance of the output," which exp
 which uses “<,” “v,” and “^” to direct program flow simply because that just seems like a cool idea. Out of all of the other esolangs this one makes the most sense in my brain and I am not quite sure why. It just jumps out to me even though it would probably be impossible to read, it just seems like a strange kind of morse code.
 
 Week 9:
-what type of prototype is example 2, and why?
-what type of prototype is example 10, and why?
-what kind of prototype are you making for the final project, and why?
+
 Example 2 is a look-and-feel prototype for the developers to be able utilize a 3D workspace for planing, as well as an implementation to test how players would be able to interact with it. Example 10 is an example of a rough
 look and feel prototype. Its role was also explored by seeing how the product would be handled. We are making a look-and-feel as well as an implementation prototype because our goal is to 'clone' Overcooked, which means we must make it look, feel, and play almost exactly like our base-material.
