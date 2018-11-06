@@ -1,4 +1,6 @@
-
+1. Example 1 is a look-feel prototype. It is meant to help users get a sense of how they should and could interact with the prototype so that the developers could make improvements to the form of the program for usability.
+2. I believe example 10 is also a look-feel prototype, but also has some role function. The pizza box is meant to help researchers see how the shape of the object affects the way the user interacts with it. It is more concerned with form following function, rather than just function or implementation.
+3. I think I am creating an implementation prototype. I'm working on the inventory function for the player and containers (pots, bowls). I am not worried about how the objects will animate and how the models will look rightnow. I'm just trying to make sure that the pot will register when a tomato is trying to be added into it and provide the right feedback. 
 Which of the ports do you like most? What does the book say about it?<br>
 
 <br>
