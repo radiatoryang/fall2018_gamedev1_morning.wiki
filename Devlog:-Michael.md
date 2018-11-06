@@ -56,4 +56,13 @@ I would say the ASCII Perl is my favorite port. Why? Because I know that everybo
 “Esoteric languages” are programming languages that prioritize a code’s aesthetic properties as oppose to functionality. They are intended to test the limits of programming language design. 
 My favorite esolanguage is Piet. Most of the esolanguages listed here feel like they’re trying too hard to be funny or quirky, but Piet actually produces nice abstract art, giving it purpose beyond a one-use gag. 
 
+Devlog 11/6
+Example 2 is a look-and-feel prototype. The purpose of a look-and-feel prototype is to gauge whether or not the program is aesthetically satisfying with strong visual feedback.   
+
+Example 10 is also primarily a look-and-feel prototype, with some emphasis on role as well. Students were tasked with creating portable computers for architects to use on the job. They made prototypes in the shape of pizza boxes to see how the architects would hold and use their computers on site, and learned that they should explore beyond standard rectilinear shapes. 
+
+My prototype is most similar to Example 3, as we are, for the most part, recreating a 3D space using very basic 3D models. 
+
+
+
 
