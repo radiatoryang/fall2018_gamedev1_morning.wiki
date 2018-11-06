@@ -1,10 +1,12 @@
 **_Week 9_**
 * **What type of prototype is example 2, and why?**
+Example 2 is a look and feel type prototype, because it primarily explores how it feels to utilize and look at the bounding box tools - whether it's too clunky or too complicated - via the senses, rather than how the prototype fits within the overall project.
 
 * **What type of prototype is example 10, and why?**
+Example 10 is also primarily a look and feel type prototype, because the usage of a weighted pizza box reflects the usability of an object in the hands of the user rather than how they would actually implement certain programs. It's also a little bit of a role type prototype, because it helped designers see how it fits within the context of that specific environment. 
 
 * **What kind of prototype are you making for the final project, and why?**
-
+Since I'm building the game manager, my prototype is mainly implementation, with some role-based elements. The game manager keeps track of scenes, scores, menus, all while displaying relevant information on the UI. It's the "nuts and bolts" within the project, and also helps with usability due to the text elements.
 
 **_Week 8_**
 * **Which of the ports do you like most? What does the book say about it?**
