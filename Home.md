@@ -13,6 +13,7 @@ Class Slack: https://fall2018intermediate1.slack.com
 - [tutorial slides (NYU login required)](https://docs.google.com/presentation/d/1QftsyvJcZOqQ2Gj3yvnNYLYK0187NpRHPtRa43u12Pw/)
  ### HOW TO USE GIT / GITHUB
 - [TELL ME HOW TO GIT tutorial](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-Tell-Me-How-To-Git)
+- [HOW TO GIT AS A GROUP](https://github.com/radiatoryang/fall2018_gamedev1_morning/wiki/TUTORIAL:-How-to-Git-as-a-Group)
  ***
 HOMEWORK GOES BELOW HERE
 ***
