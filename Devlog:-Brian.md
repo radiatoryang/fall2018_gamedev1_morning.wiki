@@ -1,3 +1,11 @@
+Week 10)
+
+Example 2 is a “look-and-feel” prototype for 3D space planning application. It allows the user/player to manipulate the object - rotate, move, slide, and lift. It’s called “look-and-feel” because the design of the prototype is to get feedback from the users quickly as possible as to whether the look and feel of the handle box user interface was promising. 
+
+Example 10 is a pizza-box prototype of an architect’s computer. Its purpose was to test if the user feels comfortable carrying a supposed laptop with a similar weight of a pizza box. The prototype was efficient as it costed almost to nothing to test it out and got good feedbacks from the users that it is awkward to carry and hold portable computers like a pizza box. 
+
+Our prototype process would be similar to a combination of Example 2 and 3. We are gonna first create each part of the game sequentially - the rolling Katamari, physics aspects of Katamari, the main follow camera, pickup camera on bottom left of the screen and such -, then test them out individually, and place them in a single scene in the end. 
+
 Week 8)
 
 My favorite port is Apple II port as it is one of the first ports of 10 PRINT. It’s quite interesting to see how they used codes and characters around to replicate 10 PRINT as much as possible. He says they use the same BASIC statements and keywords, but there are differences. Slash and backlash must be used as the maze walls because PETSCII characters are not available, and the codes are different so more elaborate characters must be used. 
