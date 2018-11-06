@@ -52,3 +52,8 @@ Devlog 08:
 I think I like the Unicode Perl script because the output looks the most faithful to the original 10Print. I feel like while a lot of the others have 45-degree lines going back and forth, the Unicode Perl script, while the lines aren't perfectly 45 degrees, at least the ends of all the lines are connected. 
 There are also these languages called "esoteric" languages that try to test the limits of programming design and people try to make languages that might not even look like programming languages. The main one that the book talks about is PATH which just looks like random dashes and characters all across a 2D plane.
 Chef is probably the most interesting one because it tries to make code look like cooking recipies. "program recipes should not only generate valid output, but be easy to prepare and delicious", and Morgan-Mar notes that an example Hello World program with "101 eggs" and "111 cups oil" would produce "a lot of food for one person."
+
+Devlog 09:
+The 2nd and 10th prototypes were both examples of primarily look and feel prototypes. While they both also had attributes of role prototypes, they were both trying to test out what the end product would "look" and "feel" like. For example 2, It shows a quick and dirty example of the manipulation tools that can be used in the program with no real implementation
+The 10th prototype as well is almost pure look and feel as you can't really do anything on it because it was only a weighted pizza box. 
+The prototype that we are trying to make is trying to incorporate all three categories because of the fact that we are trying to completely clone parts of chosen famous games. It's gotta feel, look, and play the part.
