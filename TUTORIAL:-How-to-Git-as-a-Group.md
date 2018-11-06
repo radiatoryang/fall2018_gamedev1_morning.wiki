@@ -12,7 +12,7 @@ After setup, there are two patterns you have to practice and remember:
 - HOW TO GET THEIR WORK
 - HOW TO SHARE YOUR WORK
 
-## HOW TO GET THEIR WORK:
+## HOW TO GET THEIR WORK: get files from master branch
 summary: merge upstream/master into your local "develop" branch
 1. FETCH: updates your map view inside Sublime Merge
 	- open the sidebar (click the button in top-left)
@@ -27,7 +27,7 @@ summary: merge upstream/master into your local "develop" branch
 	- when you have resolved all conflicts, click "Save" button in upper-right
 4. COMMIT THE MERGE
 
-## HOW TO SHARE YOUR WORK:
+## HOW TO SHARE YOUR WORK: put your files on master branch
 summary: first get everyone's work and resolve merge conflicts... then, push to GitHub and submit a pull request from your fork
 0. TEST YOUR CODE, DO NOT SHARE BROKEN STUFF
 1. FETCH: (see "How To Get Their Work")
