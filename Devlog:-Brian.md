@@ -1,4 +1,4 @@
-Week 10)
+Week 9)
 
 Example 2 is a “look-and-feel” prototype for 3D space planning application. It allows the user/player to manipulate the object - rotate, move, slide, and lift. It’s called “look-and-feel” because the design of the prototype is to get feedback from the users quickly as possible as to whether the look and feel of the handle box user interface was promising. 
 
