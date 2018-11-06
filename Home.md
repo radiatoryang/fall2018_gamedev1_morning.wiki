@@ -55,6 +55,8 @@ link to your github repo and/or your github fork below here (no WebGL required t
 ***
 
 Ren: (fork) https://github.com/kreetin7/GameDevFinal2018 || (original) https://github.com/JCela/GameDevFinal2018
+Charlie: (Fork) https://github.com/Chazzmcfreely/GameDevFinal2018 || (Original) https://github.com/JCela/GameDevFinal2018
+
 
 Maddy: (original) https://github.com/msutton22/KatamariRecreate
 
