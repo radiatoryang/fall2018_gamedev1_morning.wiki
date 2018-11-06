@@ -66,7 +66,7 @@ Jackson: https://github.com/JCela/GameDevFinal2018
 
 Sam: (original) https://github.com/samyoed/MonkeyBall
 
-Brian: https://github.com/brkim1324/KatamariRecreate.git
+Brian: (fork) https://github.com/brkim1324/KatamariRecreate.git || https://github.com/msutton22/KatamariRecreate (original)
 
 Samina: https://github.com/saminatrachier/Overcooked_GameDev
 
