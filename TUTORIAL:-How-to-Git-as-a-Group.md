@@ -29,6 +29,7 @@ summary: merge upstream/master into your local "develop" branch
 
 ## HOW TO SHARE YOUR WORK: put your files on master branch
 summary: first get everyone's work and resolve merge conflicts... then, push to GitHub and submit a pull request from your fork
+
 0. TEST YOUR CODE, DO NOT SHARE BROKEN STUFF
 1. FETCH: (see "How To Get Their Work")
 2. MERGE: (see above)
