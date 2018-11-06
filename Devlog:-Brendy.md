@@ -22,10 +22,17 @@ https://polycount.com/discussion/202339/wip-metroid-brinstar-environment
 They made a pink Brinstar Room from Super Metroid.  It looks like it could be used in a 3d game, so it’s somewhat blocky to allow for running.  What stood out to me was how simple and blocky it looked at the beginning.  To the point where you could barely tell what it was.  I suppose that’s a result of following sketches instead of creating the object on the fly like I’ve been doing.  It makes it easier to break the model down into simple chunks, that can then become complex.
 	They got a bit of feedback.  The two that I found most interesting, and possibly the most important, at least in shaping the direction, was one comment that said “it looks gross to stand on”, and another that said the floor tiles created a repetitive visible pattern.  The former focused on the emotional response that one got, and showed that it conveyed something relatable somehow.  However, they didn’t really elaborate.  The Latter I think was really important, because when the creator posted an update afterward, it looked much more organic all of the sudden.
 
-Week 7: 
+Week 8: 
 The Perl ports really fascinate me.  I really like the way the Unicode Perl port looks.  But the ASCII Perl port fascinates me on a technical
 level, because it has characters that are different lengths, so this makes the maze structure fall apart.
 
 Esolang, is short for "Esoteric programming language". From what I understand, it is a programming joke, often pushing programs to its limits to prove a point.
 
 Honestly, the first one that I saw, Arnoldc, (based on Arnold Schwarzenegger one liners), is my favorite.  It got me to laugh.  I looked it up on google, and found a bunch of other lines.  My favorite, is the phrase for RETURN.  "I'LL BE BACK".
+
+Week 9:
+
+Example 2 was a look-and-feel prototype.  It shrunk the scope of the program down to only one chair, and it was even a set of predrawn images, rather than full 3d.  However, the interface and look of the program, would be similar to the final product, if the prototype tests went well.
+Example 10 I think is also a look and feel prototype, but a hardware equivalent instead of software.  They were testing how people would physically handle the box.  A box isn’t answering questions about what the hardware could do for someone (unless you’re Spongebob and have “IMAGINATION”).  And no technical questions are being answered so it’s not “implementation”.
+Our project is a look-and-feel prototype.  We are trying to recreate Super Monkey Ball in a way where you could glance at our project for a second, and a casual fan wouldn’t notice the difference.  There’s nothing else we’d be trying to answer, so it wouldn’t be “implementation” or “role”.
+
