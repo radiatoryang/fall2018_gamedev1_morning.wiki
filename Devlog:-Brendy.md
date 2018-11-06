@@ -34,7 +34,7 @@ Week 9:
 
 Example 2 was a look-and-feel prototype.  It shrunk the scope of the program down to only one chair, and it was even a set of predrawn images, rather than full 3d.  However, the interface and look of the program, would be similar to the final product, if the prototype tests went well.
 
-Example 10 I think is also a look and feel prototype, but a hardware equivalent instead of software.  They were testing how people would physically handle the box.  A box isn’t answering questions about what the hardware could do for someone (unless you’re Spongebob and have “IMAGINATION”).  And no technical questions are being answered so it’s not “implementation”.
+Example 10 I think is also a look and feel prototype, but a hardware equivalent instead of software.  They were testing how people would physically handle the box.  A box isn’t answering questions about what the hardware could do for someone (unless you’re Spongebob and have “IMAGINATION”), so it isn't "role".  And no technical questions are being answered so it’s not “implementation”.
 
 Our project is a look-and-feel prototype.  We are trying to recreate Super Monkey Ball in a way where you could glance at our project for a second, and a casual fan wouldn’t notice the difference.  There’s nothing else we’d be trying to answer, so it wouldn’t be “implementation” or “role”.
 
