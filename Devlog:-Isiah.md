@@ -72,3 +72,11 @@
 
 * In this list of esolangs, which is your favorite / which is most interesting to you? Why?
     * The most interesting esolang to me is Piet. It intrigues me because the description of its source code sounds very interesting. Also, the idea of code that resembles art is very cool because the input of an "artwork" (the code) to create more art is awesome.
+
+**DEVLOG 09**
+* what type of prototype is example 2, and why?
+     * Example 2 is a look-and-feel prototype. These prototypes are used to receive quick feedback from users regarding how a product looks and feels when being used. This type of prototype can be a good test for how users interact with your product and see if they enjoy using it.
+* what type of prototype is example 10, and why?
+     * Prototype 10 is also an example of a look and feel prototype. This is because the box was used to test how an architects computer could look and feel during everyday use on the job.
+* what kind of prototype are you making for the final project, and why?
+     * I believe that my team and I are making an implementation prototype for our final project. This is because a lot of 3D graphics are being implemented in order to replicate the first level of Katamari Damacy. Lots of 3D assets are going to be needed in order for our final project to be successful.
