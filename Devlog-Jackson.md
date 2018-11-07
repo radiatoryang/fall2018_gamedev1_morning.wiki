@@ -43,3 +43,4 @@ I like the Perl port because I think it looks the best. I appreciate the methods
 
 # Week 9
 
+Example #2 is a look and feel prototype.  Its in order to get a feel for the game early on and be able to make decisions visually or aesthetically for the game.  Example 10 also looks like a look and feel prototype, but it was used to test how people would hold and use a laptop. Students used this to gather information and even considered "designing the computer to feel more like a soft shoulder bag".  I feel like our final project is also look and feel as well as we are taking a game that already exists and recreating it purely based on our perception of the game and what we see in it.  We can't see the variables or code, we have to depend solely on look and feel.
