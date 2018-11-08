@@ -39,6 +39,25 @@ HOMEWORK GOES BELOW HERE
 
 ***
 ***
+
+## WEEK 10 homework, due Nov 13
+
+### start merging your prototypes and have a very basic prototype ready to playtest on Tuesday
+- focus on core player movement and actions
+- it's OK if it's buggy and broken, test it anyway
+
+### devlog 10: reflect on your project, ~100 words
+- other than the giant Git mess this week, how else are you feeling?
+- what are you working on this week? is there anything you don't know how to do?
+
+***
+each group: please link to your NEW GitHub repo below! 
+***
+
+
+
+
+***
 	
 ## week 09 homework, due Nov 6
 
