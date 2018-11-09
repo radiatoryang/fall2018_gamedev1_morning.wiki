@@ -12,3 +12,11 @@ Out of all the ports of the Commodore 64's signature function 10PRINT, my favori
 
 Esolangs, or Esoteric Languages, are "weird" programming languages that programmers invent and use to break away from more traditional languages and experiment with unique syntax, format, and commands. Of the Esolangs that I have seen so far, my favorite is probably RockStar. The lyrical structure of the code looks fun to work with, and the artistic potential of the language makes one consider the possibilities that can be accomplished with the language.
 
+# Devlog 9
+
+Example 2 is a look and feel prototype, intended to showcase how the interface would appear to any potential users. As look and feel prototypes are meant to convey the idea of a product is going to look, this is a clear example one, given the heavy focus on visual integration.
+
+Example 10 appears to also be a look and feel prototype, as its main purpose was to test the laptop's appearance and weight in the hands of architects, in order to figure out an ideal structural design for the Laptop.
+
+For our final project, we would ideally be creating an integrated prototype, as it would be the intersection of role, look and feel, and implementation. Ideally we are going to be making a prototype that captures how the game works from an internal mechanics standpoint, how it looks and plays, and the idea being conveyed to the player, therefore being an implementation prototype.
+ 
