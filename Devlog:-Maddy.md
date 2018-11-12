@@ -1,3 +1,13 @@
+Devlog Week 10
+
+- Other than the giant Git mess this week, how else are you feeling?
+
+I feel pretty good about this project. I think we know what needs to get done and I don't think any of my group members have come up with any issues so far. I'm a little worried about merging our materials as we get further along in the project, but as long as we communicate with each other I think it should be okay.
+
+- What are you working on this week? is there anything you don't know how to do?
+
+I've been working on the Katamari ball this week. I've been mainly trying to get the ball to roll around and pick up objects like the ball in the game does. I think it's been going pretty well. I'm just trying to get the feel right.
+
 Devlog Week 9
 
 - What type of prototype is example 2, and why?
