@@ -46,3 +46,7 @@ Week 9:
 
 Example 2 is a look-and-feel prototype for the developers to be able utilize a 3D workspace for planing, as well as an implementation to test how players would be able to interact with it. Example 10 is an example of a rough
 look and feel prototype. Its role was also explored by seeing how the product would be handled. We are making a look-and-feel as well as an implementation prototype because our goal is to 'clone' Overcooked, which means we must make it look, feel, and play almost exactly like our base-material.
+
+Week 10:
+
+I am in charge of creating the main models for our game, this week I have done the main player models. They look pretty good right now but I am having issues finishing p2 because the hair is mystery to me. This week I will continue modeling the assets for our game and will try my hand at rigging. If I am unable to do this, then I will help out my group elsewhere. 
