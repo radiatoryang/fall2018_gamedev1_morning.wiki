@@ -1,3 +1,10 @@
+
+other than the giant Git mess this week, how else are you feeling?<br>
+I feel pretty good about this project. I am working on the inventory system and it is a lot easier to manage because there is no physics involved. Before I started, Robert said that the inventory system was going to be difficult to manage, but it is turning out a lot easier than I anticipated. Granted, my current version is very simple and mostly involves adding numbers to arrays and setting parents for object transforms. I will add more complex checks as I work to give it more functionality. I'm fairly confident about implementing this system, so I am very happy with my progress.
+
+what are you working on this week? is there anything you don't know how to do?<br>
+This week I am continuing the inventory system and implementing the pot specific UI system if I have the time. I'm not entirely sure about how I should do the UI because it needs to follow the pot object and maintain a 2D perspective, but Kevin and Samina said they know how to do it, so I know I can ask them for help if needed. I will also be modelling the pots, plates and other kitchen utensils for the game. It should also be pretty straightforward because the items are just modified primitive shapes.
+<br>
 1. Example 1 is a look-feel prototype. It is meant to help users get a sense of how they should and could interact with the prototype so that the developers could make improvements to the form of the program for usability.
 2. I believe example 10 is also a look-feel prototype, but also has some role function. The pizza box is meant to help researchers see how the shape of the object affects the way the user interacts with it. It is more concerned with form following function, rather than just function or implementation.
 3. I think I am creating an implementation prototype. I'm working on the inventory function for the player and containers (pots, bowls). I am not worried about how the objects will animate and how the models will look rightnow. I'm just trying to make sure that the pot will register when a tomato is trying to be added into it and provide the right feedback. 
