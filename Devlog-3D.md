@@ -20,7 +20,7 @@ Example 10 appears to also be a look and feel prototype, as its main purpose was
 
 For our final project, we would ideally be creating an integrated prototype, as it would be the intersection of role, look and feel, and implementation. Ideally we are going to be making a prototype that captures how the game works from an internal mechanics standpoint, how it looks and plays, and the idea being conveyed to the player, therefore being an implementation prototype.
 
-#Devlog 10
+# Devlog 10
 
 Currently, it is a little difficult to gather my thoughts outside the github incident, considering it is somewhat still a problem. That being said however, I am definitely getting the hang of what is required for this project and what needs to get done. I have been working on fixing the obvious technical issue alongside actually working on the task I am meant to complete for the project, which is working on the game timer ui mechanic, which I have completed. This week I will continue to work on ui, this time for the score keeper, and the recipe timer.
  
