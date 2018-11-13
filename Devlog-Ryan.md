@@ -30,3 +30,7 @@ Personally I like the Uniport Perl one the best. It’s the only one that looks 
 DEVLOG 9:
 
 Example 2 shows a prototype made to test the user interface. Creating it helped see if the interface was easily understandable and usable by the intended audience. In example 10, a pizza box was given to architects to use as a prototype laptop. It was used because the box was a comparable size and weight to the computer and the people testing wanted to see how the architect would interact with it as they went about their day. At least for my part of the project, I made a basic recreation of the room for the level we’re doing in Super Hot. I made it to see how the generic lightbox would interact and to make sure I knew where all the basic pieces go before trying to make something more detailed.
+
+DEVLOG 10:
+
+Well I’m dying but that’s just because I’ve been really really sick. Honestly, I wish I could do more but I feel like if I tried I would legit destroy everything. Despite all of that though, the game seems to be coming a long pretty nice. This week I made models and basic prototypes for Sean to use in his scripts. Essentially that was a gun and a hand holding a gun. I don’t know how to do a lot of things, including the things I’m supposed to be doing. But, there are tutorials online so at least I can learn.
