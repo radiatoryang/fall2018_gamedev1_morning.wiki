@@ -1,3 +1,9 @@
+**_Week 10_**
+* **Other than the giant Git mess this week, how else are you feeling?**
+I'm feeling sort of tired, and sort of confused on how to merge all the different version of the project together into one/multiple scenes. I'm also feeling a little bit overwhelmed with how much work is ahead, and how quickly the month is passing by.
+* **What are you working on this week? Is there anything you don't know how to do?**
+I would like to start working on UI and 3D modeling assets and animation. I don't know how to import 3D animations into Unity, or how to hook it up to specific game objects and if statements. I also don't know how to animated custom UI images, although I do know how to make them.
+
 **_Week 9_**
 * **What type of prototype is example 2, and why?**
 Example 2 is a look and feel type prototype, because it primarily explores how it feels to utilize and look at the bounding box tools - whether it's too clunky or too complicated - via the senses, rather than how the prototype fits within the overall project.
