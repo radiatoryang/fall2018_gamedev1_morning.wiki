@@ -47,3 +47,4 @@ I’ve also added the cameras swirl that happens when the level starts, so you c
 I don’t know if we know how to make models transparent in Unity (or maya), which will be necessary in order for the monkey model to be seen inside.  I’d imagine it wouldn’t be too difficult.
 
 I’ve hit a real real bad road block because my computer resolution got changed, and that’s made all my program’s shrink, and I can’t figure out how to fix it.  It’s basically rendered every program unusable.
+[EDIT: It's been fixed now]
