@@ -55,6 +55,7 @@ each group: please link to your NEW GitHub repo below!
 ***
 
 Maddy, Michael, Brian, and Isiah: https://github.com/ZayZizzurp/KatamariClone
+
 Ren, Ryan, Sean, Jackson, Charlie: https://github.com/kreetin7/SuperHotClone2018
 
 
