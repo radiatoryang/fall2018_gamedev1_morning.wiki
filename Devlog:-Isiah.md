@@ -80,3 +80,9 @@
      * Prototype 10 is also an example of a look and feel prototype. This is because the box was used to test how an architects computer could look and feel during everyday use on the job.
 * what kind of prototype are you making for the final project, and why?
      * I believe that my team and I are making an implementation prototype for our final project. This is because a lot of 3D graphics are being implemented in order to replicate the first level of Katamari Damacy. Lots of 3D assets are going to be needed in order for our final project to be successful.
+
+**DEVLOG 10**
+* other than the giant Git mess this week, how else are you feeling?
+     * Besides the git mess that went down, I am feeling pretty good this week. I feel like my group has been making good progress in terms of building our Katamari clone. Everyone has a clear idea of what to do, and from what I have heard from my team, we all are making good strides.
+* what are you working on this week? is there anything you don't know how to do?
+     * this week I have been working on 3D models to add to the test level, as well as placing the player and rollable items in the level.
