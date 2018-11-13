@@ -38,3 +38,12 @@ Example 10 I think is also a look and feel prototype, but a hardware equivalent 
 
 Our project is a look-and-feel prototype.  We are trying to recreate Super Monkey Ball in a way where you could glance at our project for a second, and a casual fan wouldn’t notice the difference.  There’s nothing else we’d be trying to answer, so it wouldn’t be “implementation” or “role”.
 
+Week 10:
+
+I’ve been working on a model for the character.  It’s very very basic right now, and I haven’t spent too much time on it yet.
+
+I’ve also added the cameras swirl that happens when the level starts, so you can see the map before the timer starts counting down.
+
+I don’t know if we know how to make models transparent in Unity (or maya), which will be necessary in order for the monkey model to be seen inside.  I’d imagine it wouldn’t be too difficult.
+
+I’ve hit a real real bad road block because my computer resolution got changed, and that’s made all my program’s shrink, and I can’t figure out how to fix it.  It’s basically rendered every program unusable.
