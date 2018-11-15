@@ -19,6 +19,10 @@ HOMEWORK GOES BELOW HERE
 ***
 
 ## FINAL PROJECT: clone part of a famous 3D game
+- Every group member must code/implement 1+ “systems”, 1+ Maya models, and write 1 page of technical documentation.
+- Final deliverable: a completed presskit​ (text description, screenshots, video, itch webpage) + technical documentation.
+
+<!--
 - I really do mean: CLONE. Copy *everything* as exactly as you can. The "perfect" project will be totally indistinguishable from the original game.
 - **You cannot use any asset ripped from the game.** You must paint every texture, model every object, record every song, etc.
 - **You obviously cannot clone the entire game.** Part of this project is about scoping and planning. How much will you clone? What makes sense to do? 
@@ -36,6 +40,30 @@ HOMEWORK GOES BELOW HERE
 	- Superhot (non-VR) (Steam)
 	- Overcooked (Steam) (2 player)
 	- other (you can try to pitch me on something, but I will deny 99% of requests)
+-->
+
+***
+***
+
+## WEEK 11/12 homework, due Nov 27 (Tuesday after Thanksgiving week)
+
+### Nov 20 (Tuesday): optional extra credit attendance... Nov 22 (Thursday): NO CLASS, Thanksgiving holiday
+
+### be ready to playtest after Thanksgiving (Nov 27)
+- you should REALLY have your core figured out by now
+- submit at least one pull request next week, between Nov 19 and Nov 23, and continue working on your project
+
+### devlog 11: project check-in
+- how did code review go? discuss one change that is happening as a result
+- talk about one thing you are doing well
+- talk about one thing you need to improve; how are you going to improve at it?
+
+***
+link to the pull request you made between Nov 19 and Nov 23
+***
+
+
+
 
 ***
 ***
