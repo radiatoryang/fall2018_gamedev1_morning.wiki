@@ -54,7 +54,7 @@ HOMEWORK GOES BELOW HERE
 - submit at least one pull request next week, between Nov 19 and Nov 23, and continue working on your project
 
 ### devlog 11: project check-in
-- how did code review go? discuss one change that is happening as a result
+- how did code review go? did you learn / realize anything about any part of your project, or workflow?
 - talk about one thing you are doing well
 - talk about one thing you need to improve; how are you going to improve at it?
 
