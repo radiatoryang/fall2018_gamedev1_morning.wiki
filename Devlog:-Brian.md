@@ -20,12 +20,6 @@ Example 10 is a pizza-box prototype of an architect’s computer. Its purpose wa
 
 Our prototype process would be similar to a combination of Example 2 and 3. We are gonna first create each part of the game sequentially - the rolling Katamari, physics aspects of Katamari, the main follow camera, pickup camera on bottom left of the screen and such -, then test them out individually, and place them in a single scene in the end. 
 
-Week 10) Devlog
-	
-	I think each of the group members have good amount of work at the moment. Maddy is taking care of Katamari moment, Isiah is doing level design - placing objects on to our scene -, and Michael is working on UI. Everybody seems to be “in” to their work, so I think our project will turn out well. I’m working on Player Camera mostly, but I’m also working on 3D Modeling for some of the collectables in game. I’m also coding enemy AIs in the game. 
-	For the difficulties, 3D modeling could be a hassle in the future as I think it is important to get the proportions and details right. Player Camera seems like it could be somewhat difficult too as I’m not sure how to create dynamic camera movement that automatically adjusts to the environment. 
-
-
 
 Week 8)
 
