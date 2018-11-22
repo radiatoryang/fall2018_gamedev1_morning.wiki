@@ -1,3 +1,14 @@
+Week 11) Devlog
+
+	We weren’t able to do code review with you as we had some of out group members missing. But we gathered as a group and went over on our current development progress, and shared our codes somewhat so that each of us can see how one thought of a coding process.
+	I think my 3D modeling is going somewhat well. I think some of my collectables are quite comparable to the original models in terms of the proportions and shapes. I think my Katamari Camera is going somewhat great as well. I’ve looked at some examples online, and been translating to my code. 
+	I actually want to do more in our group in terms of creating gameplays but all our group members are too. I’ve asked them if there’s anything I can help - share their loads of work to me - but it seems they don’t need my help at the moment. Few occasions popped up when some of the group members cannot figure out coding, so I reached out to help. As for my part, I’m just focusing on Camera work to replicate the original Katamari as much as possible. It seems that there’s a lot to code just for Camera alone. 
+
+Week 10) Devlog
+	
+	I think each of the group members have good amount of work at the moment. Maddy is taking care of Katamari moment, Isiah is doing level design - placing objects on to our scene -, and Michael is working on UI. Everybody seems to be “in” to their work, so I think our project will turn out well. I’m working on Player Camera mostly, but I’m also working on 3D Modeling for some of the collectables in game. I’m also coding enemy AIs in the game. 
+	For the difficulties, 3D modeling could be a hassle in the future as I think it is important to get the proportions and details right. Player Camera seems like it could be somewhat difficult too as I’m not sure how to create dynamic camera movement that automatically adjusts to the environment. 
+
 Week 9)
 
 Example 2 is a “look-and-feel” prototype for 3D space planning application. It allows the user/player to manipulate the object - rotate, move, slide, and lift. It’s called “look-and-feel” because the design of the prototype is to get feedback from the users quickly as possible as to whether the look and feel of the handle box user interface was promising. 
@@ -5,6 +16,13 @@ Example 2 is a “look-and-feel” prototype for 3D space planning application. 
 Example 10 is a pizza-box prototype of an architect’s computer. Its purpose was to test if the user feels comfortable carrying a supposed laptop with a similar weight of a pizza box. The prototype was efficient as it costed almost to nothing to test it out and got good feedbacks from the users that it is awkward to carry and hold portable computers like a pizza box. 
 
 Our prototype process would be similar to a combination of Example 2 and 3. We are gonna first create each part of the game sequentially - the rolling Katamari, physics aspects of Katamari, the main follow camera, pickup camera on bottom left of the screen and such -, then test them out individually, and place them in a single scene in the end. 
+
+Week 10) Devlog
+	
+	I think each of the group members have good amount of work at the moment. Maddy is taking care of Katamari moment, Isiah is doing level design - placing objects on to our scene -, and Michael is working on UI. Everybody seems to be “in” to their work, so I think our project will turn out well. I’m working on Player Camera mostly, but I’m also working on 3D Modeling for some of the collectables in game. I’m also coding enemy AIs in the game. 
+	For the difficulties, 3D modeling could be a hassle in the future as I think it is important to get the proportions and details right. Player Camera seems like it could be somewhat difficult too as I’m not sure how to create dynamic camera movement that automatically adjusts to the environment. 
+
+
 
 Week 8)
 
@@ -78,4 +96,3 @@ The difference between Painter’s Algorithm and Z-Buffer is that each uses a di
 The surface normal in Vector 3 of my keyboard would be something like (0f,1f,0f). It’s perpendicular and flat on my desk. 
 
 Z-Buffer made so much sense in understanding the flickering effects in certain games. Many people called them as “bugs” or “glitches” when they encountered them. I thought there were some glitches too at first, but because I encountered them numerous times, I always thought there must be reason behind it - there must be a solid reason why developers can’t really do anything with it. Some game examples were like “Call of Duty Modern Warfare” - it has great balance between great visual fidelity and high framerate yet I often found those flicking effects. Now, I know it was because they were using Z-Buffer algorithm for graphical calculations.
-
