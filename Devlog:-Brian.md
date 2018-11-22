@@ -1,13 +1,16 @@
 Week 11) Devlog
 
-	We weren’t able to do code review with you as we had some of out group members missing. But we gathered as a group and went over on our current development progress, and shared our codes somewhat so that each of us can see how one thought of a coding process.
-	I think my 3D modeling is going somewhat well. I think some of my collectables are quite comparable to the original models in terms of the proportions and shapes. I think my Katamari Camera is going somewhat great as well. I’ve looked at some examples online, and been translating to my code. 
-	I actually want to do more in our group in terms of creating gameplays but all our group members are too. I’ve asked them if there’s anything I can help - share their loads of work to me - but it seems they don’t need my help at the moment. Few occasions popped up when some of the group members cannot figure out coding, so I reached out to help. As for my part, I’m just focusing on Camera work to replicate the original Katamari as much as possible. It seems that there’s a lot to code just for Camera alone. 
+We weren’t able to do code review with you as we had some of out group members missing. But we gathered as a group and went over on our current development progress, and shared our codes somewhat so that each of us can see how one thought of a coding process.
+
+I think my 3D modeling is going somewhat well. I think some of my collectables are quite comparable to the original models in terms of the proportions and shapes. I think my Katamari Camera is going somewhat great as well. I’ve looked at some examples online, and been translating to my code. 
+
+I actually want to do more in our group in terms of creating gameplays but all our group members are too. I’ve asked them if there’s anything I can help - share their loads of work to me - but it seems they don’t need my help at the moment. Few occasions popped up when some of the group members cannot figure out coding, so I reached out to help. As for my part, I’m just focusing on Camera work to replicate the original Katamari as much as possible. It seems that there’s a lot to code just for Camera alone. 
 
 Week 10) Devlog
 	
-	I think each of the group members have good amount of work at the moment. Maddy is taking care of Katamari moment, Isiah is doing level design - placing objects on to our scene -, and Michael is working on UI. Everybody seems to be “in” to their work, so I think our project will turn out well. I’m working on Player Camera mostly, but I’m also working on 3D Modeling for some of the collectables in game. I’m also coding enemy AIs in the game. 
-	For the difficulties, 3D modeling could be a hassle in the future as I think it is important to get the proportions and details right. Player Camera seems like it could be somewhat difficult too as I’m not sure how to create dynamic camera movement that automatically adjusts to the environment. 
+I think each of the group members have good amount of work at the moment. Maddy is taking care of Katamari moment, Isiah is doing level design - placing objects on to our scene -, and Michael is working on UI. Everybody seems to be “in” to their work, so I think our project will turn out well. I’m working on Player Camera mostly, but I’m also working on 3D Modeling for some of the collectables in game. I’m also coding enemy AIs in the game. 
+
+For the difficulties, 3D modeling could be a hassle in the future as I think it is important to get the proportions and details right. Player Camera seems like it could be somewhat difficult too as I’m not sure how to create dynamic camera movement that automatically adjusts to the environment. 
 
 Week 9)
 
