@@ -4,11 +4,11 @@ Devlog Week 11
 
 We didn't have our code review this week! But through talking with my team, we realized that we need to look closer at the pull requests before we accept them. Sometimes accepting the requests, even if they look okay, will still mess up our project.
 
--Talk about one thing you are doing well
+- Talk about one thing you are doing well
 
 I think I'm doing a good job at chugging along with my part of the project. I try hard to update my group members on my progress while also committing a lot and merging as much as possible.
 
--Talk about one thing you need to improve; how are you going to improve at it?
+- Talk about one thing you need to improve; how are you going to improve at it?
 
 I think I need to get better at merging everyone's work with mine. We always seem to have a bit of trouble when we try to put everything together, so we're still at the point in our work where everyone is working on separate things because we can't put things together. I think we need to be more cautious of merging in the future and/or focus on having one person work on one prototype for the whole group while the rest work on smaller tasks in their own files.
 
