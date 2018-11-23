@@ -63,6 +63,7 @@ link to the pull request you made between Nov 19 and Nov 23
 
 - Isiah's Pull Request: https://github.com/ZayZizzurp/KatamariClone/pull/13
 - Maddy's Pull Request: https://github.com/ZayZizzurp/KatamariClone/pull/14
+- Ren's Pull Request: https://github.com/kreetin7/SuperHotClone2018/pull/12
 ***
 
 
