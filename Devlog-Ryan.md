@@ -34,3 +34,7 @@ Example 2 shows a prototype made to test the user interface. Creating it helped 
 DEVLOG 10:
 
 Well I’m dying but that’s just because I’ve been really really sick. Honestly, I wish I could do more but I feel like if I tried I would legit destroy everything. Despite all of that though, the game seems to be coming a long pretty nice. This week I made models and basic prototypes for Sean to use in his scripts. Essentially that was a gun and a hand holding a gun. I don’t know how to do a lot of things, including the things I’m supposed to be doing. But, there are tutorials online so at least I can learn.
+
+DEVLOG 11:
+
+I guess I realized I couldn’t just do the art for something in a project like this. I was surprised at how well my code worked and how it didn’t have any errors really. I raycasted the NPCs to shoot at the player and when it blended with the other codes seamlessly I was weirdly proud of myself. I’m not a very good coder and I’m usually scared to code in group projects because I always assume it’s going to mess up the game but this time it worked. I need to make the models better. Most of it looks nice, but the hands are hard to put together and coding animation for them will be hard to say the least, but I can probably do it.
