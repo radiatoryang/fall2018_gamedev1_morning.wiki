@@ -1,3 +1,13 @@
+Week 12) Devlog
+
+I don’t think we had time to have code review last week. But we talked as a group, and I think for what we’ve been doing, they have been going well. I think we are still having some problems merging each of our work to “one” as we’ve been having conflicts a lot recently. 
+
+I think my Camera code has been somewhat going well. I like doing 3D modeling. It’s challenging but enjoyable to replicate the original models. 
+
+My Camera code needs some work though. It’s not easy to get the right “feel” of it. It’s actually difficult to replicate the original without original game always in hand. I can’t always go to the game library and Sony has recently blocked all the PS emulators – not that it’s wrong -  so it’s been difficult to see if I’m doing it “right.” 
+
+
+
 Week 11) Devlog
 
 We weren’t able to do code review with you as we had some of out group members missing. But we gathered as a group and went over on our current development progress, and shared our codes somewhat so that each of us can see how one thought of a coding process.
