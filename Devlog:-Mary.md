@@ -1,3 +1,10 @@
+how did code review go? did you learn / realize anything about any part of your project, or workflow?
+I didn't get a chance to code review. I did realize that what works on my computer may not necessarily work on my teammates computers.
+talk about one thing you are doing well
+I continue to do surprisingly well in coding (relative to how I usually code). I think it is much easier for me to focus and think logically and linearly when I only have to focus on one aspect of the game. However, it also makes it much harder to take into account everything else that everyone is doing to the game that could mess with my weird system.
+
+talk about one thing you need to improve; how are you going to improve at it?
+I definitely need to improve on simplifying my code, although I'm not sure how I would do it. Right now, the inventroy system is a series of checks between objects, but I'm not good at optimizing and often leave in multiple failsafes because I feel like I'm bound to mess up somewhere. I shoould ask robert what to do.
 
 other than the giant Git mess this week, how else are you feeling?<br>
 I feel pretty good about this project. I am working on the inventory system and it is a lot easier to manage because there is no physics involved. Before I started, Robert said that the inventory system was going to be difficult to manage, but it is turning out a lot easier than I anticipated. Granted, my current version is very simple and mostly involves adding numbers to arrays and setting parents for object transforms. I will add more complex checks as I work to give it more functionality. I'm fairly confident about implementing this system, so I am very happy with my progress.
