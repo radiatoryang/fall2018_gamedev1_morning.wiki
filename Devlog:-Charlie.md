@@ -1,4 +1,8 @@
 chips
+Devlog 11:
+I would say that Code Review was really helpful for our group, mainly in preventing issues down the road involving the types of physics we were using, it also helped our group get on the right track. For me personally it helped make my bullet code more clear and focused, for example, I was being stupid and I was using a particle effect to act as a bullet, which literally made no sense, but that has since changed. I think I'm doing well at keeping a keen eye on how our game looks vs the real game and making sure that my bullets are in good shape! I think I need to improve my confidence working with a repository in groups because I never feel confident when I am doing anything. The best way to improve in that field is just to keep doing it I suppose, there really isn't any other way.
+
+
 
 Devlog 06:
 
