@@ -50,3 +50,7 @@ look and feel prototype. Its role was also explored by seeing how the product wo
 Week 10:
 
 I am in charge of creating the main models for our game, this week I have done the main player models. They look pretty good right now but I am having issues finishing p2 because the hair is mystery to me. This week I will continue modeling the assets for our game and will try my hand at rigging. If I am unable to do this, then I will help out my group elsewhere. 
+
+Week 11:
+
+The code review over the break went pretty well, but after communication with the rest of my group, I have come to the conclusion that all of us still do not understand how to use sourcetree, so that is something we need to improve on. For a personal checkup, I think I am getting all of my work done that is assigned to me by my group, but I still feel like I am not doing enough when compared to Kevin and Mary. For the rest of the project I will try to take on more of a workload.
