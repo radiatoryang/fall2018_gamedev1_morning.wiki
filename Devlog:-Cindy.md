@@ -1,3 +1,11 @@
+**_Week 11_**
+* **How did code review go? Did you learn/realize anything about any part of your project, or workflow?**
+I realized that while my group has a very strong start, we really need to start merging together our scenes - there are a lot of major changes that need to be updated across everyone's versions.
+* **Talk about one thing you are doing well.**
+Other than some really stupid mistakes, I'm surprised how easy it was to emulate and hook up all the necessary UI and game manager elements. Part of it may come from having to do that over and over again in different classes, but either way the menus and text are all working as intended.
+* **Talk about one thing you need to improve; how are you going to improve at it?**
+I still need to improve the UI graphics - while everything works the way I want it to, all the text is placeholder and need to be replaced with images or fonts much closer to the actual Monkey Ball font. I also need to improve the life and score system so that they reset if you leave the game.
+
 **_Week 10_**
 * **Other than the giant Git mess this week, how else are you feeling?**
 I'm feeling sort of tired, and sort of confused on how to merge all the different version of the project together into one/multiple scenes. I'm also feeling a little bit overwhelmed with how much work is ahead, and how quickly the month is passing by.
