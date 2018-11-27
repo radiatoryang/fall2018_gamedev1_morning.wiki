@@ -48,3 +48,7 @@ Example #2 is a look and feel prototype.  Its in order to get a feel for the gam
 # Week 10
 
 My group is working on a SuperHot clone for our final project. We chose the simplest level we could(Two AI Standing at the end of a hallway) in order to try to get the closest copy.  I am feeling particularly stressed as I've had to miss class do to a family emergency back home, but I have made huge progress in the player movement and event system.  I feel that the movement is now very close to the original game, and I am working on creating a basically functional level so we can begin adding assets on.  
+
+# Week 11
+
+Currently in my project I just finished the basic skeleton for the event system in the game.  After a few merge conflicts I have to fix I will begin helping Ryan with the A.I. or begin working further on the event system.  One thing I feel I am doing well is keeping my code as concise as I can and not spaghetti.  One thing I could definitely improve is my commenting.  I tried hard to comment on my code, but i need to be better
