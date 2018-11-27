@@ -48,3 +48,10 @@ I don’t know if we know how to make models transparent in Unity (or maya), whi
 
 I’ve hit a real real bad road block because my computer resolution got changed, and that’s made all my program’s shrink, and I can’t figure out how to fix it.  It’s basically rendered every program unusable.
 [EDIT: It's been fixed now]
+
+Week 11:  
+I feel like to some degree, I've realized I'm also as confused as my other group members as to what I should be doing.  I suppose that is part of the "fun" of working on a Dev team.  I feel like I'm still having the issue of jumping to things that aren't as important first, and I really can't tell if it's a matter of prioritizing issues, or something else.
+
+I feel like Maya models are going fine, but I'm really not sure what "systems" I should be implementing in the project.  I asked the group in class, and it seemed like every major system was covered, but I just know fundamentally, that can't be correct, as there has to be SOMETHING someone isn't programming that I can add.
+
+I've let my film class, and then subsequently, a head injury and breaking my foot distract me a bit from this class, and I REALLY need to snap back into it, as I feel I'm kinda drifting off, and can't afford to get lost at this point.
