@@ -61,7 +61,25 @@ Example 2 is a look-and-feel prototype. The purpose of a look-and-feel prototype
 
 Example 10 is also primarily a look-and-feel prototype, with some emphasis on role as well. Students were tasked with creating portable computers for architects to use on the job. They made prototypes in the shape of pizza boxes to see how the architects would hold and use their computers on site, and learned that they should explore beyond standard rectilinear shapes. 
 
-My prototype is most similar to Example 3, as we are, for the most part, recreating a 3D space using very basic 3D models. 
+My prototype is most similar to Example 3, as we are, for the most part, recreating a 3D space using very basic 3D models.
+
+
+
+Devlog 11/13 -- **Crap, I forgot to post this two weeks ago**
+My task for this project is to handle the UI for the game. It’s consists of four elements: The timer, katamari size display, player animations, and a display that shows the last object picked up. 
+I’ve already completed the functionality for the last-object-picked display, and I doubt the timer will cause me any real trouble, but I am concerned about the character animations and katamari size display. 
+I have no experience with animation, let alone with 3D models, but hopefully that will be more time consuming than conceptually difficult.
+I have no clue how I’ll create the katamari size display. My only idea is to add the diameter of each collected object to the size display, but that wouldn’t be an accurate measure of the katamari’s diameter—it would just be the collective sum of each collected object’s diameter. I don’t know where to begin, so I expect a good amount of research is ahead of me. 
+
+
+Devlog 11/27
+I unfortunately missed the code review, so I can’t really comment on that. 
+Coding is frustrating in that the few simple finished lines of code oftentim
+es don’t demonstrate all of the effort put into finding those few lines. I experimented a while before learning Bounds existed, and even after that, it took a few hours to get it functional for our game. In that respect, I’m doing well in that I managed to produce functional code in spite of being a woefully inexperienced code. It probably still needs tweaking, but I’ll deal with those problems as they arise.
+As to what I’m doing poorly, I still haven’t started on the player’s animations. There have been a slew of issues getting my ream’s models, as I’m using a different version of Maya, so I’ve been putting off the animation work until I get the team’s current player model. But the deadline is approaching, and there’s no reason I can’t just create my own character models from scratch and animate those. 
+
+ 
+
 
 
 
