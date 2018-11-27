@@ -88,3 +88,9 @@
      * this week I have been working on 3D models to add to the test level, as well as placing the player and rollable items in the level.
 
 **DEVLOG 11**
+    * how did code review go? did you learn/realize anything about any part of your project, or workflow?
+         * I'm not sure how code review went because I believe I missed it when it happened. I won't miss it next time, so I look forward to receiving valuable help and info.
+    * talk about one thing you are doing well
+         * One thing that I am doing well is working on 3D models. This has been my favorite part of the project because the art style of Katamari lends well to the creation of assets since the game is low-poly. I've made a ton of models for objects and I plan to model more as the project progresses.
+    * talk about one thing you need to improve; how are you going to improve at it?
+         * One thing I need to improve at is managing my time spent on tasks. I tend to prioritize modeling assets over laying out the level, and I feel that I am a bit behind in terms of building the level for our game. I'm going to remedy this by making level design my main priority this week in order to make sure things progress smoothly.
