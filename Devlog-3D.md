@@ -23,4 +23,8 @@ For our final project, we would ideally be creating an integrated prototype, as 
 # Devlog 10
 
 Currently, it is a little difficult to gather my thoughts outside the github incident, considering it is somewhat still a problem. That being said however, I am definitely getting the hang of what is required for this project and what needs to get done. I have been working on fixing the obvious technical issue alongside actually working on the task I am meant to complete for the project, which is working on the game timer ui mechanic, which I have completed. This week I will continue to work on ui, this time for the score keeper, and the recipe timer.
+
+# Devlog 11
+
+For the code review, our code has remained working, and our workflow is very solid. The delegation of tasks has been very simple and straightforward, and every group member is getting their work done and the only course of action necessary as of right now is to merge our current assets. One thing I am doing well is figuring out what to add to my code in order to make the assets work as intended, even when it is something I may not necessarily have knowledge of how to do at first. What I need to work on is picking up the pace when working on my assets for the game. 
  
