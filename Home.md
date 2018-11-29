@@ -52,11 +52,11 @@ HOMEWORK GOES BELOW HERE
 ### make a task board for your project
 - create a GitHub Projects task board on your group's repo
 - for reference, see: https://www.mountaingoatsoftware.com/agile/scrum/scrum-tools/task-boards or https://www.youtube.com/watch?v=Ti2g66b7MUo
-- you will probably need to meet and work outside of class btw... this is your final project, after all
+- **you will probably need to meet and work outside of class btw... this is your final project, after all**
 
-### submit one pull request with 1 recent commit
+### work on your project outside of class
 - make 1+ substantial commit between Friday Nov 30 - before class Dec 4
-- make a pull request and link to it below
+- make a pull request with that commit, and link to it below
 - if this is not a substantial commit, you won't get credit... if the commit is mostly some unmodified copy and paste from a random google search, then you will get negative credit (please stop doing that)
 
 ### devlog 13 (there is no devlog 12)... 100+ words, as usual
