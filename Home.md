@@ -47,7 +47,7 @@ HOMEWORK GOES BELOW HERE
 
 ## WEEK 13 homework, due Dec 4
 
-### prepare for playtest next week
+### prepare for PLAYTEST and CODE REVIEW next week
 
 ### make a task board for your project
 - create a GitHub Projects task board on your group's repo
