@@ -45,6 +45,33 @@ HOMEWORK GOES BELOW HERE
 ***
 ***
 
+## WEEK 13 homework, due Dec 4
+
+### prepare for playtest next week
+
+### make a task board for your project
+- create a GitHub Projects task board on your group's repo
+- for reference, see: https://www.mountaingoatsoftware.com/agile/scrum/scrum-tools/task-boards or https://www.youtube.com/watch?v=Ti2g66b7MUo
+- you will probably need to meet and work outside of class btw... this is your final project, after all
+
+### submit one pull request with 1 recent commit
+- make 1+ substantial commit between Friday Nov 30 - before class Dec 4
+- make a pull request and link to it below
+- if this is not a substantial commit, you won't get credit... if the commit is mostly some unmodified copy and paste from a random google search, then you will get negative credit (please stop doing that)
+
+### devlog 13 (there is no devlog 12)... 100+ words, as usual
+- emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?
+- talk about one problem that happened with the project, and how the group fixed it
+
+***
+link to pull request below here
+***
+
+
+
+
+
+
 ## WEEK 11/12 homework, due Nov 27 (Tuesday after Thanksgiving week)
 
 ### Nov 20 (Tuesday): optional extra credit attendance... Nov 22 (Thursday): NO CLASS, Thanksgiving holiday
