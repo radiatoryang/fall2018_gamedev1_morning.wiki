@@ -60,8 +60,8 @@ HOMEWORK GOES BELOW HERE
 - if this is not a substantial commit, you won't get credit... if the commit is mostly some unmodified copy and paste from a random google search, then you will get negative credit (please stop doing that)
 
 ### devlog 13 (there is no devlog 12)... 100+ words, as usual
-- emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?
-- talk about one problem that happened with the project, and how the group fixed it
+- emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited? and why do you feel that way?
+- talk about one specific problem that happened with the project, and how the group fixed it
 
 ***
 link to pull request below here
