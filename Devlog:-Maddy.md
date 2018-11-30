@@ -1,3 +1,13 @@
+Devlog Week 13
+
+- Emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited? and why do you feel that way?
+
+Well, after class I was feeling pretty unhappy with our progress. I wasn't really sure how to fix the problems we were happening and I wasn't really sure how to proceed until everything was fixed. As soon as I got home, I pretty much just coded for the rest of the day and I finally figured out what to do. After that, I started feeling much better!
+
+- Talk about one specific problem that happened with the project, and how the group fixed it
+
+The main problem that I was tasked with finishing was the Katamari ball picking up objects in a strange way and getting stuck while it rolls. I wasn't really sure what was wrong with it, so I just started messing around with some numbers. Eventually, after hours of trying out different changes, I figured out that playing with the collider sizes and changing one line of code (deleting the original collider on the collectable) the problem was fixed. 
+
 Devlog Week 11
 
 - How did code review go? did you learn / realize anything about any part of your project, or workflow?
