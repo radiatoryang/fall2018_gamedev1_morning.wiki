@@ -64,7 +64,7 @@ HOMEWORK GOES BELOW HERE
 - talk about one specific problem that happened with the project, and how the group fixed it
 
 ***
-link to pull request below here
+Ryan = https://github.com/kreetin7/SuperHotClone2018/pull/21
 ***
 
 
