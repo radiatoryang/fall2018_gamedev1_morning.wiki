@@ -94,3 +94,9 @@
    *  One thing that I am doing well is working on 3D models. This has been my favorite part of the project because the art style of Katamari lends well to the creation of assets since the game is low-poly. I've made a ton of models for objects and I plan to model more as the project progresses.
 * Talk about one thing you need to improve; how are you going to improve at it?
    * One thing I need to improve at is managing my time spent on tasks. I tend to prioritize modeling assets over laying out the level, and I feel that I am a bit behind in terms of building the level for our game. I'm going to remedy this by making level design my main priority this week in order to make sure things progress smoothly.
+
+**DEVLOG 13**
+* emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited? and why do you feel that way?
+    * at the moment, I feel unsure about the progress of our project. I feel that way because it seems to me that there is much work still to be done, making more 3d models, texturing and adding art to the game, etc. I'm hoping in the coming days my group and I can do some amazing work.
+* talk about one specific problem that happened with the project, and how the group fixed it
+    * One specific problem that was happening with the project was that Michael could not access the 3D models I had made in his version of the game. This was due to the fact that I was importing my models as .mb files instead of .fbx files. I had foolishly assumed that all of my teammates had the same version of Maya when that wasn't the case. we solved the problem by moving the maya models folder out of the assets foler in Unity and replaced it with an FBX models folder. After that, the models imported without an issue for Michael
