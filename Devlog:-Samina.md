@@ -54,3 +54,7 @@ I am in charge of creating the main models for our game, this week I have done t
 Week 11:
 
 The code review over the break went pretty well, but after communication with the rest of my group, I have come to the conclusion that all of us still do not understand how to use sourcetree, so that is something we need to improve on. For a personal checkup, I think I am getting all of my work done that is assigned to me by my group, but I still feel like I am not doing enough when compared to Kevin and Mary. For the rest of the project I will try to take on more of a workload.
+
+Week 12:
+
+I feel okay about this project, just a little tired. I am currently on model duty and I have gotten a lot of work done for this week though I still have quite a bit left. I think I am on schedule to have everything done by the deadline and am keeping a nice pace. As a group, we were having some issues with the UI in our game during our last playtest but I think we were able to get it running decently. The UI is going to be the main part of the game that we are focusing on for the work week so hopefully it all works and gives good player feedback when we all merge our stuff together in class.
