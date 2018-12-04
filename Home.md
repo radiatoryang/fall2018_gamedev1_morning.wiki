@@ -79,6 +79,7 @@ Ren = https://github.com/kreetin7/SuperHotClone2018/pull/24 || https://github.co
 - Mary: https://github.com/KevinRay17/Overcooked_Take2/pull/19
 
 -Samina: https://github.com/KevinRay17/Overcooked_Take2/pull/20
+- sean: https://github.com/kreetin7/SuperHotClone2018/pull/22
 
 ***
 
