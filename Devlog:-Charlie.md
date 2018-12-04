@@ -1,4 +1,7 @@
 chips
+
+Devlog 13: If you were to ask me this question by the end of Thursday, I would have been very stressed and very nervous for the state of our group, not because of our progress (which I believe is good) but because of high tensions that day. Fortunately we met this weekend and it was a world of difference. We got A LOT done, which is fantastic, and I am really proud to be part of this team. One error that we had was basically erasing our entire day of progress on Thursday by merging incorrectly, so to fix it we met up in person and we carefully and tactically made the correct merges of certain files not only to retrieve our lost work, but to go above and beyond it!
+
 Devlog 11:
 I would say that Code Review was really helpful for our group, mainly in preventing issues down the road involving the types of physics we were using, it also helped our group get on the right track. For me personally it helped make my bullet code more clear and focused, for example, I was being stupid and I was using a particle effect to act as a bullet, which literally made no sense, but that has since changed. On a side note I think our group is doing really well with progress! I think I'm doing well at keeping a keen eye on how our game looks vs the real game and making sure that my bullets are in good shape! I think I need to improve my confidence working with a repository in groups because I never feel confident when I am doing anything. The best way to improve in that field is just to keep doing it I suppose, there really isn't any other way.
 
