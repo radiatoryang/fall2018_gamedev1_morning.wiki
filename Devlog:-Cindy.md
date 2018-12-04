@@ -1,6 +1,8 @@
 **_Week 13_**
 * **Emotionally, how do you feel about the project right now? Are you depressed? Worried? Optimistic? Excited? And why do you feel that way?**
+I am very tired, but fairly optimistic about the project, as long as our main 3D modeler pulls through with nice models. We have most of the necessary systems in place, the bulk of the work right now is fine tuning and juice. I am mildly worried about how the movement will feel - we have yet to implement movement that feels satisfying, which is the very core part of the game, and we don't have a lot of time left to continue fiddling with it.
 * **Talk about one specific problem that happened with the project, and how the group fixed it.**
+One issue was having work deleted via merging - the UI systems are implemented across multiple scripts that belong to different people, so when we did a mass merge, almost all of the code for the UI was gone. We ended up just taking a break while one of us worked on hooking everything back up, then had everyone pull.
 
 **_Week 11_**
 * **How did code review go? Did you learn/realize anything about any part of your project, or workflow?**
