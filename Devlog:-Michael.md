@@ -78,6 +78,12 @@ Coding is frustrating in that the few simple finished lines of code oftentim
 es don’t demonstrate all of the effort put into finding those few lines. I experimented a while before learning Bounds existed, and even after that, it took a few hours to get it functional for our game. In that respect, I’m doing well in that I managed to produce functional code in spite of being a woefully inexperienced code. It probably still needs tweaking, but I’ll deal with those problems as they arise.
 As to what I’m doing poorly, I still haven’t started on the player’s animations. There have been a slew of issues getting my ream’s models, as I’m using a different version of Maya, so I’ve been putting off the animation work until I get the team’s current player model. But the deadline is approaching, and there’s no reason I can’t just create my own character models from scratch and animate those. 
 
+Devlog 11/4
+Emotionally, I’m very overwhelmed, though not solely as a result of this project. I have 4 final projects due on Tuesday, and 1 on Monday, so I’m not sure how I’ll manage to complete it all—I assume with mediocre results across the board.
+
+Honestly, there aren’t too many problems experienced amongst the group—everybody deals with their individual portions of the project, which are all relatively disparate (UI, level layout, movement, camera). The major prevailing issue is that I’m still struggling to import the Maya models, and every week we encounter a new obstacle that inhibits my doing so. The group has been extremely helpful and understanding about the issues, so we have the collaborative spirit, just not the results. 
+
+
  
 
 
