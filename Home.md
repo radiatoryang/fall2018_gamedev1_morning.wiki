@@ -73,6 +73,7 @@ HOMEWORK GOES BELOW HERE
 - Isiah: https://github.com/ZayZizzurp/KatamariClone/pull/31
 - Kevin: https://github.com/KevinRay17/Overcooked_Take2/pull/16
 - Michael: https://github.com/ZayZizzurp/KatamariClone/pull/32
+- Brendy: https://github.com/samyoed/MonkeyBall_FinalProj/pull/17
 - Cindy: https://github.com/samyoed/MonkeyBall_FinalProj/pull/12
 - Matt: https://github.com/samyoed/MonkeyBall_FinalProj/commit/e46fea44c3b65c82b22b564e06fbcdfcd214c306
 - Mary: https://github.com/KevinRay17/Overcooked_Take2/pull/19
