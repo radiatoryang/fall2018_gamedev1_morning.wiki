@@ -1,3 +1,5 @@
+https://github.com/kreetin7/SuperHotClone2018/pull/25
+
 Class Slack: https://fall2018intermediate1.slack.com
 <!--
  - we will use this to communicate instead of e-mail
