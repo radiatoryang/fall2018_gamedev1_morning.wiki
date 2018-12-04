@@ -1,5 +1,3 @@
-https://github.com/kreetin7/SuperHotClone2018/pull/25
-
 Class Slack: https://fall2018intermediate1.slack.com
 <!--
  - we will use this to communicate instead of e-mail
@@ -81,6 +79,7 @@ Ren = https://github.com/kreetin7/SuperHotClone2018/pull/24 || https://github.co
 
 -Samina: https://github.com/KevinRay17/Overcooked_Take2/pull/20
 - sean: https://github.com/kreetin7/SuperHotClone2018/pull/22
+- Jack:  https://github.com/kreetin7/SuperHotClone2018/pull/25
 
 ***
 
