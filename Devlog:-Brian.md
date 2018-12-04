@@ -1,3 +1,11 @@
+Week 13) Devlog 
+
+I think our project is going somewhat well in terms of progress. But I’d have to say I’m a bit worried about our project. There are things we aren’t really sure about like animating 3D modeling. I don’t think any one of us learned how to do it. We are gonna have to do a crash course with online resources. 
+
+We had a Maya file importing problem. It’s crucial that every one of us can use our models whenever they like, but while .mb files worked for the ones who created, it wasn’t the same for those who didn’t. We solved the problem by changing every modeling files to .fbx format. 
+
+
+
 Week 12) Devlog
 
 I don’t think we had time to have code review last week. But we talked as a group, and I think for what we’ve been doing, they have been going well. I think we are still having some problems merging each of our work to “one” as we’ve been having conflicts a lot recently. 
