@@ -55,3 +55,10 @@ I feel like to some degree, I've realized I'm also as confused as my other group
 I feel like Maya models are going fine, but I'm really not sure what "systems" I should be implementing in the project.  I asked the group in class, and it seemed like every major system was covered, but I just know fundamentally, that can't be correct, as there has to be SOMETHING someone isn't programming that I can add.
 
 I've let my film class, and then subsequently, a head injury and breaking my foot distract me a bit from this class, and I REALLY need to snap back into it, as I feel I'm kinda drifting off, and can't afford to get lost at this point.
+
+Week 13:
+
+I really have no idea how I feel about the project.  To summarize it quickly, I’ve been steadily improving the visuals of the game, but the only programming I’ve done is creating the camera swoop that previews the level at the before the stage starts.  However, I’ve finally perfected it.
+It’s taken me a long time to do that and perhaps I should have spent more time on other functions, but I feel it’s super important to have, if we’re trying to capture the look and feel for our project.  It adds a certain flow.  But Ugh… I feel like I’ve been kinda useless to the group.  Partly because I’ve of been very clueless on how to share what I make with the group.
+I realized I’m not included as one of the branches with our project, and it’s on “Read Only”, so I can’t push or push and complete the homework assignment.  Uuuuugggghhhhh…….
+I suppose I feel kinda stressed but kinda not.  Because I feel like I’m very behind and confused with the source tree stuff.   But I feel like once I get that stuff figured out, the project will be fine.
