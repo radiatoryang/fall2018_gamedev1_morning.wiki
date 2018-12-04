@@ -1,3 +1,7 @@
+**_Week 13_**
+* **Emotionally, how do you feel about the project right now? Are you depressed? Worried? Optimistic? Excited? And why do you feel that way?**
+* **Talk about one specific problem that happened with the project, and how the group fixed it.**
+
 **_Week 11_**
 * **How did code review go? Did you learn/realize anything about any part of your project, or workflow?**
 I realized that while my group has a very strong start, we really need to start merging together our scenes - there are a lot of major changes that need to be updated across everyone's versions.
