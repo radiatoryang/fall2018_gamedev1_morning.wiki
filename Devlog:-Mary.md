@@ -1,3 +1,8 @@
+emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited? and why do you feel that way?
+I'm still fairly confident about our group project because most of my team members have been very driven and on top of their work. We've ran into some issues, but have done a good job of identifying the problem and working to solve them. I think another huge component in my optimism is how well our group work together. It makes a huge difference to trust each other to pull our weight where we need to, even if we have to do more work than anticipated. They also seem to be able to fill the gaps in my knowledge, so I know I can rely on them to help me as well.<br>
+talk about one specific problem that happened with the project, and how the group fixed it<br>
+We had a fairly significant issue with my code and how it integrated with the rest of the game. Although my inventory system for the pot worked fine in my own test environment, the pots were suddenly nonresponsive when we tried to put it into the game. We spent some time looking over my code and trying to adjust it to work. I had to talk them through how I set up my system (which was not very intuitive) and we troubleshooted together to fix the issue.
+<br><br>
 how did code review go? did you learn / realize anything about any part of your project, or workflow?
 I didn't get a chance to code review. I did realize that what works on my computer may not necessarily work on my teammates computers.
 talk about one thing you are doing well
