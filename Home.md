@@ -66,7 +66,8 @@ HOMEWORK GOES BELOW HERE
 ***
 Ryan = https://github.com/kreetin7/SuperHotClone2018/pull/21
 Ren = https://github.com/kreetin7/SuperHotClone2018/pull/24 || https://github.com/kreetin7/SuperHotClone2018/pull/20
--Brian: https://github.com/ZayZizzurp/KatamariClone/pull/33
+
+- Brian: https://github.com/ZayZizzurp/KatamariClone/pull/33
 
 - Maddy: https://github.com/ZayZizzurp/KatamariClone/pull/27
 - Isiah: https://github.com/ZayZizzurp/KatamariClone/pull/31
