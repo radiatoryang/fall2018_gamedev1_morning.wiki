@@ -70,6 +70,7 @@ Ren = https://github.com/kreetin7/SuperHotClone2018/pull/24 || https://github.co
 - Maddy: https://github.com/ZayZizzurp/KatamariClone/pull/27
 - Isiah: https://github.com/ZayZizzurp/KatamariClone/pull/31
 - Kevin: https://github.com/KevinRay17/Overcooked_Take2/pull/16
+- Michael: https://github.com/ZayZizzurp/KatamariClone/pull/32
 ***
 
 
