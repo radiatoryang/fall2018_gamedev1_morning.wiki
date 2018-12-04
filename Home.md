@@ -64,8 +64,8 @@ HOMEWORK GOES BELOW HERE
 - talk about one specific problem that happened with the project, and how the group fixed it
 
 ***
-Ryan = https://github.com/kreetin7/SuperHotClone2018/pull/21
-Ren = https://github.com/kreetin7/SuperHotClone2018/pull/24 || https://github.com/kreetin7/SuperHotClone2018/pull/20
+- Ryan = https://github.com/kreetin7/SuperHotClone2018/pull/21
+- Ren = https://github.com/kreetin7/SuperHotClone2018/pull/24 || https://github.com/kreetin7/SuperHotClone2018/pull/20
 
 - Brian: https://github.com/ZayZizzurp/KatamariClone/pull/33 || https://github.com/ZayZizzurp/KatamariClone/pull/34
 
