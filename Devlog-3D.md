@@ -28,6 +28,6 @@ Currently, it is a little difficult to gather my thoughts outside the github inc
 
 For the code review, our code has remained working, and our workflow is very solid. The delegation of tasks has been very simple and straightforward, and every group member is getting their work done and the only course of action necessary as of right now is to merge our current assets. One thing I am doing well is figuring out what to add to my code in order to make the assets work as intended, even when it is something I may not necessarily have knowledge of how to do at first. What I need to work on is picking up the pace when working on my assets for the game. 
  
-# Devlog 11
+# Devlog 13
 
 As of right now, I feel that our project is coming along quite nicely. We have the controls built out, and the game's system is working as of right now. The game's assets have been finished, and simply need to be put together at this point. My personal feelings towards the project right now are excitement towards the final product, as our potential final project looks like it will be potentially very faithful to the original piece, and our team has been hard at work to finish development. One problem to arise during our work on this project was the pots getting knocked off the screen during gameplay, which was fixed with the use of increased drag on the rigidbody.
