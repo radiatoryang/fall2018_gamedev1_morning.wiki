@@ -50,7 +50,7 @@ HOMEWORK GOES BELOW HERE
 ### playtest today on Dec 6; next/last playtest Dec 13
 
 ### devlog 14
-- talk about one task you completed, and how long it took -- it probably took longer than you predicted... why?
+- talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
 - talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
 
 ### link to a pull request with substantial commits made between Dec 7 and Dec 11
