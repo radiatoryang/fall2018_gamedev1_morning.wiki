@@ -58,7 +58,7 @@ HOMEWORK GOES BELOW HERE
 ***
 link to pull requests below
 ***
-
+Ryan: https://github.com/kreetin7/SuperHotClone2018/pull/30
 
 
 
