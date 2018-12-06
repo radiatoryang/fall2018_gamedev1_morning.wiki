@@ -48,6 +48,7 @@ HOMEWORK GOES BELOW HERE
 ## WEEK 14 homework, due Dec 11
 
 ### playtest today on Dec 6; next/last playtest Dec 13
+- update your taskboard / TO DO!!
 
 ### devlog 14
 - talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
