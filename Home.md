@@ -55,6 +55,7 @@ HOMEWORK GOES BELOW HERE
 - talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
 
 ### link to a pull request with substantial commits made between Dec 7 and Dec 11
+- that is, do some work **OUTSIDE OF CLASS**
 
 ***
 link to pull requests below
