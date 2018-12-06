@@ -101,6 +101,7 @@ Ryan: https://github.com/kreetin7/SuperHotClone2018/pull/30
 -Samina: https://github.com/KevinRay17/Overcooked_Take2/pull/20
 - sean: https://github.com/kreetin7/SuperHotClone2018/pull/22
 - Jack:  https://github.com/kreetin7/SuperHotClone2018/pull/27
+         https://github.com/kreetin7/SuperHotClone2018/pull/26
 - 3D: https://github.com/KevinRay17/Overcooked_Take2/pull/22
 
 ***
