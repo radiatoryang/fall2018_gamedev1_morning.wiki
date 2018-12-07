@@ -1,3 +1,14 @@
+Devlog Week 14
+
+- Talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
+
+I FINALLY finished the roll on the Katamari Ball in our game. I started working on the roll at the beginning of the project, and thought I had finished it pretty quickly, but as our game progressed, I realized there was a lot more to the ball than I originally thought. I had to change colliders, change speeds, write code for speed ups after certain times, program so the ball's controls will change depending on where the camera is, and so much more. I think it's now finished, but overall it was just a much more intense and long project that I expected it to be.
+
+- Talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+
+I think the biggest mistake I made was in relation to the ball and the camera. I didn't understand that the camera needed to rotate with the ball so that the controls would be correct, so I thought the camera script was wrong. I tried to get by with just a camera the stays behind the ball at all times, but it wasn't until I looked at the real game again, that I realized how important rotating the camera really is.
+
+
 Devlog Week 13
 
 - Emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited? and why do you feel that way?
