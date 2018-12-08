@@ -64,7 +64,7 @@ Ryan: https://github.com/kreetin7/SuperHotClone2018/pull/30
 
 Samina: https://github.com/KevinRay17/Overcooked_Take2/pull/26
 
-
+Maddy: https://github.com/ZayZizzurp/KatamariClone/pull/47
 
 ***
 
