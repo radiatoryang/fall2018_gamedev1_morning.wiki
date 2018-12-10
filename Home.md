@@ -66,6 +66,8 @@ Samina: https://github.com/KevinRay17/Overcooked_Take2/pull/26
 
 Maddy: https://github.com/ZayZizzurp/KatamariClone/pull/47
 
+Ren: https://github.com/kreetin7/SuperHotClone2018/pull/37
+
 ***
 
 ## WEEK 13 homework, due Dec 4
