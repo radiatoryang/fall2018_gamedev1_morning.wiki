@@ -57,7 +57,7 @@ HOMEWORK GOES BELOW HERE
 - 1 link to some code you wrote on GitHub
 - 1 image of a model you made in Maya, with wireframe enabled
 - 1 link to your final project github wiki, with 1 page of documentation you wrote
-	- 100+ words about how 1 "system" or feature of your game works... pretend you had to explain this for a job interview, how would you explain it?
+	- 150+ words about how 1 "system" or feature of your game works... pretend you had to explain this for a job interview, how would you explain it?
 	- examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", etc.
 	- it doesn't have to be about something you coded or built personally, it can be any game system or feature made by your team
 
