@@ -1,3 +1,11 @@
+talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?<br>
+This week I was in charge of creating the fire. I initially thought it would be pretty easy and straightforward to implement. I had planned to add a 
+<br>
+
+talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?<br>
+I had been trying to push to the old project for a week before I realized my mistake and had to catch up on the files. I even tried to submit a pull request, but didn't understand why it wasn't shohwing up. I only figured out my mistake in class when I tried to ask Robert for help. My team helped me catch up and sent a bunch of code over slack to make sure that my work was preserved.
+<br>
+
 emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited? and why do you feel that way?
 I'm still fairly confident about our group project because most of my team members have been very driven and on top of their work. We've ran into some issues, but have done a good job of identifying the problem and working to solve them. I think another huge component in my optimism is how well our group work together. It makes a huge difference to trust each other to pull our weight where we need to, even if we have to do more work than anticipated. They also seem to be able to fill the gaps in my knowledge, so I know I can rely on them to help me as well.<br>
 talk about one specific problem that happened with the project, and how the group fixed it<br>
