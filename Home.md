@@ -44,7 +44,7 @@ HOMEWORK GOES BELOW HERE
 
 ***
 ***
-<!--
+
 ## FINAL PROJECT DELIVERABLES, due Dec 20 at 11:59 PM EST
 
 ### 1. itch.io page (1 per group)
@@ -60,7 +60,6 @@ HOMEWORK GOES BELOW HERE
 	- 100+ words about how 1 "system" or feature of your game works... pretend you had to explain this for a job interview, how would you explain it?
 	- examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", etc.
 	- it doesn't have to be about something you coded or built personally, it can be any game system or feature made by your team
--->
 
 ## WEEK 14 homework, due Dec 11
 
