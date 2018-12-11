@@ -1,3 +1,9 @@
+Last Week) Devlog
+
+Player Camera is the most difficult feature I struggled with for this project. It took a lot of iterations and testing to have it in my liking. is finally working now. It took much longer than expected. It took long because I somehow wanted the camera to work like a 3D shooter game where it adjusts its angle dynamically and stuff. But it turns out Katamari doesn’t do that much, there are times where objects obscure the camera view too. So I just decided to do the “usual” way of doing Player camera. The rotating part was tricky for me as the Katamari ball uses torque and my camera was rolling with it and rotating with it. The solution code was simple enough to not rotate it but follow and rotate around the ball as expected. 
+
+
+
 Week 13) Devlog 
 
 I think our project is going somewhat well in terms of progress. But I’d have to say I’m a bit worried about our project. There are things we aren’t really sure about like animating 3D modeling. I don’t think any one of us learned how to do it. We are gonna have to do a crash course with online resources. 
