@@ -83,6 +83,12 @@ Emotionally, I’m very overwhelmed, though not solely as a result of this proje
 
 Honestly, there aren’t too many problems experienced amongst the group—everybody deals with their individual portions of the project, which are all relatively disparate (UI, level layout, movement, camera). The major prevailing issue is that I’m still struggling to import the Maya models, and every week we encounter a new obstacle that inhibits my doing so. The group has been extremely helpful and understanding about the issues, so we have the collaborative spirit, just not the results. 
 
+Devlog 12/11
+
+My white whale throughout this project was writing code that would gather the Katamari ball’s diameter and display it in the UI. My method of attack was getting the bounds of the ball, and having each object added to it expand its bounds. It took a confusingly long time to get it even barely function. Code that seemed perfectly fine to me would make it expand to ludicrous sizes. I don’t even fully the code that got it largely functional—I just brute forced code until something worked. 
+
+I would say my biggest mistake was directly correlated with the bounds code. I was trying to write some sleek and sexy code that would make the display scale directly to the diameter of the ball. I eventually had to come to terms with the fact that I am neither sleek nor sexy, and had to write some simple code that has it pretty functional, but far from perfect—reading the ball’s mass instead of its diameter. 
+
 
  
 
