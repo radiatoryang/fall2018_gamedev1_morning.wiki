@@ -1,3 +1,9 @@
+**_Week 14_**
+* **Talk about one task you completed, and how long it took -- it probably took longer than you predicted... Why? Was anything surprisingly difficult or tricky?**
+I made my own version of the Super Monkey Ball logo to use on the main menu screen, and found a nice realistic cloud background - it took a few hours, mostly because of the difficulty in matching fonts and finding a non-watermarked image that was decently high quality. A lot of fonts are very similar, but little things are off, such as how they design the leg of an R, or how curved an S is. That, combined with figuring out how to fish eye the letters individually, took up a lot of time. Finding a cloud background was slightly easier, although I still had to go back into Photoshop and edit it to my needs.
+* **Talk about a mistake you made or a misunderstanding you had about the project... When did you realize it, and how did you resolve it?**
+I think I screwed up the one time I was deleting unnecessary files in SourceTree - I think I deleted some file linked to JetBrains Rider in some way, and now Unity refuses to run the game. I'm not sure when and in which version this file disappeared, or if someone else had deleted it, but I plan on going through everyone else's version to find and copy that file.
+
 **_Week 13_**
 * **Emotionally, how do you feel about the project right now? Are you depressed? Worried? Optimistic? Excited? And why do you feel that way?**
 I am very tired, but fairly optimistic about the project, as long as our main 3D modeler pulls through with nice models. We have most of the necessary systems in place, the bulk of the work right now is fine tuning and juice. I am mildly worried about how the movement will feel - we have yet to implement movement that feels satisfying, which is the very core part of the game, and we don't have a lot of time left to continue fiddling with it.
