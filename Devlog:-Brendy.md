@@ -67,3 +67,8 @@ I realized I’m not included as one of the branches with our project, and it’
 I suppose I feel kinda stressed but kinda not.  Because I feel like I’m very behind and confused with the source tree stuff.   But I feel like once I get that stuff figured out, the project will be fine.
 
 I feel like the graphics I've made have GREATLY enhanced the visual feel of the game.  It no longer feels like a creepy noir.  I'm starting to get a more lush aesthetic.
+
+Week 14:
+I did sound design for the game.  My goal was to create music and voice clips that would both sound similar to the original, while also ensuring that the sounds were as exciting as the original.  The music was created by finding a midi of the games soundtrack, and converting it my music editing software.  While the midi had the same notes as the original song, the it felt very flat and lacked the energy.  I probably spent two hours working on the music, as I feel that music is very important to the feel of a game.
+
+A misunderstanding I had about the project was how together we on the same page as a group.  I felt like I was the only one who was lost and confused, but it seemed like everyone was.  This feels like its been fixed as the project has continued.  The Stand-Ups and I especially feel the tasklists have helped with it.
