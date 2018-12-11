@@ -58,3 +58,7 @@ The code review over the break went pretty well, but after communication with th
 Week 12:
 
 I feel okay about this project, just a little tired. I am currently on model duty and I have gotten a lot of work done for this week though I still have quite a bit left. I think I am on schedule to have everything done by the deadline and am keeping a nice pace. As a group, we were having some issues with the UI in our game during our last playtest but I think we were able to get it running decently. The UI is going to be the main part of the game that we are focusing on for the work week so hopefully it all works and gives good player feedback when we all merge our stuff together in class.
+
+Week 13:
+
+Last week I recolored and exported all of my maya models to fbx for the rest of my team to use. Luckily the only issues I had with them had to do with formatting and scaling, while these are very easy fixes the work to do so was just so tedious that it took me a while to get it all done. Because I am working on things that don't directly interfere with or manipulate my group-members work, my job is a little easier because I almost never have to resolve conflicts but when I do mess up, like I did last week, all of that responsibility falls on me. The fix was easy though!
