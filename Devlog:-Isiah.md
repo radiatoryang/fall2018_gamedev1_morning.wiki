@@ -99,4 +99,11 @@
 * emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited? and why do you feel that way?
     * at the moment, I feel unsure about the progress of our project. I feel that way because it seems to me that there is much work still to be done, making more 3d models, texturing and adding art to the game, etc. I'm hoping in the coming days my group and I can do some amazing work.
 * talk about one specific problem that happened with the project, and how the group fixed it
-    * One specific problem that was happening with the project was that Michael could not access the 3D models I had made in his version of the game. This was due to the fact that I was importing my models as .mb files instead of .fbx files. I had foolishly assumed that all of my teammates had the same version of Maya when that wasn't the case. we solved the problem by moving the maya models folder out of the assets foler in Unity and replaced it with an FBX models folder. After that, the models imported without an issue for Michael
+    * One specific problem that was happening with the project was that Michael could not access the 3D models I had made in his version of the game. This was due to the fact that I was importing my models as .mb files instead of .fbx files. I had foolishly assumed that all of my teammates had the same version of Maya when that wasn't the case. we solved the problem by moving the Maya folder out of the assets folder in Unity and replaced it with an FBX models folder. After that, the models imported without an issue for Michael.
+
+**DEVLOG 14**
+* talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?
+     * My main task for this week was to place rollable items all over the level scene. That took much longer than I anticipated. This was because a lot of the items in the game are small, and since the level is huge in comparison, it took a lot of time clicking and dragging prefabs all over the level and making it look somewhat even. That was probably the most challenging part, making it all look pretty.
+
+* talk about a mistake you made or a misunderstanding you had about the project... when did you realize it, and how did you resolve it?
+     * A misunderstanding I had about the project was that I had anticipated that my teammateds would make prefabs for new models they implemented into the game. I realized this Monday night, and proceeded to make the neccessary prefabs for the models
