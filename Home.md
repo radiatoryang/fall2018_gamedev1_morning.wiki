@@ -103,6 +103,8 @@ Brian: https://github.com/ZayZizzurp/KatamariClone/pull/50
 
 Brendy:  https://github.com/samyoed/MonkeyBall_FinalProj/pull/27
 
+Isiah: https://github.com/ZayZizzurp/KatamariClone/pull/51
+
 
 
 
