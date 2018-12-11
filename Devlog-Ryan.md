@@ -42,3 +42,7 @@ I guess I realized I couldn’t just do the art for something in a project like 
 DEVLOG 13:
 
 To be honest, I feel really good about our project. Since we have a relatively large group who are all good at programming, we’ve been able to lock down the SuperHot mechanics pretty well. Of course, the modelling has been pretty tough honestly but I’m just happy that we’re at an ok place. One problem that happened was a merge from one of our group members completely destroyed the entire scene for the game. It wasn’t really anyone’s fault, but we figured out that having Unity open while merging, especially if you have a bad computer, can mess up the pull request without Github noticing. Fixing it was just a matter of reversing the pull request and merging onto the last working version.
+
+DEVLOG 14:
+
+I created the skybox for the SuperHot game. I didn’t really know how to make a six sided skybox but making it was easier than I thought. It was much easier actually. And once I put it in, it looked really good! One mistake I made was scaling the scene way to big in the beginning. It made developing the game a bit harder and many of my teammates really got on my back for doing it. Rescaling wasn’t too hard but I had to change the camera because the way they wanted me to resize it was impossible. I still got it finished and even added the materials.
