@@ -54,11 +54,12 @@ HOMEWORK GOES BELOW HERE
 	- hint: get OBS, build your game, set Window Source to your game, click "Start Recording", play for a few minutes, then upload the file to youtube... [tutorials here](https://www.google.com/search?q=how+to+record+a+game+with+obs)
 
 ### 2. documentation (1 per person), submit via Slack DM to me
-- 1 link to some code you wrote on GitHub
-- 1 image of a model you made in Maya, with wireframe enabled
-- 1 link to your final project github wiki, with 1 page of documentation you wrote
-	- 150+ words about how 1 "system" or feature of your game works... pretend you had to explain this for a job interview, how would you explain it?
-	- examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", etc.
+- 1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; if I suspect you copy-and-pasted without any modification or understanding, then I will lower your grade and "make a note in your PERMANENT RECORD"
+- 1 image of a model you made in Maya, with wireframe overlay enabled
+- 1 link to a page on your final project github wiki -- documentation that you wrote!
+	- 150+ words about how 1 "system" or feature of your game works
+        - try to explain as if someone else had to recreate your system without seeing your code or scene; be detailed and specific and use plain language
+	- examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", "how does it know when to play X sound", "how does the intro cutscene work", etc.
 	- it doesn't have to be about something you coded or built personally, it can be any game system or feature made by your team
 
 ## WEEK 14 homework, due Dec 11
