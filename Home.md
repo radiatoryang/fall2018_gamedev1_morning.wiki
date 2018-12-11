@@ -44,6 +44,23 @@ HOMEWORK GOES BELOW HERE
 
 ***
 ***
+<!--
+## FINAL PROJECT DELIVERABLES, due Dec 20 at 11:59 PM EST
+
+### 1. itch.io page (1 per group)
+- webgl build
+- 1 paragraph description with 2+ screenshots
+- link to game footage on youtube or whatever
+	- hint: get OBS, build your game, set Window Source to your game, click "Start Recording", play for a few minutes, then upload the file to youtube... [tutorials here](https://www.google.com/search?q=how+to+record+a+game+with+obs)
+
+### 2. documentation (1 per person), submit via Slack DM to me
+- 1 link to some code you wrote on GitHub
+- 1 image of a model you made in Maya, with wireframe enabled
+- 1 link to your final project github wiki, with 1 page of documentation you wrote
+	- 100+ words about how 1 "system" or feature of your game works... pretend you had to explain this for a job interview, how would you explain it?
+	- examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", etc.
+	- it doesn't have to be about something you coded or built personally, it can be any game system or feature made by your team
+-->
 
 ## WEEK 14 homework, due Dec 11
 
@@ -67,6 +84,21 @@ Samina: https://github.com/KevinRay17/Overcooked_Take2/pull/26
 Maddy: https://github.com/ZayZizzurp/KatamariClone/pull/47
 
 Ren: https://github.com/kreetin7/SuperHotClone2018/pull/37
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ***
 
