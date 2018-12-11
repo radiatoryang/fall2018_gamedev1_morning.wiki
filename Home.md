@@ -85,6 +85,8 @@ Maddy: https://github.com/ZayZizzurp/KatamariClone/pull/47
 
 Ren: https://github.com/kreetin7/SuperHotClone2018/pull/37
 
+Michael: https://github.com/ZayZizzurp/KatamariClone/pull/49
+
 
 
 
