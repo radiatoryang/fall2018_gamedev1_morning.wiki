@@ -55,7 +55,7 @@ Currently in my project I just finished the basic skeleton for the event system 
 
 # Week 13
 
-
+I was extremely worried in the beginning of the project what would happen to me and I went into this project pretty paranoid and anxious because I felt i was so far behind because I missed the first baseline creation of the game.  Now I feel I understand all the code and can make significant additions which I have been with the npc shooting.  I feel like we are in a good place, and are making good progress.  
 
 # Week 14
 
