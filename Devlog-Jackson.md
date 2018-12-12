@@ -52,3 +52,11 @@ My group is working on a SuperHot clone for our final project. We chose the simp
 # Week 11
 
 Currently in my project I just finished the basic skeleton for the event system in the game.  After a few merge conflicts I have to fix I will begin helping Ryan with the A.I. or begin working further on the event system.  One thing I feel I am doing well is keeping my code as concise as I can and not spaghetti.  One thing I could definitely improve is my commenting.  I tried hard to comment on my code, but i need to be better
+
+# Week 13
+
+
+
+# Week 14
+
+I just finally finished the "SUPER..... HOT" text that appears at the end of the level when you kill the last enemy.  At first I thought it would be easy and I would just do it in update but that's where I ran into a bunch of problems I didn't know how to fix such as how to delay it so the words change, or how to make it not effected by the time slowing down mechanic we have in our game.  Ultimately, after week 13's coroutine lesson i was able to use a coroutine to more easily figure it out!  It works now, just needs to be sized and timed correctly.
