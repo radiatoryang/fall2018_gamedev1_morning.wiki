@@ -52,6 +52,7 @@ HOMEWORK GOES BELOW HERE
 - 1 paragraph description with 2+ screenshots
 - link to game footage on youtube or whatever
 	- hint: get OBS, build your game, set Window Source to your game, click "Start Recording", play for a few minutes, then upload the file to youtube... [tutorials here](https://www.google.com/search?q=how+to+record+a+game+with+obs)
+- **PASTE A LINK TO THE ITCH IO PAGE BELOW**
 
 ### 2. documentation (1 per person), submit via Slack DM to me
 - 1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; if I suspect you copy-and-pasted without any modification or understanding, then I will lower your grade and "make a note in your PERMANENT RECORD"
