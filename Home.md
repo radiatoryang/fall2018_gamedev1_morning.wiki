@@ -72,7 +72,7 @@ link to itch page for your final project BELOW HERE
 
 
 
-
+<!--
 ## WEEK 14 homework, due Dec 11
 
 ### playtest today on Dec 6; next/last playtest Dec 13
@@ -283,7 +283,6 @@ Kevin: https://github.com/KevinRay17/Overcooked_GameDev
 ***
 ***
 
-<!--
 ### get in these randomly determined pairs (50% of college is networking and meeting people)
 	- introduce yourselves
         - what kinds of games do you like to play?
@@ -296,8 +295,6 @@ Matt, Cindy
 Samina, 3D
 Isiah, Maddy
 Sean, Ryan, Charlie</pre>
--->
-
 
 ## PROC GEN LAB, due October 30
 
@@ -336,7 +333,7 @@ add links to prototype WebGL player **and your GitHub repo** below here...
 
 ***
 ***
-<!--
+
 ## MIDTERM PROJECT: autobiographical game (solo project)
 - choose a memory, or moment, or real-world real-life aspect of your life / daily routine / identity
 - keep it **small** (you only have 3-4 weeks to do this), keep it **short (1-4 minutes long)**
