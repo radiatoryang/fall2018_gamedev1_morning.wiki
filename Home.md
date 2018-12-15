@@ -62,6 +62,17 @@ HOMEWORK GOES BELOW HERE
 	- examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", "how does it know when to play X sound", "how does the intro cutscene work", etc.
 	- it doesn't have to be about something you coded or built personally, it can be any game system or feature made by your team
 
+***
+link to itch page for your final project BELOW HERE
+***
+
+
+
+
+
+
+
+
 ## WEEK 14 homework, due Dec 11
 
 ### playtest today on Dec 6; next/last playtest Dec 13
