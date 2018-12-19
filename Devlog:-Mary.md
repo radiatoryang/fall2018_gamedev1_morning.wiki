@@ -1,3 +1,13 @@
+1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; if I suspect you copy-and-pasted without any modification or understanding, then I will lower your grade and "make a note in your PERMANENT RECORD"
+1 image of a model you made in Maya, with wireframe overlay enabled
+1 link to a page on your final project github wiki -- documentation that you wrote!
+150+ words about how 1 "system" or feature of your game works
+try to explain as if someone else had to recreate your system without seeing your code or scene; be detailed and specific and use plain language
+examples: "how does damage work?", "how does this NPC AI work?", "how does movement work", "how does it know when to play X sound", "how does the intro cutscene work", etc.
+it doesn't have to be about something you coded or built personally, it can be any game system or feature made by your team
+
+<br><br>
+
 talk about one task you completed, and how long it took -- it probably took longer than you predicted... why? was anything surprisingly difficult or tricky?<br>
 This week I was in charge of creating the fire. I initially thought it would be pretty easy and straightforward to implement. I had planned to add a 
 <br>
