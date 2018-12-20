@@ -3,7 +3,7 @@
 https://github.com/KevinRay17/Overcooked_Take2/blob/master/Assets/Scripts/MaryScripts/ContainerInventory.cs
 <br>
 **1 image of a model you made in Maya, with wireframe overlay enabled<br>**
-![](https://imgur.com/a/XOzpPNF)
+<img href="https://imgur.com/a/XOzpPNF"/>
 <br><br>
 **__1 link to a page on your final project github wiki -- documentation that you wrote!__**
 **__150+ words about how 1 "system" or feature of your game works<br>__**
