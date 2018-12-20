@@ -31,3 +31,7 @@ For the code review, our code has remained working, and our workflow is very sol
 # Devlog 13
 
 As of right now, I feel that our project is coming along quite nicely. We have the controls built out, and the game's system is working as of right now. The game's assets have been finished, and simply need to be put together at this point. My personal feelings towards the project right now are excitement towards the final product, as our potential final project looks like it will be potentially very faithful to the original piece, and our team has been hard at work to finish development. One problem to arise during our work on this project was the pots getting knocked off the screen during gameplay, which was fixed with the use of increased drag on the rigidbody.
+
+# Devlog 13
+
+For my latest update, I created all of the UI assets for the in-game HUD. It was somewhat of a challenge, as it required a little bit of trickery with Adobe Illustrator, however, I was able to learn to very quickly how to recreate the UI assets for the game in the same, vector style. At this point the project is really coming together and the work put in is really starting to show. I feel very optimistic about our final product and how it will be really smooth and capture the essence of the original game.
