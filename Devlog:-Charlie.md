@@ -1,4 +1,5 @@
 chips
+Devlog 14: Creating sound effects and implementing them into the game took me about 3-4 hours. The actual creation of the sound effects took me about 45 minutes. During that time I had to find a bunch of different sound effects to layer onto one another in order to create the right types of sounds. The sound effect for hitting an enemy is about 10 different tracks layered on top of each other, one of which is the sound of marbles falling onto the ground. What I didn’t anticipate was how long is was going to take to get them to work how I wanted. I was naïve to assume that the creation of my audioscript would allow me to easily reference the functions I had created from other scripts, but I was sorely mistaken. For some sound effects like the gunshot it worked fine, but for the death sound effect it took me literal hours because the only check that was being done to see if an enemy hit was coming from the bullet prefabs themselves, and as I soon discovered, you can’t assign public scripts that need to be on gameobjects to prefabs. I tried a bunch of different solutions to get around this problem, and ended up learning how to assign via script, but I now realize that the structure of my audio is messy and inefficient. It gets the job done for the sake of this project, but if I would redesign it completely if given the chance.
 
 Devlog 13: If you were to ask me this question by the end of Thursday, I would have been very stressed and very nervous for the state of our group, not because of our progress (which I believe is good) but because of high tensions that day. Fortunately we met this weekend and it was a world of difference. We got A LOT done, which is fantastic, and I am really proud to be part of this team. One error that we had was basically erasing our entire day of progress on Thursday by merging incorrectly, so to fix it we met up in person and we carefully and tactically made the correct merges of certain files not only to retrieve our lost work, but to go above and beyond it!
 
@@ -7,6 +8,23 @@ I would say that Code Review was really helpful for our group, mainly in prevent
 
 Devlog 10: 
 Even putting the giant Git failure aside i'm pretty nervous about the project as a whole, mainly because I am bad with repositories and Super Hot is an intense and seemingly complicated game. I guess I am just unsure if we will be able to make it happen. I am not 100% sure on how to do the bullet, but I know there are multiple videos online that I will be referencing during my work. It should be as simple as sending a game object forward with particle effects attached, but we will see haha.
+
+
+
+Devlog 09:
+Example 2 is a look and feel prototype because it was designed with the goal of quickly getting user feedback to determine if the “look and feel” is “promising” 
+Example 10 is also a look and feel prototype, its goal being to test how the weight of the computer would feel and function in a person’s hands.
+I believe that my group is making a look and feel prototype for Superhot because we are trying to replicate or “clone” the actual Superhot. It will not be a full game; just one section of it, and its goal is to feel as close to the original as possible. There are elements of implementation, but it is predominantly a look and feel prototype.
+
+Devlog 08:
+I like the Unicode Perl Port the most because of its aesthetic quality and how visually pleasing it is compared to the others. The book says that this code is using overlapping to boost the 10PRINT effect. Esolang is short esoteric language, which is essentially designed to test the limits of coding in order to produce aesthetics over functionality. My favorite Esolangs from the list are either FiM++ or Brainfuck. Brainfuck because I think the name and idea behind it is hilarious, and I like FiM++ because of how much effort it requires to print “hello world”. My all time favorite though has to go to Grass because I absolutely adore the idea of having code that is meant to look only like ASCII grass. 
+
+
+
+Devlog 07:
+“Critical Code Studies (CCS) is the application of critical theory and hermeneutics to the interpretation of computer source code” It is the study of the source code, which allows discussion on the full context of  a codes structure. Platform studies focus on the platforms in which the code is run. This includes things such as operating systems, virtual machines, and hardware systems. It is NOT the study of the code. 
+The “RND(1) in 10PRINT represents the number that is produced using the current seed, insuring that the result will be the same regardless of the circumstances. 10PRINT result resembles a unique design pattern that is produced when the code follows a set of constraints to create a randomly generated pattern. This could be used in games to create geography such as a maze like feature or the placement of grass. It can also just be used for its visual qualities, like a pattern or effect. 
+
 
 
 
