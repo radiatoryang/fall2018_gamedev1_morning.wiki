@@ -1,10 +1,10 @@
 1 link to some code you wrote on GitHub... this should be something substantial and shipped in the game; if you need to explain your authorship, please write a sentence or two; 
-if I suspect you copy-and-pasted without any modification or understanding, then I will lower your grade and "make a note in your PERMANENT RECORD"
-1 image of a model you made in Maya, with wireframe overlay enabled
-![](https://imgur.com/a/XOzpPNF)
+if I suspect you copy-and-pasted without any modification or understanding, then I will lower your grade and "make a note in your PERMANENT RECORD"<br>
+1 image of a model you made in Maya, with wireframe overlay enabled<br>
+![](https://imgur.com/a/XOzpPNF)<br><br>
 1 link to a page on your final project github wiki -- documentation that you wrote!
 150+ words about how 1 "system" or feature of your game works<br>
-Picking up and dropping objecs:
+Picking up and dropping objects:
 Interacting with objects is handled mainly through the PlayerInventory script, which sometimes calls out to functions within other scripts such as ContainerInventory. In order to perform an action such as putting a tomato into the soup pot, the player will approach the vegetable and press the interact key. This will shoot a ray from the center of the player object and, assuming an object is hit, will check the tag against an array of acceptable tags. If the tag is acceptable, it will be set as a child of the player and saved into the CurrentlyHeldObject variable in the playerInventory script. An integer will also be saved to reflect the index of the object in the acceptable tags array. If the player presses the interact button again, PlayerInventory will check and notice that CurrentlyHeldObject is not null and run DropObjectCheck() to see if the player is trying to interact with another object. If the ray cast by DropObjectCheck() hits an acceptable tag, it will use that tag to determine what the next steps should be. If it does not hit an object with an acceptable tag, it will run the DropObject() function (which is very different from dropobjectcheck) and set currentlyheldobject to null, the index to null and the gameobject's parent to nothing. 
 <br><br>
 try to explain as if someone else had to recreate your system without seeing your code or scene; be detailed and specific and use plain language
